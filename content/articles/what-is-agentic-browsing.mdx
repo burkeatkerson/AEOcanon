@@ -1,0 +1,133 @@
+---
+title: "Agentic Browsing: When the Visitor Is Software"
+slug: what-is-agentic-browsing
+summary: Agentic browsing is AI operating the web on a person's behalf — reading pages, comparing options, filling forms, completing bookings. It went mainstream in 2026 via Comet, ChatGPT's agent features, and agentic AI Mode. Your site's new job is to be usable by a program, not just readable by a person.
+topics:
+  - answer-engines
+  - ai-fundamentals
+author: burke-atkerson
+published: 2026-08-11
+updated: 2026-08-11
+schemaType: Article
+faqs:
+  - q: What is agentic browsing?
+    a: Agentic browsing is an AI agent operating a web browser on a person's behalf — navigating pages, reading content, comparing options, filling out forms, and completing multi-step tasks like reservations or purchases. The person states a goal; the agent does the clicking. It's the browsing counterpart to agentic commerce, applied to the whole web rather than just shopping.
+  - q: Which products offer agentic browsing in 2026?
+    a: The major surfaces are Perplexity's Comet browser (free on Windows, macOS, Android, and iOS, and integrated into Samsung Internet), ChatGPT's built-in agent features (including restaurant reservations via OpenTable, Resy, and Yelp), and Google's agentic capabilities in AI Mode. OpenAI's standalone Atlas browser was retired in August 2026 — the capability consolidated into surfaces people already use.
+  - q: How do I make my website work for AI agents?
+    a: Make it machine-operable, server-rendered content an agent can read without heavy JavaScript execution, accurate structured data for prices, availability, and hours, forms and booking flows a program can complete without CAPTCHAs or fragile modals blocking the path, and crawler access rules that allow the agents you want. If an agent can't read it or complete it, you're out of consideration.
+  - q: Is agentic browsing the same as agentic commerce?
+    a: They overlap but aren't identical. Agentic commerce is specifically about AI agents researching, comparing, and buying products. Agentic browsing is the broader capability underneath — an agent operating any website for any task, from research to form-filling to booking. Commerce is the highest-stakes use of agentic browsing, not the whole of it.
+  - q: Does agentic browsing kill website traffic?
+    a: It changes what a "visit" is. An agent may visit your site, extract what it needs, and report back without a human pageview — like zero-click search extended to the whole task. But when trust matters (payments, personal data), agents hand off to humans, and those handoffs behave like high-intent AI referrals, which convert several times better than search traffic. You lose casual visits and keep decisive ones.
+---
+
+**Agentic browsing is AI operating the web on a person's behalf** — reading
+pages, comparing options, filling forms, and finishing multi-step tasks like
+booking a table or filing a request. The person states the goal; the agent does
+the clicking. In 2026 it went mainstream from three directions at once, and it
+quietly rewrote your website's job description: not just readable by people,
+**operable by programs**.
+
+<Callout variant="definition" title="Agentic browsing, defined">
+  <p>
+    An AI agent using a browser the way a person would — navigating, reading,
+    comparing, filling, submitting — to complete a task someone delegated. It's
+    the difference between an assistant that <em>tells you</em> which plumber
+    to call and one that <em>books the appointment</em>.
+  </p>
+</Callout>
+
+<KeyTakeaways
+  items={[
+    "Agentic browsing = AI operating websites to complete delegated tasks, not just answering questions about them.",
+    "It went mainstream in 2026 via Comet (free everywhere), ChatGPT's agent features, and Google's agentic AI Mode.",
+    "The capability is consolidating into surfaces people already use — OpenAI retired its standalone Atlas browser in 2026.",
+    "Agents don't see design; they read structure. Machine-operable sites get chosen, fragile ones get routed around.",
+    "The preparation is AEO fundamentals plus one test: can a program complete your key task end to end?",
+  ]}
+/>
+
+## What is agentic browsing, really?
+
+It's delegation, applied to the web. A traditional assistant answers a question
+and hands the task back to you; an agentic browser keeps the task. Ask it to
+find a dentist taking new patients and book a cleaning, and it searches, reads
+practice sites, checks the booking systems, and comes back with a confirmed
+appointment — or with the one blocker it couldn't get past. Under the hood
+that's [agentic search](/glossary/agentic-search) (finding and reading) fused
+with action (forms, flows, checkouts). Every step it performs happens on
+someone's website — and each of those websites either cooperates with the
+agent or knocks it off course.
+
+## Who offers it in 2026?
+
+<ComparisonTable
+  caption="Major agentic browsing surfaces, late 2026"
+  columns={["Surface", "Who has it", "What the agent does"]}
+  rows={[
+    ["Perplexity Comet", "Free on Windows, macOS, Android, iOS; integrated into Samsung Internet", "Browses, summarizes, fills forms, completes multi-step tasks via the Comet Assistant"],
+    ["ChatGPT agent features", "ChatGPT users; reservations live via OpenTable, Resy, and Yelp", "Task completion inside the chat — local search, bookings, shopping research"],
+    ["Google AI Mode (agentic)", "AI Ultra subscribers in the U.S. via Labs, expanding", "Finds and books reservations; local service appointments and event tickets planned"],
+  ]}
+/>
+
+The shape of the market matters as much as the list. OpenAI retired its
+standalone [Atlas browser in August 2026](/news/openai-atlas-browser-shutdown)
+while keeping the agent inside ChatGPT, and Perplexity pushed
+[Comet free worldwide](/news/perplexity-comet-browser-free-worldwide) and into
+Samsung Internet. Nobody is waiting for users to adopt an "AI browser" — the
+agents are coming to the browsers and assistants people already have.
+
+## What does an agent need from your site?
+
+Structure, accuracy, and an unblocked path. An agent doesn't admire your
+design; it parses your markup, and it fails differently than a human — a human
+who hits a broken widget calls you, an agent silently picks your competitor.
+
+<Steps
+  items={[
+    { title: "Readable without gymnastics", body: "Server-rendered, crawlable content. An agent that must execute three layers of JavaScript to find your price may give up — heavy client-side rendering is now a business risk, not just an SEO nit." },
+    { title: "Facts in structured form", body: "Prices, availability, hours, policies in accurate schema markup and consistent on-page text. Agents cross-check; contradictions read as untrustworthy." },
+    { title: "Completable flows", body: "Forms, bookings, and checkouts a program can finish — labeled fields, no surprise modals, no CAPTCHA walls on the happy path for legitimate agents." },
+    { title: "Access for the right bots", body: "Robots and CDN rules that let the agents you want through — especially as Cloudflare-style defaults tighten. A blocked agent is a lost customer, invisibly." },
+    { title: "An unambiguous identity", body: "Clear entity data — who you are, where you are, what you sell — consistent everywhere the agent might verify it." },
+  ]}
+/>
+
+## How does this change AEO?
+
+It extends AEO from being *cited* to being *chosen for the task*. Getting named
+in an answer is round one; being the business the agent can actually complete
+the task with is round two, and it has hard pass/fail criteria. A restaurant
+that isn't current on its booking platforms
+[can't be booked by ChatGPT](/news/chatgpt-yelp-local-search), whatever its
+reviews say. The selection logic, though, is familiar: agents choose the way
+answer engines [choose citations](/learn/how-ai-engines-choose-citations) —
+trust, clarity, corroboration — and the handoffs they make to humans behave
+like the [high-converting AI referrals](/learn/how-ai-referral-traffic-behaves)
+we already measure. If you've done real AEO work, you're most of the way there;
+the new work is operational, not editorial.
+
+## How do you prepare without guessing?
+
+Run your own site as an agent would. Pick your highest-value task — book, quote,
+buy, subscribe — and walk it with machine eyes: is every fact needed available
+in [structured data](/learn/does-schema-help-ai-citations)? Does the flow
+complete without human-only friction? Are the right crawlers
+[allowed through](/learn/which-ai-crawlers-to-allow)? Then keep the platform
+layer current — profiles, feeds, and booking systems agents read directly, per
+[the local playbook](/learn/beyond-google-business-profile-for-local-ai) and
+[product feeds for AI shopping](/learn/product-feeds-ai-shopping). The commerce
+end of this shift has its own guide in
+[agentic commerce](/learn/agentic-commerce).
+
+## Where this fits in the Canon
+
+Agentic browsing is the [adaptability](/pillars/adaptability) pillar meeting
+the technical layer: the same trust that earns citations —
+[authority](/pillars/authority), [entity clarity](/learn/build-your-entity) —
+now has to survive contact with software that acts. The no-regret moves are
+[the AEO fundamentals](/learn/what-is-aeo), executed so a program can use them;
+the forward view is in
+[where AI search is headed by 2030](/news/future-of-search-2030).
