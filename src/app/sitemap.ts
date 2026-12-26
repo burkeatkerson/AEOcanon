@@ -1,3 +1,4 @@
+import { isPlaceholder } from "@/lib/research/state-of-aeo";
 import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/site";
 import {
@@ -27,11 +28,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: absoluteUrl("/"), changeFrequency: "weekly", priority: 1 },
     { url: absoluteUrl("/canon"), changeFrequency: "monthly", priority: 0.9 },
-    {
-      url: absoluteUrl("/state-of-aeo-2026"),
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
+    // Omitted while its figures are placeholders (the page is noindexed).
+    ...(isPlaceholder()
+      ? []
+      : [
+          {
+            url: absoluteUrl("/state-of-aeo-2026"),
+            changeFrequency: "monthly" as const,
+            priority: 0.9,
+          },
+        ]),
     { url: absoluteUrl("/learn"), changeFrequency: "daily", priority: 0.9 },
     { url: absoluteUrl("/articles"), changeFrequency: "daily", priority: 0.8 },
     { url: absoluteUrl("/pillars"), changeFrequency: "monthly", priority: 0.8 },
@@ -48,7 +54,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     { url: absoluteUrl("/tools"), changeFrequency: "monthly", priority: 0.7 },
-    { url: absoluteUrl("/scorecard"), changeFrequency: "monthly", priority: 0.7 },
+    {
+      url: absoluteUrl("/scorecard"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
     { url: absoluteUrl("/glossary"), changeFrequency: "weekly", priority: 0.7 },
     { url: absoluteUrl("/news"), changeFrequency: "daily", priority: 0.8 },
     { url: absoluteUrl("/contact"), changeFrequency: "monthly", priority: 0.7 },

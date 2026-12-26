@@ -6,7 +6,10 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ResearchChart } from "@/components/research/research-chart";
 import { CiteThis } from "@/components/research/cite-this";
 import { getAuthor } from "@/lib/content";
-import { stateOfAeo2026 as study, isPlaceholder } from "@/lib/research/state-of-aeo";
+import {
+  stateOfAeo2026 as study,
+  isPlaceholder,
+} from "@/lib/research/state-of-aeo";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 import { buildMetadata } from "@/lib/seo";
 import {
@@ -17,14 +20,19 @@ import {
   researchArticleNode,
 } from "@/lib/structured-data";
 
-export const metadata: Metadata = buildMetadata({
-  title: "The State of AEO 2026 — Original Research Report",
-  description: study.subtitle,
-  path: study.canonicalPath,
-  type: "article",
-  publishedTime: study.published,
-  modifiedTime: study.updated,
-});
+export const metadata: Metadata = {
+  ...buildMetadata({
+    title: "The State of AEO 2026 — Original Research Report",
+    description: study.subtitle,
+    path: study.canonicalPath,
+    type: "article",
+    publishedTime: study.published,
+    modifiedTime: study.updated,
+  }),
+  // While the figures are placeholders, keep the page out of search indexes so
+  // illustrative numbers are never surfaced or cited as real survey results.
+  ...(isPlaceholder() ? { robots: { index: false, follow: true } } : {}),
+};
 
 function formatDate(value: string): string {
   return new Date(value).toLocaleDateString("en-US", {
@@ -50,29 +58,35 @@ export default function StateOfAeoPage() {
 
   const citation = `${siteConfig.name}. (${study.edition}). ${study.title}. ${canonical}`;
 
+  // Research/Dataset markup only once the data is real; a placeholder page
+  // carries breadcrumbs only, so nothing presents it as a citable study.
   const jsonLd = graph([
-    researchArticleNode({
-      headline: study.title,
-      description: study.subtitle,
-      path: study.canonicalPath,
-      datePublished: study.published,
-      dateModified: study.updated,
-      authorUrl: author?.url,
-      keywords: KEYWORDS,
-    }),
-    datasetNode({
-      name: study.title,
-      description: study.subtitle,
-      path: study.canonicalPath,
-      datePublished: study.published,
-      dateModified: study.updated,
-      license: study.license,
-      temporalCoverage: `${methodology.fieldStart}/${methodology.fieldEnd}`,
-      measurementTechnique: methodology.method,
-      variableMeasured: study.findings.map((f) => f.question),
-      keywords: KEYWORDS,
-    }),
-    ...(author ? [personNode(author)] : []),
+    ...(placeholder
+      ? []
+      : [
+          researchArticleNode({
+            headline: study.title,
+            description: study.subtitle,
+            path: study.canonicalPath,
+            datePublished: study.published,
+            dateModified: study.updated,
+            authorUrl: author?.url,
+            keywords: KEYWORDS,
+          }),
+          datasetNode({
+            name: study.title,
+            description: study.subtitle,
+            path: study.canonicalPath,
+            datePublished: study.published,
+            dateModified: study.updated,
+            license: study.license,
+            temporalCoverage: `${methodology.fieldStart}/${methodology.fieldEnd}`,
+            measurementTechnique: methodology.method,
+            variableMeasured: study.findings.map((f) => f.question),
+            keywords: KEYWORDS,
+          }),
+          ...(author ? [personNode(author)] : []),
+        ]),
     breadcrumbNode([
       { name: "AEO Canon", path: "/" },
       { name: study.title, path: study.canonicalPath },
@@ -83,7 +97,7 @@ export default function StateOfAeoPage() {
     { id: "executive-summary", label: "Executive summary" },
     ...study.findings.map((f) => ({ id: f.id, label: f.question })),
     { id: "methodology", label: "Methodology" },
-    { id: "cite", label: "Cite this study" },
+    ...(placeholder ? [] : [{ id: "cite", label: "Cite this study" }]),
   ];
 
   return (
@@ -191,8 +205,8 @@ export default function StateOfAeoPage() {
               Executive summary: the top findings
             </h2>
             <p className="text-ink-2 mt-3 max-w-[62ch] text-[15px] leading-relaxed">
-              The five headline findings from {study.title}, each written to stand
-              on its own — and each linking to its full data below.
+              The five headline findings from {study.title}, each written to
+              stand on its own — and each linking to its full data below.
             </p>
             <ol className="mt-6 flex flex-col gap-4 font-sans">
               {study.executiveSummary.map((item, i) => (
@@ -220,9 +234,11 @@ export default function StateOfAeoPage() {
           </section>
 
           {/* cite (prominent, near top) */}
-          <div id="cite" className="scroll-mt-24">
-            <CiteThis citation={citation} url={canonical} />
-          </div>
+          {placeholder ? null : (
+            <div id="cite" className="scroll-mt-24">
+              <CiteThis citation={citation} url={canonical} />
+            </div>
+          )}
 
           {/* findings */}
           <div className="mt-4">
@@ -249,7 +265,11 @@ export default function StateOfAeoPage() {
                   data={f.chart.data}
                   unit={f.chart.unit}
                   max={f.chart.max}
-                  caption={f.source ? `Source: ${study.title}, ${f.source}.` : undefined}
+                  caption={
+                    f.source
+                      ? `Source: ${study.title}, ${f.source}.`
+                      : undefined
+                  }
                   tableCaption={`${f.question} — survey results (${study.title})`}
                 />
                 <p className="text-ink-2 max-w-[64ch] text-[15px] leading-relaxed">
@@ -278,15 +298,18 @@ export default function StateOfAeoPage() {
               Methodology
             </h2>
             <p className="text-ink-2 mt-3 max-w-[64ch] text-[15px] leading-relaxed">
-              {study.title} surveyed{" "}
-              {methodology.sampleSize.toLocaleString()} respondents via an{" "}
-              {methodology.method.toLowerCase()}. Respondents were{" "}
+              {study.title} surveyed {methodology.sampleSize.toLocaleString()}{" "}
+              respondents via an {methodology.method.toLowerCase()}. Respondents
+              were{" "}
               {methodology.population.charAt(0).toLowerCase() +
                 methodology.population.slice(1)}
             </p>
             <dl className="border-line mt-6 grid gap-px overflow-hidden rounded-2xl border sm:grid-cols-2">
               {[
-                ["Sample size", `${methodology.sampleSize.toLocaleString()} respondents`],
+                [
+                  "Sample size",
+                  `${methodology.sampleSize.toLocaleString()} respondents`,
+                ],
                 [
                   "Field dates",
                   `${formatDate(methodology.fieldStart)} – ${formatDate(methodology.fieldEnd)}`,
