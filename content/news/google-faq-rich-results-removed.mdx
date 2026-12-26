@@ -1,0 +1,87 @@
+---
+title: "FAQ Rich Results Are Gone — but FAQ Schema Just Changed Jobs, Not Lost One"
+slug: google-faq-rich-results-removed
+summary: Google deprecated FAQ rich results in May 2026, removed the Search Console reports in June, and pulls the API data in August. The markup remains valid — and Google and Microsoft both confirm structured data helps their AI systems understand and cite content. Schema's job moved from display boxes to machine trust.
+category: platform-updates
+prediction: false
+author: burke-atkerson
+published: 2026-08-06
+updated: 2026-08-06
+sources:
+  - label: "Passionfruit — What changed with Google dropping FAQ rich results"
+    url: https://www.getpassionfruit.com/blog/what-changed-with-google-drops-faq-rich-results-and-what-to-do-now
+  - label: "Quattr — FAQ schema in 2026: what's confirmed and what to do"
+    url: https://www.quattr.com/blog/faq-schema-in-2026
+faqs:
+  - q: Did Google deprecate FAQ schema?
+    a: Google deprecated the FAQ rich result — the expandable Q&A display in search results — with a documentation notice on May 7, 2026. FAQPage as a Schema.org type is still valid, causes no problems if it stays on your pages, and continues to help AI systems understand and verify your content.
+  - q: Should I remove FAQ markup from my pages?
+    a: No. The markup remains valid and Google confirms it can leave your pages without penalty — but more importantly, structured data now works as a trust and comprehension signal for AI systems. Google's AI Mode uses schema to verify claims and establish entity relationships, and Bing confirms schema helps its LLMs understand content for Copilot.
+---
+
+**The FAQ rich result is dead; the markup behind it is more useful than ever.**
+Google added a deprecation notice to its FAQ structured data documentation on
+May 7, 2026, and FAQ rich results no longer appear in search. The removal is
+rolling through tooling on a schedule: the Search Console FAQ report and Rich
+Results Test support went in **June**, and the Search Console API data goes in
+**August**. What didn't change: FAQPage remains a valid Schema.org type — and
+both Google and Microsoft confirm structured data helps their AI systems
+understand, verify, and cite content.
+
+<Callout variant="key" title="Why it matters">
+  <p>
+    If you judged schema by the display features it triggers, this looks like a
+    loss. Judge it by what answer engines do with it and it's a role change:
+    schema stopped being a way to <strong>win a box</strong> and became a way to
+    be <strong>understood and trusted by the systems that write answers</strong>.
+  </p>
+</Callout>
+
+<KeyTakeaways
+  items={[
+    "Google's deprecation notice landed May 7, 2026; FAQ rich results no longer appear in search.",
+    "June 2026 removed the Search Console FAQ report and Rich Results Test support; August removes the API data.",
+    "FAQPage remains a valid Schema.org type — existing markup can stay with no penalty.",
+    "Google's AI Mode uses schema to verify claims and assess sources; Bing confirms schema helps Copilot's LLMs understand content.",
+  ]}
+/>
+
+## What exactly did Google remove?
+
+The display, the reports, and the data — in that order. May 7: deprecation
+notice, rich results stop rendering. June: the FAQ search appearance filter,
+the Search Console rich result report, and Rich Results Test support disappear.
+August: FAQ rich result data leaves the Search Console API. It's the same
+pattern as the 2023 pullback we covered in
+[FAQPage vs HowTo schema](/learn/faqpage-vs-howto-schema) — Google gradually
+retiring rich result *displays* — carried to its conclusion.
+
+## What does this mean for AEO?
+
+Schema is a trust signal now, not a display trigger. Google's Search team has
+confirmed structured data gives an advantage in search, and Bing's product team
+confirms schema helps its LLMs understand content for Copilot. Google's
+Gemini-powered AI Mode uses markup to verify claims, establish
+[entity](/glossary/entity) relationships, and assess source credibility —
+increasing citation probability even when nothing visual is displayed. That's
+consistent with what the data has shown all along:
+[schema supports AI citations](/learn/does-schema-help-ai-citations) by making
+content unambiguous to machines, not by decorating it for humans. The FAQ
+*content* matters as much as ever — question-shaped pages are what
+[answer engines lift](/learn/content-format-ai-cites-most) — it just no longer
+earns a special box for existing.
+
+## What should you do about it?
+
+Keep the markup, refocus the effort. Leave valid FAQPage markup in place;
+removing it gains nothing and costs machine clarity. Spend future schema effort
+where verification happens: accurate
+[Organization](/glossary/organization-schema) and
+[Article](/glossary/article-schema) markup, [JSON-LD](/glossary/json-ld) that
+matches your visible content exactly, and clean entity relationships. And keep
+writing real FAQs — the display died, but
+[question-shaped headings](/glossary/question-shaped-heading) with direct
+answers remain the most liftable format in AI search. For the full picture of
+what still works, see [does schema help AI
+citations](/learn/does-schema-help-ai-citations) and
+[what is AEO](/learn/what-is-aeo).

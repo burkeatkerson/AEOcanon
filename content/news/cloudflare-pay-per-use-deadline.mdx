@@ -1,0 +1,87 @@
+---
+title: "Thirty Days to the Crawler Deadline: Cloudflare's Pay Per Use Goes Live With Its First AI Partners"
+slug: cloudflare-pay-per-use-deadline
+summary: Cloudflare's September 15, 2026 deadline is a month out — mixed-use AI crawlers get blocked by default on ad-carrying pages — and its Pay Per Use model now has its first paying AI partners in Ceramic.ai and You.com. The content-for-answers economy is switching on, and misconfigured sites will be collateral damage.
+category: industry-moves
+prediction: false
+author: burke-atkerson
+published: 2026-08-13
+updated: 2026-08-13
+sources:
+  - label: "TechCrunch — Cloudflare's new policy pushes AI companies to pay for publishers' content"
+    url: https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/
+  - label: "Forbes — Cloudflare moves to make AI pay for the content it consumes"
+    url: https://www.forbes.com/sites/sandycarter/2026/07/01/cloudflare-moves-to-make-ai-pay-for-the-content-it-consumes/
+  - label: "TNW — Cloudflare gives AI crawlers a September deadline"
+    url: https://thenextweb.com/news/cloudflare-block-ai-crawlers-pay-publishers
+faqs:
+  - q: What happens on September 15, 2026?
+    a: Cloudflare's default settings begin blocking "mixed-use" AI crawlers — bots that both index for search and feed AI training or answers — on any pages that host ads. The new defaults apply to new Cloudflare customers, new sites from existing customers, and all existing free-plan customers.
+  - q: What is Pay Per Use and how is it different from Pay Per Crawl?
+    a: Pay Per Crawl charged AI companies when a bot fetched a page. Pay Per Use pays publishers when their content actually shapes an AI answer — payment for value delivered, not bytes transferred. AI search firms Ceramic.ai and You.com are the first participating partners.
+---
+
+**The deadline we flagged in July is now thirty days out — and the payment rail
+it feeds has its first customers.** On September 15, 2026, Cloudflare's default
+settings begin blocking "mixed-use" AI crawlers on any pages that host ads,
+covering new customers, new sites, and all existing free-plan customers.
+Meanwhile Pay Per Crawl's evolution into **Pay Per Use** — paying publishers
+when content shapes an answer, not just when a bot fetches it — went from
+proposal to product, with AI search firms **Ceramic.ai** and **You.com** as the
+first participating partners.
+
+<Callout variant="warning" title="Why it matters">
+  <p>
+    This is the month the content-for-answers economy stops being theoretical.
+    Defaults are the most powerful force on the internet — and on September 15
+    the default flips from "AI reads everything" to "mixed-use bots get
+    blocked" across a huge slice of the web, including sites that never made a
+    decision at all.
+  </p>
+</Callout>
+
+<KeyTakeaways
+  items={[
+    "Cloudflare's mixed-use crawler block takes effect September 15, 2026 by default on ad-carrying pages.",
+    "The defaults cover new customers, new sites from existing customers, and all existing free-plan customers.",
+    "Pay Per Use pays publishers when content shapes an AI answer — evolving beyond per-fetch charging.",
+    "Ceramic.ai and You.com are the first AI partners paying through the Pay Per Use model.",
+  ]}
+/>
+
+## What changed since July?
+
+The proposal became infrastructure. When we covered
+[Pay Per Crawl becoming Pay Per Answer](/news/cloudflare-pay-per-crawl), the
+per-answer model was a July 1 announcement. It now has named, paying
+participants — Ceramic.ai and You.com — which makes it the first working
+example of the [pay-per-answer web](/news/pay-per-answer-web-prediction) we've
+been predicting. Cloudflare is also formalizing the key distinction: indexing
+for search, training a model, and powering an AI answer are **separate
+permissions**, not one all-or-nothing choice. A publisher can welcome the
+search crawler and charge the answer engine, page by page.
+
+## What does this mean for AEO?
+
+Two opposite risks, and most businesses only see one. Publishers who monetize
+content see the upside: getting paid when answers use their work. But if you're
+a business that *wants* AI visibility — which is most of the readers of this
+site — the September default is a threat pointed at you. If your site runs on
+Cloudflare's free plan and carries ads, mixed-use crawlers get blocked without
+you touching a setting, and an engine that can't read you
+[can't cite you](/learn/how-ai-engines-choose-citations). The crawlers most
+likely to be classified "mixed-use" include exactly the ones that
+[send high-converting referrals](/learn/ai-search-vs-google-conversion-rates).
+
+## What should you do about it?
+
+Decide before the default decides for you. In the next thirty days: confirm
+whether you're on a Cloudflare plan the new defaults touch; inventory which
+bots currently reach you using
+[your server logs](/learn/read-server-logs-ai-crawlers); and set explicit
+allow rules for the crawlers you want, per
+[which AI crawlers to allow](/learn/which-ai-crawlers-to-allow) and
+[allowing AI crawlers in robots.txt](/learn/allow-ai-crawlers-robots-txt). If
+you're on Cloudflare, walk through
+[does Cloudflare block AI crawlers](/learn/does-cloudflare-block-ai-crawlers)
+now, not on September 16. An explicit choice either way beats a silent default.
