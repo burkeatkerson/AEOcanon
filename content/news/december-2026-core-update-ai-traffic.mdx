@@ -1,0 +1,125 @@
+---
+title: "Traffic Dropped in December? How to Tell the Core Update From AI Overviews"
+slug: december-2026-core-update-ai-traffic
+summary: Google's December 2026 core update ran December 2–18, a spam update ran December 8–9, and new AI click reporting arrived December 1. If your traffic moved, here is how a small business can tell which one caused it, using a clean before-and-after window.
+category: platform-updates
+prediction: false
+author: burke-atkerson
+published: 2026-12-26
+updated: 2026-12-26
+sources:
+  - label: "Search Engine Journal — Google December 2026 core update rollout"
+    url: https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/
+  - label: "PPC Land — Google started its December core update 14 days before saying so"
+    url: https://ppc.land/google-started-its-december-core-update-14-days-before-saying-so/
+  - label: "Google Search Central — Search Console generative AI insights (Dec 1, 2026)"
+    url: https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+  - label: "Search Engine Land — What new Google AI search click data reveals"
+    url: https://searchengineland.com/what-new-google-ai-search-click-data-reveals-503744
+faqs:
+  - q: When did the Google December 2026 core update happen?
+    a: "It started on December 2, 2026 and finished on December 18, 2026, about 16 days. Google pre-announced it on November 24 but only added it to the Search Status Dashboard on December 16, two weeks after it began. A separate spam update ran on December 8 and 9, inside the core update window."
+  - q: How do I know if a traffic drop was the core update or AI Overviews?
+    a: "Compare two clean weeks: December 19–25 against November 25–December 1. Then check Search Console's generative AI report for the same weeks. If AI impressions rose while your regular clicks fell on queries where AI answers appear, AI features are the likely cause. If rankings and clicks fell across many query types, including ones with no AI answer, the core update is the likelier cause."
+  - q: Should I change my website right after a core update?
+    a: "Not immediately. Wait for the update to finish and give it a week or two to settle, then compare clean before-and-after windows. Rushed changes make it harder to tell what worked. Google's long-standing advice after core updates is to improve how helpful the content is, not to chase a specific technical fix."
+---
+
+**If your Google traffic moved in December, three things happened at once: the
+December 2026 core update ran from December 2 to December 18, a spam update ran
+on December 8–9, and Search Console began reporting AI clicks on December 1.**
+The numbers alone will not tell you which one did it. A clean before-and-after
+comparison will.
+
+<Callout variant="key" title="Why it matters">
+  <p>
+    A drop caused by a core update calls for different work than a drop caused
+    by AI answers taking clicks. Fixing the wrong one wastes a month. The
+    comparison below takes about twenty minutes.
+  </p>
+</Callout>
+
+<KeyTakeaways
+  items={[
+    "Core update: December 2–18, 2026. Google posted it on its status dashboard only on December 16.",
+    "Spam update: December 8–9, 2026, inside the core update window.",
+    "Search Console started showing AI Overview and AI Mode clicks on December 1, 2026.",
+    "Compare December 19–25 with November 25–December 1 to get the cleanest read.",
+  ]}
+/>
+
+## What exactly happened in December?
+
+Google pre-announced the **December 2026 core update** on November 24, which
+was unusual. It started on **December 2**, but Google only added it to the
+Search Status Dashboard on **December 16**, and it finished on **December 18**
+after about 16 days ([Search Engine Journal](https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/);
+[PPC Land](https://ppc.land/google-started-its-december-core-update-14-days-before-saying-so/)).
+The **December 2026 spam update** ran on **December 8–9**, inside that window.
+
+Meanwhile, impressions are shifting toward AI features for reasons that have
+nothing to do with either update. Walker Sands' study of 52 sites found AI
+features' share of impressions rose from **11.3% in September to 20.9% in
+November**, while non-AI impressions fell about **41%**
+([Search Engine Land](https://searchengineland.com/what-new-google-ai-search-click-data-reveals-503744)).
+So some sites were already losing regular clicks before December started.
+
+## How do I tell which one affected my site?
+
+Pick weeks that sit outside all three events, then compare the same metrics in
+each.
+
+<Steps
+  items={[
+    {
+      title: "Compare December 19–25 with November 25–December 1",
+      body: "The first week is after both updates finished; the second is before either began. Use Search Console's Performance report with the compare option. Remember Christmas week is quieter for many businesses, so look at the shape of the change, not only its size.",
+    },
+    {
+      title: "Check whether the drop is broad or narrow",
+      body: "Sort queries and pages by the change in clicks. A core update usually moves many pages and query types at once. An AI-driven drop concentrates on informational questions where an AI answer now appears.",
+    },
+    {
+      title: "Open the generative AI report for the same two weeks",
+      body: "If AI impressions rose on the same queries where your regular clicks fell, AI features are absorbing those clicks. If AI impressions are flat, look to the core update.",
+    },
+    {
+      title: "Check average position on your main service queries",
+      body: "A clear position drop on core service pages points to the core update. Stable positions with fewer clicks point to AI answers or seasonal demand.",
+    },
+    {
+      title: "Rule out the spam update",
+      body: "The spam update targets manipulative practices. If you bought links, published scaled thin pages, or hosted unrelated content, a sharp drop around December 8–9 deserves a closer look.",
+    },
+  ]}
+/>
+
+<ComparisonTable
+  rowHeaders
+  caption="Reading the pattern: which December event most likely moved your traffic"
+  columns={["What you see", "Most likely cause", "What to do"]}
+  rows={[
+    ["Positions fell across many pages and query types", "Core update", "Review the affected pages for depth, accuracy and first-hand experience"],
+    ["Positions stable, clicks down on question-style queries, AI impressions up", "AI features", "Make pages quotable so you are the cited source, and track AI clicks"],
+    ["Sharp drop starting December 8–9 only", "Spam update", "Audit links and thin or off-topic pages"],
+    ["Everything down a similar amount, positions stable", "Seasonal demand", "Compare with the same week last year"],
+  ]}
+/>
+
+## What should a small business do next?
+
+If the core update hit you, Google's long-standing guidance applies: improve how
+useful and trustworthy the affected pages are, and give changes time. If AI
+features are taking clicks, the response is to become the source those answers
+cite, which we cover in
+[how to show up in AI Overviews](/learn/show-up-in-google-ai-overviews) and
+[how to show up in Google AI Mode](/learn/show-up-in-google-ai-mode).
+
+Either way, start measuring the AI side properly. Our guide to
+[the new Search Console and GA4 AI reports](/learn/search-console-ai-overviews-ai-mode-report)
+shows how to check AI clicks every month, and
+[what the first AI click data says](/news/google-ai-click-data-first-studies)
+explains what a normal AI click-through rate looks like. For the wider context
+of falling clicks, see
+[less than a third of Google searches now send a click](/news/zero-click-search-2026)
+and [losing traffic to AI Overviews](/learn/aeo-losing-traffic-to-ai-overviews).

@@ -1,0 +1,238 @@
+---
+title: "How to See If Google's AI Is Sending You Customers (Search Console + GA4)"
+slug: search-console-ai-overviews-ai-mode-report
+summary: Since December 2026, Google Search Console reports clicks and click-through rate from AI Overviews and AI Mode, and GA4 has a Generative AI pages report. Here is how a small business reads both, what the numbers can and cannot tell you, and the three checks worth doing every month.
+topics:
+  - analytics-measurement
+  - local-aeo
+author: burke-atkerson
+published: 2026-12-26
+updated: 2026-12-26
+schemaType: HowTo
+faqs:
+  - q: Does Google Search Console show AI Overview and AI Mode clicks?
+    a: "Yes, since December 1, 2026. Search Console's generative AI reports, which previously showed only impressions, now include clicks and average click-through rate for Google's AI features. Google also added AI query groups that show what share of impressions in a topic came from AI features. Since December 9 the same metrics are available in the Search Console API, with data going back to May 18, 2026."
+  - q: What is the Generative AI pages report in GA4?
+    a: "It is a Google Analytics report added on December 10, 2026 that shows which of your pages received visits from Google's AI features. It only works if your GA4 property is linked to Search Console, and it combines AI Overviews and AI Mode rather than splitting them. Use it to see which pages AI sends people to and what those visitors do next."
+  - q: Is a low AI click-through rate a bad sign?
+    a: "Not on its own. The first studies using the new data found AI-feature click-through rates of roughly 1.1% to 1.5% across larger samples, against roughly 1.5% to 1.8% for regular results. The more important comparison is the trend in your own impressions: being shown in AI answers at all matters more than the rate, because impressions outside AI features are falling."
+  - q: Can I see AI Mode and AI Overviews separately in Search Console?
+    a: "Check your own property. Google's announcement did not say whether the two are broken out separately in the Search Console report, and the GA4 report combines them. If your property only shows a combined AI figure, treat AI Overviews and AI Mode as one channel for now."
+---
+
+**Since December 1, 2026, Google Search Console shows how many clicks your site
+gets from AI Overviews and AI Mode, not just how often it appears in them. Nine
+days later, Google Analytics added a Generative AI pages report that shows which
+pages those visitors land on.** For the first time, a small business can answer
+"is Google's AI sending me customers?" with free tools and its own data instead
+of guesses. This guide shows where to look, how to read the numbers, and which
+conclusions they do not support.
+
+<KeyTakeaways
+  items={[
+    "Search Console's generative AI reports gained clicks and click-through rate on December 1, 2026.",
+    "AI query groups show what share of a topic's impressions came from AI features.",
+    "GA4's Generative AI pages report (December 10) needs a linked Search Console property and combines AI Overviews with AI Mode.",
+    "Early studies put AI-feature CTR at roughly 70–85% of regular organic CTR — lower, but not zero.",
+    "December traffic is hard to read because a core update and a spam update ran at the same time.",
+  ]}
+/>
+
+## What changed in December 2026?
+
+Google shipped three measurement changes in ten days. On **December 1**, the
+generative AI reports in Search Console gained **clicks and average CTR**, plus
+**AI query groups** that show impression share by topic, according to the
+[Search Central blog](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights).
+On **December 9**, the Search Console API exposed the same metrics, with history
+back to **May 18, 2026**
+([Search Central blog](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)).
+On **December 10**, Google Analytics added a **Generative AI pages** report
+([Google Analytics help](https://support.google.com/analytics/answer/9164320?hl=en)).
+
+<Timeline
+  caption="Google's December 2026 AI measurement launches"
+  items={[
+    { label: "Dec 1, 2026", body: "Search Console adds AI clicks and CTR. Generative AI reports for Search and Discover now show clicks and average CTR, plus AI query groups with impression share." },
+    { label: "Dec 9, 2026", body: "Search Console API adds AI metrics. The same metrics become available through the API, with data back to May 18, 2026." },
+    { label: "Dec 10, 2026", body: "GA4 adds a Generative AI pages report. Shows which pages received visits from Google's AI features. Requires a linked Search Console property." },
+  ]}
+/>
+
+Before this, Google's AI features were a blind spot. Clicks from an AI Overview
+looked like ordinary Google organic traffic, so you could not tell whether the
+AI answer helped you, hurt you, or ignored you. The referrer-based method in
+[how to track AI search traffic in GA4](/learn/track-ai-search-traffic-in-ga4)
+still works for ChatGPT, Perplexity, Gemini and Copilot. It never worked for
+Google's own AI features, and that is the gap these reports fill.
+
+## How do I find the AI report in Search Console?
+
+Open the property for your website in Search Console and look for the generative
+AI report alongside the standard Performance reports. You need a verified
+property and enough AI impressions for Google to show data. A brand-new site or a
+very small one may see little or nothing at first.
+
+<Steps
+  items={[
+    {
+      title: "Open your property and find the generative AI report",
+      body: "Use the domain property if you have one, so every version of your site (with and without www, http and https) is counted together.",
+    },
+    {
+      title: "Set the date range to the last three months",
+      body: "Short ranges are noisy. Three months gives you enough data to see a trend and lets you compare before and after December's updates.",
+    },
+    {
+      title: "Read impressions first, then clicks, then CTR",
+      body: "Impressions tell you whether Google's AI shows your site at all. Clicks tell you whether that turns into visits. CTR only means something once both numbers are large enough to trust.",
+    },
+    {
+      title: "Open the AI query groups",
+      body: "Groups show what share of a topic's impressions came from AI features, in bands of 20%. Google only shows groups with more than 100 impressions, so small sites may see few groups.",
+    },
+    {
+      title: "Write down this month's numbers",
+      body: "Record AI impressions, AI clicks and the top three query groups in a spreadsheet. A monthly baseline is worth more than any single reading.",
+    },
+  ]}
+/>
+
+<Callout variant="warning" title="Check whether AI Mode is shown separately">
+  <p>
+    Google's announcement did not say whether Search Console splits AI Mode from
+    AI Overviews, and the GA4 report combines them. Look in your own property
+    before you report them separately to anyone. If you only see one AI figure,
+    treat them as a single channel.
+  </p>
+</Callout>
+
+## How do I use the GA4 Generative AI pages report?
+
+The GA4 report answers a different question: **which pages does Google's AI
+send people to, and what do they do next?** It only works when your GA4
+property is linked to Search Console, because the AI data comes from Search
+Console. If you have never linked them, do that first in GA4's admin settings
+under product links.
+
+<Steps
+  items={[
+    {
+      title: "Link GA4 to Search Console",
+      body: "In GA4 admin, open product links and connect your Search Console property. Data appears once the link is active.",
+    },
+    {
+      title: "Open the Generative AI pages report",
+      body: "It lists the landing pages that received visits from Google's AI features, combining AI Overviews and AI Mode.",
+    },
+    {
+      title: "Sort by sessions, then look at engagement and conversions",
+      body: "The pages at the top are the ones Google's AI already trusts. Check whether visitors from them call, book or fill in a form, not just whether they arrive.",
+    },
+    {
+      title: "Compare those pages with your best organic pages",
+      body: "If your service pages earn AI visits but your blog posts do not, that tells you which kind of page to improve and add to first.",
+    },
+  ]}
+/>
+
+For a local business, the most useful result is usually a short list: perhaps a
+service page, a location page and one detailed FAQ. Those are the pages to keep
+accurate, expand and link to. If your homepage is the only page getting AI
+visits, Google probably understands your brand but not your services, and the
+fix is in [service pages that AI can quote](/learn/how-to-show-up-in-ai-search).
+
+## What do the first studies say a normal AI click-through rate is?
+
+Several studies appeared within a week of the new data, and the larger ones
+broadly agree. AI features get clicked, just less often than regular results.
+
+<ComparisonTable
+  rowHeaders
+  caption="Early studies of Google AI-feature click-through rate, December 2026"
+  columns={["Study", "Sample", "AI-feature CTR", "Regular result CTR"]}
+  rows={[
+    ["Siege Media (Dec 3)", "143 sites", "1.07% median", "1.46% median"],
+    ["Walker Sands (Dec 7)", "52 sites", "1.46%", "1.79%"],
+    ["Nati Elimelech (Dec 1)", "10 sites", "2.7%", "7.1%"],
+    ["Barry Schwartz (Dec 2)", "10+ sites", "0.15% weighted", "Not reported"],
+  ]}
+/>
+
+In the larger samples, AI features earned roughly **70–85% of the click-through
+rate** of regular results. Siege Media found AI features drove **13.6% of the
+median site's Google clicks**
+([Siege Media](https://www.siegemedia.com/research/google-ai-ctr)), and Walker
+Sands found **14.0%**, with AI's share of impressions rising from 11.3% in
+September to 20.9% in November while non-AI impressions fell about 41%
+([Search Engine Land](https://searchengineland.com/what-new-google-ai-search-click-data-reveals-503744)).
+We cover all of the studies in
+[what the first AI click data says](/news/google-ai-click-data-first-studies).
+
+<Callout variant="key" title="Use these as context, not a benchmark">
+  <p>
+    None of these studies used a sample of local businesses. They are mostly
+    publishers, software companies and agency clients, and Siege Media sells
+    generative engine optimization services. Your own trend over three to six
+    months is the benchmark that matters.
+  </p>
+</Callout>
+
+## Why is my December data hard to read?
+
+Because three things happened at once. The **December 2026 core update** ran
+from **December 2 to December 18**, though Google only posted it on its status
+dashboard on December 16, and a **spam update** ran on **December 8–9** inside
+that window ([Search Engine Journal](https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/)).
+The new AI reporting started on December 1. If your traffic moved in December,
+the numbers alone cannot tell you which of those caused it.
+
+The cleanest comparison is the week after everything finished against the week
+before it started: **December 19–25 against November 25–December 1**. We walk
+through that diagnosis in
+[traffic dropped in December? how to tell the core update from AI Overviews](/news/december-2026-core-update-ai-traffic).
+
+## What three checks should I do every month?
+
+Keep it short. Three numbers, written down once a month, will tell you more than
+a dashboard you never open.
+
+<Checklist
+  title="Monthly Google AI check (15 minutes)"
+  items={[
+    "Search Console: AI impressions and AI clicks for the month, written down next to last month's.",
+    "Search Console: the top three AI query groups, and whether any are about your main services.",
+    "GA4: the top five pages in the Generative AI pages report, and how many of those visits called, booked or filled in a form.",
+  ]}
+/>
+
+If AI impressions are rising, Google's AI is showing you more, even if clicks
+are flat. If impressions are flat or falling while competitors are mentioned,
+the problem is visibility, and the work is in
+[how to show up in Google AI Mode](/learn/show-up-in-google-ai-mode) and
+[how to show up in AI Overviews](/learn/show-up-in-google-ai-overviews).
+
+## What can these reports not tell me?
+
+They only cover **Google**. ChatGPT, Perplexity, Claude and Copilot do not appear
+in Search Console, so keep the referrer-based channel described in
+[tracking AI traffic in GA4](/learn/track-ai-search-traffic-in-ga4). They also
+only count **clicks**, and most of the value of an AI answer is the mention
+itself, when someone reads your name and calls you without ever visiting your
+site. A business can be recommended often and still show few AI clicks.
+
+That is why the reports work best next to a small, fixed set of the questions
+your customers ask, checked on a schedule. The method is in
+[how to track AI citations](/learn/how-to-track-ai-citations), and the reason a
+single check means little is in
+[why ChatGPT recommends different businesses every time](/learn/why-ai-recommendations-change).
+
+## Where should I go next?
+
+If the reports show you are barely present in Google's AI features, start with
+the basics in [how to show up in AI search](/learn/how-to-show-up-in-ai-search).
+If they show AI visitors arriving but not converting, the fix is on the page
+itself, covered in
+[landing pages for AI traffic](/learn/landing-pages-for-ai-traffic). And if you
+want the full measurement picture beyond Google, read
+[how to measure local AEO](/learn/how-to-measure-local-aeo).
