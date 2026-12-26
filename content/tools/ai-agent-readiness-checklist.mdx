@@ -1,0 +1,145 @@
+---
+title: "AI Agent Readiness Checklist for Small Business Websites"
+slug: ai-agent-readiness-checklist
+summary: A free, plain-language checklist to test whether AI assistants and agents can find, read and act on your website — from crawler access and readable prices to booking forms an agent can complete. Built for small and local businesses, with a 15-minute self-test.
+type: guide
+author: burke-atkerson
+published: 2026-12-26
+updated: 2026-12-26
+schemaType: Article
+faqs:
+  - q: What does it mean for a website to be AI agent ready?
+    a: "An agent-ready website lets AI assistants find it, read its key facts, and complete simple tasks on a person's behalf, such as checking prices, hours and availability or sending a booking request. In practice that means allowing the right crawlers, putting important facts in plain text, using clearly labeled forms, and keeping your listings consistent."
+  - q: How much of website traffic is AI agents and bots?
+    a: "Cloudflare found bots made up about 60% of requests for web pages in 2026, and Salesforce reported that non-human traffic made up nearly a third of brand website visits during Cyber Week 2026. Not all of that is AI agents, but a growing share of visitors is software acting for a person."
+  - q: Do I need llms.txt to be ready for AI agents?
+    a: "No. Google has said it does not use llms.txt, and studies have found most llms.txt files are never fetched by AI crawlers. It is harmless to add, but crawler access, clear page text and accurate listings matter far more."
+  - q: Should I block AI bots to protect my site?
+    a: "Block abusive bots, not the assistants that send you customers. Keep search and AI-answer crawlers such as Googlebot, Bingbot and OAI-SearchBot allowed, and keep bot protection on forms. A site that blocks the assistants people use cannot be recommended by them."
+---
+
+**This checklist tests whether AI assistants and agents can find your website,
+read its key facts and act on them for a customer.** It takes about 15 minutes.
+Agents already browse, compare and fill in forms on people's behalf: Cloudflare
+found bots made up about **60% of requests** for web pages in 2026
+([Cloudflare](https://blog.cloudflare.com/radar-2026-year-in-review/)), and
+Salesforce reported nearly **one-third** of brand site visits during Cyber Week
+were non-human
+([Salesforce](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)).
+
+<Callout variant="key" title="Quick answer">
+  <p>
+    An agent-ready small business website <strong>lets the right crawlers in,
+    states prices, hours and service areas in plain text, uses clearly labeled
+    forms and links, and matches your listings everywhere</strong>. You do not
+    need special AI files or new software to get most of the way there.
+  </p>
+</Callout>
+
+<KeyTakeaways
+  items={[
+    "Most agent readiness is basic website hygiene: access, plain text, clear forms.",
+    "Never put prices, hours or services only in images or PDFs.",
+    "Keep search and AI-answer crawlers allowed; block abuse, not assistants.",
+    "Partner platforms (booking, marketplace) are part of how agents reach you.",
+    "llms.txt and other AI-specific files are optional and unproven.",
+  ]}
+/>
+
+## Can AI find and read your site?
+
+<Checklist
+  title="Access"
+  items={[
+    "robots.txt allows Googlebot, Bingbot and OAI-SearchBot (check yourdomain.com/robots.txt).",
+    "Your firewall or CDN bot settings don't block verified search and AI-answer crawlers.",
+    "Key pages load without a login, pop-up wall or cookie banner that hides the content.",
+    "Pages render their main text in HTML, not only after heavy scripts run.",
+    "Your sitemap is submitted in Google Search Console and Bing Webmaster Tools.",
+  ]}
+/>
+
+Use our [AI crawler robots.txt generator](/tools/robots-txt-generator-ai-crawlers)
+if you are unsure what to allow, and the
+[AI crawler user-agents cheat sheet](/learn/ai-crawler-user-agents-cheat-sheet)
+to see what each bot does. Blocking crawlers is less of a shield than many
+think: a 2026 study found more than 99.5% of sites that blocked AI crawlers were
+still cited in Google's AI Overviews ([arXiv](https://arxiv.org/abs/2611.37645)).
+
+## Can AI understand what you offer?
+
+<Checklist
+  title="Facts in plain text"
+  items={[
+    "Each service has its own page with a clear name, what it includes and who it's for.",
+    "Prices or price ranges are in text on the page, not only in an image or PDF menu.",
+    "Hours, including holidays, are in text and match your Google, Bing and Apple listings.",
+    "Service areas are listed by town or ZIP code.",
+    "Policies an agent would check (cancellation, deposits, warranties, payment methods) are written out.",
+    "LocalBusiness structured data includes your name, address, phone, hours and URL, and matches the page.",
+  ]}
+/>
+
+<Callout variant="insight" title="Why plain text matters to agents">
+  <p>
+    An agent comparing three plumbers for a customer needs to read prices,
+    availability and service area quickly. If that information sits in a
+    photo of a flyer, the agent moves on to a competitor whose page states it.
+  </p>
+</Callout>
+
+## Can an agent take action?
+
+<Checklist
+  title="Actions"
+  items={[
+    "Phone numbers are clickable links, and email addresses are written out.",
+    "Booking or quote forms use standard fields with visible labels (Name, Phone, Date), not placeholder text alone.",
+    "Buttons say what they do: 'Request a quote', 'Book an appointment', not just 'Submit'.",
+    "The booking path takes as few steps as possible and doesn't require an account to ask a question.",
+    "Bot protection on forms is in place, and you test it yourself to make sure real people can still get through.",
+    "If you use a booking platform (OpenTable, Resy, Zocdoc, Calendly or similar), it's linked from your site and your listings.",
+  ]}
+/>
+
+Partners increasingly sit between the AI answer and the business. ChatGPT hands
+users to partners such as Fandango and Zocdoc, and Google's AI Mode lists Angi
+and Thumbtack among its Connected Apps, as covered in
+[Google AI Mode now routes home-service jobs through Angi and Thumbtack](/news/google-ai-mode-angi-thumbtack).
+If your trade has a dominant booking or marketplace platform, keeping that
+profile accurate is part of being agent ready.
+
+## Do your listings agree everywhere?
+
+<Checklist
+  title="Consistency"
+  items={[
+    "Google Business Profile, Bing Places, Apple Business and Yelp show the same name, address, phone and hours.",
+    "Your website matches those listings exactly.",
+    "Closed or moved locations are marked closed or updated everywhere.",
+    "Reviews are recent on more than one platform, with replies to recent ones.",
+  ]}
+/>
+
+Agents and assistants cross-check sources. When your website says you open at 8
+and your Google listing says 9, an agent may choose a competitor whose details
+agree. See [NAP consistency](/learn/nap-consistency) for the details.
+
+## How do I run the 15-minute self-test?
+
+<Steps
+  items={[
+    { title: "Ask the assistants", body: "Ask ChatGPT, Google AI Mode and Copilot to find a business like yours in your area, then ask for your prices, hours and how to book with you by name. Note anything wrong or missing." },
+    { title: "Read your site as text", body: "Open your main service page, select all and paste it into a plain text editor. If the prices, hours or service area aren't in that text, an agent may not see them either." },
+    { title: "Try your own form", body: "Complete your booking or quote form on a phone. Count the steps and note anything confusing, such as unlabeled fields or vague buttons." },
+    { title: "Fix the top three", body: "Start with whatever the assistants got wrong, then missing plain-text facts, then form friction." },
+  ]}
+/>
+
+## Where should I go next?
+
+To see whether AI is already sending you visitors, use
+[the new Search Console and GA4 AI reports](/learn/search-console-ai-overviews-ai-mode-report).
+To understand why your results vary from one check to the next, read
+[why ChatGPT recommends different businesses every time](/learn/why-ai-recommendations-change).
+For a broader review of your site, run the [AEO audit checklist](/tools/aeo-audit-checklist).

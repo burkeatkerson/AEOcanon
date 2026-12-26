@@ -1,0 +1,148 @@
+---
+title: "Bing Splits AI Training From AI Answers: What to Do Before March 1, 2027"
+slug: bing-ai-grounding-preferences
+summary: Microsoft is replacing NoArchive and NoCache with two new controls, AI Training and AI Grounding, so sites can block model training while still appearing in Copilot and Bing's AI answers. The new settings are honored from February 1, 2027, and sites relying on the old tags must act by March 1.
+category: platform-updates
+prediction: false
+author: burke-atkerson
+published: 2026-12-26
+updated: 2026-12-26
+sources:
+  - label: "Bing Blog — Your content, your choice: clearer preferences for training and grounding (Oct 30, 2026)"
+    url: https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/
+  - label: "BrightLocal — Local AI Visibility Study (Nov 13, 2026)"
+    url: https://www.brightlocal.com/research/local-ai-visibility-study/
+faqs:
+  - q: What is AI grounding in Bing?
+    a: "Microsoft defines grounding as using a page's content as input to help inform AI-generated responses in Bing, Copilot and Microsoft 365. It is separate from training a model, and separate from ranking in regular Bing results. Grounding is allowed by default."
+  - q: How do I block AI training on Bing but stay in Copilot answers?
+    a: "Add the AI Training preference to robots.txt (User-Agent: __usage__ai-training with Disallow: /) and leave AI Grounding at its default of Allow. Microsoft says these preferences do not change eligibility for regular Bing search results."
+  - q: What happens to NoArchive and NoCache in Bing?
+    a: "Microsoft will stop reading NoArchive and NoCache as training or grounding preferences after March 1, 2027. Pages that relied on them and have no new setting will default to Allow for grounding. Sites that want to keep restrictions must publish the new page-level setting and, if eligible, record a temporary preference in Bing Webmaster Tools before March 1."
+  - q: Should a small business block Bing AI grounding?
+    a: "Almost never. Grounding is how Copilot and Bing's AI answers read and cite your pages. Microsoft warns that restricting it means reduced brand visibility in AI experiences. Most small businesses should leave grounding allowed and decide separately whether to opt out of training."
+---
+
+**Microsoft is giving websites two separate AI controls in Bing: one for AI
+training and one for "grounding," which is using a page to inform AI answers in
+Copilot and Bing.** They replace the old NoArchive and NoCache tags for AI use.
+Microsoft starts honoring them on **February 1, 2027**, and sites still relying
+on the old tags have until **March 1, 2027** to switch
+([Bing Blog](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/)).
+
+<Callout variant="key" title="Why it matters">
+  <p>
+    For the first time, a site can tell Microsoft "don't train on my content,
+    but do use it to answer questions and cite me." For a small business that
+    wants to appear in Copilot without donating its content to model training,
+    that is the setting it has been missing.
+  </p>
+</Callout>
+
+<KeyTakeaways
+  items={[
+    "AI Training is set in robots.txt or on a page; AI Grounding is set page by page only.",
+    "Grounding is allowed by default. Restricting it reduces visibility in Microsoft's AI answers.",
+    "Neither setting changes eligibility for regular Bing search results, Microsoft says.",
+    "After March 1, 2027, NoArchive and NoCache no longer limit AI training or grounding.",
+    "Most small businesses need to do nothing, unless they use NoArchive or NoCache.",
+  ]}
+/>
+
+## What did Microsoft announce?
+
+In an October 30, 2026 post, Microsoft said publishers can now set training and
+grounding preferences independently "while remaining eligible for Bing search
+results." The two controls work differently.
+
+<ComparisonTable
+  rowHeaders
+  caption="Bing's two new AI controls"
+  columns={["Control", "What it covers", "Where you set it", "Options"]}
+  rows={[
+    ["AI Training", "Using your content to train AI models", "robots.txt (site or folder) or page level", "Allow or Disallow"],
+    ["AI Grounding", "Using your content to inform AI answers in Bing, Copilot and Microsoft 365", "Page level only (no site-wide setting)", "Allow (default), DisallowExtended, Disallow"],
+  ]}
+/>
+
+The middle grounding option, **DisallowExtended**, limits use to Microsoft's own
+AI experiences, such as Copilot and Microsoft 365, and excludes third-party
+products that ground answers through Microsoft's grounding services. **Disallow**
+blocks grounding entirely.
+
+## What is the syntax?
+
+To opt a whole site out of AI training in robots.txt, Microsoft uses a shared
+syntax from an IETF draft:
+
+```txt
+User-Agent: __usage__ai-training
+Disallow: /
+```
+
+To set preferences on a single page, use a meta tag or an HTTP header:
+
+```html
+<meta name="Bingbot" content="ai-training:disallow">
+<meta name="Bingbot" content="ai-grounding:disallow">
+```
+
+```txt
+X-Robots-Tag: Bingbot: ai-grounding:disallow
+```
+
+The other grounding value is `ai-grounding:disallowextended`. Microsoft notes
+that an Allow setting "does not override a robots.txt rule blocking Bingbot from
+crawling," and that publishing a setting takes effect only once Bing recrawls
+the page.
+
+## What is the timeline?
+
+<Timeline
+  caption="Bing's move from NoArchive and NoCache to AI Training and AI Grounding"
+  items={[
+    { label: "Oct 30, 2026", body: "Microsoft announces separate AI Training and AI Grounding preferences." },
+    { label: "Dec 15, 2026", body: "Temporary grounding preferences open in Bing Webmaster Tools, only for sites using NoArchive or NoCache on that date." },
+    { label: "Feb 1, 2027", body: "Bing starts honoring the new preferences as it crawls pages.", highlight: true },
+    { label: "Mar 1, 2027", body: "NoArchive and NoCache stop counting as training or grounding preferences. Pages that relied on them default to Allow for grounding until recrawled.", highlight: true },
+    { label: "Sep 30, 2027", body: "Temporary Bing Webmaster Tools preferences expire, or sooner if Bing recrawls the page and finds the new setting." },
+  ]}
+/>
+
+## What should a small business do?
+
+For most small businesses, the answer is **nothing, or almost nothing**.
+Grounding is how Copilot and Bing's AI answers read and cite your pages, and
+Microsoft warns that restricting it means "reduced brand visibility in AI
+experiences." Bing also matters beyond Microsoft: BrightLocal's 2026 local study
+found ChatGPT leans heavily on Bing and Yelp data when it recommends businesses
+([BrightLocal](https://www.brightlocal.com/research/local-ai-visibility-study/)).
+
+<Checklist
+  title="Before March 1, 2027"
+  items={[
+    "Check whether your site uses NoArchive or NoCache (some SEO plugins and themes add them). Search your page source for 'noarchive' and 'nocache'.",
+    "If you used them to keep content out of AI and still want that, publish the new page-level grounding setting and record a temporary preference in Bing Webmaster Tools.",
+    "If you don't mind your content being used for AI answers, you can leave them; after March 1 they stop limiting AI use.",
+    "Decide on training separately. Opting out in robots.txt does not remove you from Copilot answers.",
+    "Make sure robots.txt does not block Bingbot itself, or none of these settings matter.",
+  ]}
+/>
+
+<Callout variant="warning" title="No guarantees either way">
+  <p>
+    Microsoft says neither choice "guarantees inclusion, traffic, or payment."
+    Allowing grounding makes you eligible to be cited; it does not make you
+    cited. That still depends on how clearly your pages answer the questions
+    people ask.
+  </p>
+</Callout>
+
+## Where should I go next?
+
+For the full picture of AI crawlers and what each one does, see the
+[AI crawler user-agents cheat sheet](/learn/ai-crawler-user-agents-cheat-sheet),
+and build a safe robots.txt with our
+[AI crawler robots.txt generator](/tools/robots-txt-generator-ai-crawlers). To
+actually earn citations in Microsoft's AI answers, read
+[how to get cited by Copilot](/learn/get-cited-by-copilot).
