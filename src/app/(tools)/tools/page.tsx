@@ -222,17 +222,17 @@ export default function ToolsPage() {
                 Rather not wait — or not DIY?
               </span>
               <h3 className="text-[20px] font-medium">
-                We run every one of these for you.
+                We&rsquo;ll work through it with you.
               </h3>
               <p className="text-ink-2 max-w-[60ch] text-[14px]">
-                The done-for-you service uses this exact toolkit to rebuild your
-                site and keep you cited — month after month.
+                Our AI consulting starts with your business, then picks the
+                tools and fixes that fit it.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
               <BookCallButton size="md" label="Book a call →" />
-              <Button href="/pricing" variant="ghost" size="md">
-                See plans
+              <Button href="/ai-consulting" variant="ghost" size="md">
+                See AI consulting
               </Button>
             </div>
           </div>

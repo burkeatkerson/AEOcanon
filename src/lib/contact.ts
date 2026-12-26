@@ -6,8 +6,8 @@
 
 /** What a prospect is reaching out about. */
 export const CONTACT_INTERESTS = [
-  "Done-for-you AEO (monthly)",
-  "Website rebuild (one-time)",
+  "AI consulting",
+  "Getting recommended by AI (AEO)",
   "Not sure yet — need advice",
   "Something else",
 ] as const;

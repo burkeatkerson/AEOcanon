@@ -19,7 +19,7 @@ landing pages, and multiple custom tools** without the structure fighting you.
 Groups organize by concern and **do not affect URLs**:
 
 ```
-(marketing)/   home + landing pages          /            /pricing (future)
+(marketing)/   home + landing pages          /            /ai-consulting
 (content)/     editorial surfaces            /learn /paths /verticals /authors
 (tools)/       interactive tools             /audit  (+ future tools)
 (styleguide)/  brand + component references  /styleguide/* (noindex)

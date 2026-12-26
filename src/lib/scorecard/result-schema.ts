@@ -79,7 +79,7 @@ export const resultSchema = z.object({
   close: z
     .string()
     .describe(
-      "§6.7 The done-for-you close: a brief, confident pitch, intensity matched to their stakes.",
+      "§6.7 The consulting close: a brief, confident pitch, intensity matched to their stakes.",
     ),
 });
 

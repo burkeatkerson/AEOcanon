@@ -20,7 +20,7 @@ export type SaveStatus = "idle" | "saving" | "saved" | "error";
  * The full, gated result revealed after the email step. Branch-aware:
  * - has_website → grade + pillar breakdown + AI read + the matched playbook
  *   (primary) + a secondary nudge to the free site audit.
- * - no_website → starting-point read + AI read + the build/done-for-you offer
+ * - no_website → starting-point read + AI read + the AI consulting offer
  *   (primary) + the Foundations playbook (secondary).
  * Renders from client-computed data; only the AI read depends on the network.
  */
@@ -162,7 +162,7 @@ function BuildOffer() {
           {NO_WEBSITE.ctaBody}
         </p>
         <Link
-          href="/pricing"
+          href="/ai-consulting"
           className="bg-accent mt-5 inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-[15px] font-medium text-white transition-opacity hover:opacity-90"
         >
           {NO_WEBSITE.ctaButton} <ArrowRight className="size-4" aria-hidden />

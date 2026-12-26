@@ -15,7 +15,7 @@ export const mainNav: NavItem[] = [
   { href: "/learn", label: "AEO school" },
   { href: "/tools", label: "Tools" },
   { href: "/industries", label: "Industries" },
-  { href: "/pricing", label: "Pricing" },
+  { href: "/ai-consulting", label: "AI Consulting" },
 ];
 
 /**
@@ -25,7 +25,7 @@ export const mainNav: NavItem[] = [
  * instead.
  */
 export const navCtas = {
-  ghost: { href: "/pricing", label: "Done-for-you" },
+  ghost: { href: "/ai-consulting", label: "Work with us" },
 } as const;
 
 export interface FooterColumn {
@@ -37,8 +37,8 @@ export const footerNav: FooterColumn[] = [
   {
     title: "Services",
     links: [
-      { href: "/pricing", label: "Pricing" },
-      { href: "/pricing#gallery", label: "Portfolio" },
+      { href: "/ai-consulting", label: "AI Consulting" },
+      { href: "/ai-consulting#how", label: "How it works" },
       { href: "/contact", label: "Contact" },
     ],
   },

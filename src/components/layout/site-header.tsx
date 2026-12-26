@@ -39,14 +39,14 @@ export function SiteHeader() {
         <Container className="flex h-16 items-center gap-7">
           <Logo />
 
-          <nav aria-label="Primary" className="hidden md:block">
+          <nav aria-label="Primary" className="hidden lg:block">
             <ul className="flex items-center gap-[22px]">
               {mainNav.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
                     className={cn(
-                      "font-mono text-[12.5px] tracking-[0.02em] transition-colors",
+                      "font-mono text-[12.5px] tracking-[0.02em] whitespace-nowrap transition-colors",
                       isActive(pathname, item.href)
                         ? "text-ink"
                         : "text-muted hover:text-ink",
@@ -78,7 +78,7 @@ export function SiteHeader() {
               onClick={() => setOpen((v) => !v)}
               aria-label="Toggle menu"
               aria-expanded={open}
-              className="border-line-2 text-ink-2 grid size-9 place-items-center rounded-md border md:hidden"
+              className="border-line-2 text-ink-2 grid size-9 place-items-center rounded-md border lg:hidden"
             >
               {open ? (
                 <X className="size-4.5" />
@@ -91,7 +91,7 @@ export function SiteHeader() {
 
         {/* mobile panel */}
         {open ? (
-          <div className="border-line bg-bg border-t md:hidden">
+          <div className="border-line bg-bg border-t lg:hidden">
             <Container className="flex flex-col gap-1 py-4">
               {mainNav.map((item) => (
                 <Link
@@ -108,7 +108,7 @@ export function SiteHeader() {
                   {item.label}
                 </Link>
               ))}
-              <div className="mt-2 flex gap-3">
+              <div className="mt-2 flex gap-3 sm:hidden">
                 <Button href={navCtas.ghost.href} variant="ghost" size="sm">
                   {navCtas.ghost.label}
                 </Button>

@@ -23,8 +23,8 @@ const REASONS = [
     d: "See exactly how ChatGPT, Perplexity, and Google AI describe your business today — and what to fix first.",
   },
   {
-    t: "Done-for-you service",
-    d: "We rebuild your site and publish the content that keeps you the cited answer, month after month.",
+    t: "Customized AI consulting",
+    d: "We work out where AI is worth using in your business, set it up around the tools you already have, and train your team.",
   },
   {
     t: "Straight answers",

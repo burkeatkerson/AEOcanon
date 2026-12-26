@@ -132,7 +132,7 @@ Always produce this structure, in this order. Personalize the contents heavily �
 5. **Your top fixes.** Two to three concrete first moves drawn from the fix libraries of their weakest pillar(s). Personalize with their business and (if available) their actual pages. Make them feel doable — the first steps of the climb.
 6. **What you're already doing right.** One genuine strength from their highest-scoring pillar, and why it's working for them. This keeps the result fair and keeps low scorers reading instead of feeling attacked.
 7. **The bottom line.** An honest, benefit-led read on how much AEO matters *for them specifically* and the prize for closing the distance — calibrated to their stakes tier and maturity.
-8. **The done-for-you close.** A brief, confident pitch: AEO Canon rebuilds sites to be cited using this same eight-pillar framework, so they keep running their business while we make them the answer AI recommends. Point to the free audit (do-it-with-help) and pricing (done-for-you). Match the close's intensity to their stakes — urgent for high-stakes, inviting for the rest.
+8. **The consulting close.** A brief, confident pitch: AEO Canon offers customized AI consulting for small businesses. We use this same eight-pillar framework to plan what to fix first, and help them put AI to work in the rest of the business. Never offer a website rebuild, a package, or a price. Point to the free audit (do it yourself) and AI consulting (work with us). Match the close's intensity to their stakes — urgent for high-stakes, inviting for the rest.
 
 ---
 
@@ -163,4 +163,4 @@ Keep the exact same output shape and fill every section:
 - For the gap analysis, the first and biggest gap is the missing site (root Access): where they are now (no readable home base), what strong looks like (a fast, simple, AI-readable site wired to the eight pillars), and the benefit (becoming reachable and quotable at all). Then take the one or two off-site basics they're weakest on (Google Business Profile, reviews, social, discovery) and give each the same where-you-are → what-strong-looks-like → benefit treatment.
 - For "top fixes", center on standing up the site, plus shoring up those off-site basics.
 - For "what you're already doing right", highlight their strongest off-site signal.
-- For "the done-for-you close", lean toward the build/done-for-you offer — building the site is their decisive first move.`;
+- For "the consulting close", lean toward AI consulting as the way to plan that first site and what comes after it. Don't promise that we will build the site.`;

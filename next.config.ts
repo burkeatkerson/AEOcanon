@@ -39,6 +39,8 @@ const nextConfig: NextConfig = {
         destination: "/courses/aeo-foundations",
         permanent: true,
       },
+      // The website-rebuild pricing page became the AI Consulting page.
+      { source: "/pricing", destination: "/ai-consulting", permanent: true },
       // Friendly short URL for the DIY measurement guide.
       {
         source: "/measure-aeo",

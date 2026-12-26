@@ -68,9 +68,9 @@ export const NO_WEBSITE = {
     "Here's the honest read: answer engines like ChatGPT and Google's AI recommend businesses from pages they can crawl, quote, and trust. You're not behind — you just don't have that home base yet. Everything you already do off-site becomes the fuel once it's in place.",
   /** Headline on the bare (pre-email) screen. */
   bareHeadline: "You've got the makings — you just need a home base AI can read.",
-  /** Primary CTA toward the build / done-for-you offer. */
-  ctaTitle: "Let's build the site engines recommend.",
+  /** Primary CTA toward the AI consulting offer. */
+  ctaTitle: "Let's plan your first move together.",
   ctaBody:
-    "Our done-for-you build gives you a fast, AI-readable site wired to the eight pillars from day one — so you start getting named, not skipped.",
-  ctaButton: "See how we build it",
+    "Our AI consulting starts with your business: what your site needs to say so AI can read and recommend you, and where AI can save you time along the way.",
+  ctaButton: "See AI consulting",
 } as const;

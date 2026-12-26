@@ -83,7 +83,7 @@ export default async function IndustryPage({
   const guidesPane = (
     <div>
       <Link
-        href="/pricing"
+        href="/ai-consulting"
         className="mb-7 flex flex-wrap items-center justify-between gap-5 rounded-2xl border px-6 py-4 no-underline transition-transform hover:-translate-y-[1px]"
         style={{
           borderColor: color,
@@ -94,13 +94,14 @@ export default async function IndustryPage({
           <b className="text-ink">
             Right now, AI hands many of these searches to a competitor.
           </b>{" "}
-          We rebuild your site and run the content that fixes it — done for you.
+          We&rsquo;ll help you work out what to fix first, and where AI can save
+          you time.
         </span>
         <span
           className="font-mono text-[12px] font-medium whitespace-nowrap"
           style={{ color }}
         >
-          See how we fix it →
+          See AI consulting →
         </span>
       </Link>
 

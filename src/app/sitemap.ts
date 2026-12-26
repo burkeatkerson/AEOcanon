@@ -62,7 +62,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/glossary"), changeFrequency: "weekly", priority: 0.7 },
     { url: absoluteUrl("/news"), changeFrequency: "daily", priority: 0.8 },
     { url: absoluteUrl("/contact"), changeFrequency: "monthly", priority: 0.7 },
-    { url: absoluteUrl("/pricing"), changeFrequency: "monthly", priority: 0.8 },
+    {
+      url: absoluteUrl("/ai-consulting"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     {
       url: absoluteUrl("/whitepaper"),
       changeFrequency: "monthly",

@@ -493,17 +493,17 @@ export function definedTermSetNode(opts: {
 }
 
 /**
- * Service node for the productized AEO offering, with each pricing tier as a
- * recurring monthly Offer. We deliberately omit aggregateRating: the on-page
- * testimonials are illustrative, and Google's policy requires ratings to come
- * from genuine, verifiable reviews (consistent with reviewNode's stance).
+ * Service node for a quoted-to-order service. The ways of working are listed as
+ * an OfferCatalog with no prices, because each project is priced after a call.
+ * Add `price` here only if the page itself publishes one.
  */
-export function serviceOfferNode(opts: {
+export function serviceNode(opts: {
   name: string;
   description: string;
   path: string;
-  serviceType?: string;
-  tiers: { name: string; price: string; description: string }[];
+  serviceType: string;
+  audience: string;
+  offerings: { name: string; description: string }[];
 }): Service {
   return {
     "@type": "Service",
@@ -511,24 +511,21 @@ export function serviceOfferNode(opts: {
     name: opts.name,
     description: opts.description,
     url: absoluteUrl(opts.path),
-    ...(opts.serviceType ? { serviceType: opts.serviceType } : {}),
+    serviceType: opts.serviceType,
     provider: { "@id": ORG_ID },
-    offers: opts.tiers.map((tier) => ({
-      "@type": "Offer",
-      name: tier.name,
-      description: tier.description,
-      // Strip any currency symbol/commas to a bare numeric price.
-      price: tier.price.replace(/[^0-9.]/g, ""),
-      priceCurrency: "USD",
-      priceSpecification: {
-        "@type": "UnitPriceSpecification",
-        price: tier.price.replace(/[^0-9.]/g, ""),
-        priceCurrency: "USD",
-        unitText: "MONTH",
-      },
-      availability: "https://schema.org/InStock",
-      url: absoluteUrl(opts.path),
-    })),
+    audience: { "@type": "BusinessAudience", audienceType: opts.audience },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: opts.name,
+      itemListElement: opts.offerings.map((o) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: o.name,
+          description: o.description,
+        },
+      })),
+    },
   };
 }
 
