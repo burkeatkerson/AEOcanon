@@ -100,7 +100,7 @@ export function RobotsTxtGenerator() {
         Toggle each crawler to allow or block it. To be cited, you want the{" "}
         <span className="text-ok">Citations</span> bots allowed. Blocking{" "}
         <span className="text-muted">Training</span> bots is a rights choice — it
-        won&apos;t improve or remove your citations.
+        won’t improve or remove your citations.
       </p>
 
       <div className="mt-4 flex gap-2">

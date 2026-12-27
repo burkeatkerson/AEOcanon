@@ -234,7 +234,7 @@ export function SiteFooter() {
               href="/industries"
               className="text-accent mt-4 inline-block font-mono text-[11px]"
             >
-              All {verticals.length} industries &rarr;
+              All {verticals.length} industries →
             </Link>
           </div>
           <div>

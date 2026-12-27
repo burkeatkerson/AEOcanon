@@ -4,7 +4,7 @@ type CalloutVariant = "insight" | "tip" | "warning" | "key" | "definition";
 
 const VARIANTS: Record<
   CalloutVariant,
-  { container: string; head: string; defaultLabel: string }
+  { container: string; head: string; body?: string; defaultLabel: string }
 > = {
   insight: {
     container: "border-l-[3px] border-accent bg-accent-soft",
@@ -25,6 +25,8 @@ const VARIANTS: Record<
   key: {
     container: "bg-ink text-bg",
     head: "text-accent",
+    // `.prose` colors these tags with --ink, which is this box's background.
+    body: "[&_:is(p,li,strong,a)]:text-bg [&_code]:text-ink [&_code_a]:text-ink",
     defaultLabel: "Key point",
   },
   definition: {
@@ -61,7 +63,7 @@ export function Callout({
       >
         {title ?? v.defaultLabel}
       </p>
-      <div className="[&>:first-child]:mt-0 [&>:last-child]:mb-0">
+      <div className={cn("[&>:first-child]:mt-0 [&>:last-child]:mb-0", v.body)}>
         {children}
       </div>
     </div>

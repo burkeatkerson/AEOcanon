@@ -199,7 +199,7 @@ export default async function ToolDocPage({
           {/* How we review — methodology + independence */}
           <Callout variant="tip" title="How we review">
             <p>
-              This {doc.type} is compiled from each vendor&rsquo;s own
+              This {doc.type} is compiled from each vendor’s own
               documentation and current independent testing, and was last verified
               in {doc.verified ?? "2026"}; we re-check quarterly. Pricing and
               features in this space change fast — confirm current details on the

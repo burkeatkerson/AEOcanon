@@ -191,7 +191,7 @@ export default function WhitepaperPage() {
           <h2 id="foundation">5 · Layer One — Foundation</h2>
           <p>
             <strong>1 Access.</strong> A page is machine-readable or it is
-            invisible. Vercel/MERJ&rsquo;s analysis of 500M+ GPTBot requests
+            invisible. Vercel/MERJ’s analysis of 500M+ GPTBot requests
             found zero JavaScript execution — crawlers fetch raw HTML only.{" "}
             <strong>2 Alignment.</strong> Search queries were shorthand; AI
             queries are full conversations — use the question itself as the
@@ -223,7 +223,7 @@ export default function WhitepaperPage() {
 
           <h2 id="debunks">8 · What the evidence debunks</h2>
           <p>
-            <strong>Schema markup as a citation driver:</strong> Ahrefs&rsquo;
+            <strong>Schema markup as a citation driver:</strong> Ahrefs’
             1,885-page test found AI Overview citations <em>dropped</em> 4.6%
             after adding JSON-LD. Valuable for rich results — not a proven
             citation lever. <strong>llms.txt as a citation signal:</strong> only

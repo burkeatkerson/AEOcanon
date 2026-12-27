@@ -27,8 +27,40 @@ const prettyCodeOptions: PrettyCodeOptions = {
   keepBackground: false,
 };
 
+type ContentNode = {
+  type: string;
+  name?: string | null;
+  tagName?: string;
+  children?: ContentNode[];
+};
+
+/**
+ * Unwrap hand-written `<p>` tags that hold markdown paragraphs.
+ *
+ * MDX turns text on its own line inside `<Callout><p>…</p></Callout>` into a
+ * second paragraph, giving `<p><p>`. Browsers reject that, so React fails to
+ * hydrate (error #418), re-renders the page, and drops the `data-theme` that
+ * the layout script set on `<html>`, leaving the page unstyled.
+ */
+function rehypeUnwrapNestedParagraphs() {
+  const unwrap = (node: ContentNode) => {
+    if (!node.children) return;
+    node.children = node.children.flatMap((child) => {
+      unwrap(child);
+      const isLiteralParagraph =
+        child.type === "mdxJsxFlowElement" && child.name === "p";
+      const holdsParagraph = child.children?.some((c) => c.tagName === "p");
+      return isLiteralParagraph && holdsParagraph
+        ? (child.children ?? [])
+        : [child];
+    });
+  };
+  return unwrap;
+}
+
 // rehypeSlug must precede autolink so headings have ids to link to.
 const rehypePlugins: PluggableList = [
+  rehypeUnwrapNestedParagraphs,
   rehypeSlug,
   [rehypePrettyCode, prettyCodeOptions],
   [
