@@ -38,6 +38,7 @@ export const footerNav: FooterColumn[] = [
     title: "Services",
     links: [
       { href: "/ai-consulting", label: "AI Consulting" },
+      { href: "/ai-consulting/chatgpt-ads", label: "ChatGPT ads management" },
       { href: "/ai-consulting#pricing", label: "Packages & pricing" },
       { href: "/contact", label: "Contact" },
     ],

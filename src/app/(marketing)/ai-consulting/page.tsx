@@ -114,8 +114,8 @@ const PACKAGES: Package[] = [
       "Ad spend is separate from our fee",
     ],
     link: {
-      href: "/learn/chatgpt-ads-for-small-business",
-      label: "How ChatGPT ads work →",
+      href: "/ai-consulting/chatgpt-ads",
+      label: "See how we run ChatGPT ads →",
     },
     offer: { amount: 495, monthly: true },
   },

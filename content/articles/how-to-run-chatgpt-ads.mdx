@@ -1,0 +1,290 @@
+---
+title: "How to Run ChatGPT Ads: A Step-by-Step Guide for Small Businesses"
+slug: how-to-run-chatgpt-ads
+summary: Set up a ChatGPT ads campaign from start to finish, including the account, tracking, budget, bidding, context hints and the ads themselves. Includes example ads for a local business, the math on what a small budget buys, and what early advertisers are actually seeing.
+description: "Set up ChatGPT ads step by step: account, tracking, budget, bids, context hints and ad copy, plus what early results say about a small budget."
+topics:
+  - answer-engines
+  - local-aeo
+  - content-strategy
+author: burke-atkerson
+published: 2026-12-27
+updated: 2026-12-27
+schemaType: Article
+faqs:
+  - q: How do I start running ChatGPT ads?
+    a: "Go to ads.openai.com and sign in with an OpenAI account. Add your business details, a payment card and your logo, and complete account verification. Then create a campaign, add an ad group with context hints, write your ads and submit them for review. Approved ads can start running once billing, budget and campaign settings are in place."
+  - q: Can I target keywords with ChatGPT ads?
+    a: "No. ChatGPT ads use context hints, which are short phrases describing what you offer, who it helps and when it's useful. OpenAI says they are not exact-match keywords or targeting rules, and they don't guarantee your ad will show in a particular conversation. Use the campaign's location settings to control where ads run."
+  - q: How much money do I need to test ChatGPT ads?
+    a: "The standard US minimum is $25 a day, or about $750 a month. At $4 a click, that buys roughly 188 clicks, which is enough for an early read but not a firm answer. Set your budget from what a new customer is worth to you."
+  - q: Do ChatGPT ads work for small businesses?
+    a: "Nobody has solid numbers for local businesses yet. OpenAI says there are no performance benchmarks so far. In one study of 102 advertiser sites, a US visit from a ChatGPT ad earned $0.89, against $2.45 for a visit from a paid Google search ad. Treat it as a test, and judge it by paying customers."
+  - q: Can someone run ChatGPT ads for me?
+    a: "Yes. You can invite another person to your Ads Manager account with their own login and role, so a manager never needs your password. AEO Canon manages ChatGPT ads for small businesses for $495 a month, plus what you spend on the ads."
+---
+
+**To run ChatGPT ads, open an account at ads.openai.com, set up billing and
+tracking, then build one campaign that pays per click.** Write each ad group around
+a single customer need, start near the $25-a-day US minimum, and judge the test by
+paying customers, not clicks. Setup is the easy part. Making the money back is
+harder, and most of this guide is about that.
+
+<KeyTakeaways
+  items={[
+    "Everything runs through OpenAI's Ads Manager, at ads.openai.com. It's still in beta.",
+    "You describe your offer with context hints. There are no keywords to bid on.",
+    "New click campaigns use Target CPC, an average you aim for. It isn't a cap.",
+    "Set up tracking before you spend anything, including a way to tell good leads from bad ones.",
+    "Early results are mixed, so start small and decide in advance what would make you stop.",
+  ]}
+/>
+
+Not sure you should advertise at all? Start with
+[should your small business buy ChatGPT ads?](/learn/chatgpt-ads-for-small-business)
+It covers costs, restricted trades and when earning a free recommendation comes first.
+
+## What do I need before I start?
+
+<Checklist
+  title="Have these ready"
+  items={[
+    "One service or product to advertise, and a page on your site about exactly that",
+    "Your registered legal business name, address and a credit card",
+    "A square logo and at least one square photo",
+    "A way to count leads, such as a booking form or a phone number used only for these ads",
+    "A rough idea of what a new customer is worth to you",
+    "A check of OpenAI's ad policies for your trade",
+  ]}
+/>
+
+Your page also has to let OpenAI in. Ads can be rejected if the landing page blocks
+its crawlers, **OAI-AdsBot** and **OAI-SearchBot**
+([OpenAI Help](https://help.openai.com/en/articles/20001212-creating-ads-in-ads-manager)).
+Our [robots.txt generator](/tools/robots-txt-generator-ai-crawlers) can help with the
+second one. If a security service filters your traffic, ask your web person to check both.
+
+## How do I set up a ChatGPT ads campaign?
+
+### 1. Open your account
+
+Sign in at [ads.openai.com](https://ads.openai.com). You can enter your website and let
+Ads Manager draft a first ad, or skip that and go straight in. **Skip it if you aren't
+ready.** Ads created during signup can start running, and spending, once they pass
+review.
+
+Check your country, currency and time zone before you submit. They
+[can't be changed later](https://help.openai.com/en/articles/20001213-setting-up-your-ads-manager-account).
+
+### 2. Add billing and get verified
+
+Enter your registered legal name, since OpenAI uses it for billing and verification.
+You're charged after ads run, not before. Ads can't run until billing is set up, and
+they may not run until your account is verified.
+
+### 3. Set up tracking before you spend
+
+Do this now, because you can't go back and track last week's clicks. You have three
+options, and they work well together:
+
+- **Tagged links.** Add UTM tags to each ad's web address so your analytics can tell these visitors apart.
+- **OpenAI's pixel.** A snippet on your site that reports actions such as a form being sent. A server-side version, the Conversions API, does the same job.
+- **A dedicated phone number or booking link.** For a business that lives on phone calls, this may be the most useful of the three.
+
+### 4. Create one campaign
+
+Pick an objective. It decides how you pay, and you can't switch it later without
+making a new campaign.
+
+<ComparisonTable
+  rowHeaders
+  caption="ChatGPT ad objectives (OpenAI help center, December 2026)"
+  columns={["Objective", "You pay for", "Use it when"]}
+  rows={[
+    ["Views", "Every 1,000 times the ad is shown", "You want to be seen and don't need leads yet"],
+    ["Clicks", "Each valid click", "You're running a first test on a small budget"],
+    ["Conversions", "Clicks or views, never per lead", "Tracking works and leads come in steadily"],
+  ]}
+/>
+
+For a first test, choose **Clicks** and a **daily budget**. The daily figure is an
+average: OpenAI can spend up to twice that on a busy day, but no more than seven times
+that in a week
+([OpenAI Help](https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads)).
+
+### 5. Set your location
+
+Select the United States, then narrow to the cities or ZIP codes you serve. Don't rely
+on excluding other places. OpenAI warns that excluding other countries doesn't limit
+your ads to this one.
+
+### 6. Set your bid
+
+New click campaigns use **Target CPC**, the average you'd like to pay per click. Some
+clicks will cost more and some less. The older Max CPC setting, which did cap each bid,
+[retires the week of January 4, 2027](https://help.openai.com/en/articles/20001634-bidding-strategies-and-how-pricing-works-in-chatgpt-ads),
+so ignore tutorials that tell you to use it.
+
+Work out your number from your own business:
+
+<Steps
+  items={[
+    { title: "Start with profit per job", body: "Say a typical job leaves you $400." },
+    { title: "Turn it into a value per lead", body: "If you win one in four leads, each lead is worth up to $100." },
+    { title: "Turn that into a value per click", body: "If 5 in 100 visitors get in touch, a click is worth up to $5. That's break-even, so aim lower." },
+  ]}
+/>
+
+Those figures are only an example. If you don't know how many visitors turn into leads,
+the test will tell you.
+
+### 7. Build ad groups around customer needs
+
+Give each need its own ad group. OpenAI's example is a plumber who separates emergency
+repairs from routine maintenance, because those customers want different things
+([OpenAI Help](https://help.openai.com/en/articles/20001211-creating-ad-groups-for-chatgpt-ads)).
+
+Then add **context hints**, which are short phrases that tell ChatGPT when your ad would
+be useful. Cover what you offer, who it's for and when they need it. Stick to one idea
+per hint, and keep the facts current.
+
+<BeforeAfter
+  label="Context hints for an HVAC company"
+  beforeLabel="Too thin"
+  before="furnace repair, HVAC, heating, best HVAC company"
+  afterLabel="Useful"
+  after="Same-day furnace repair for homeowners in Tulsa whose heat has stopped working"
+  note="The first is a keyword list. The second says what you do, who it's for and when they'd need it."
+/>
+
+A hint doesn't control where your ad runs. "Only show this in Tulsa" does nothing here.
+That's what the location setting is for.
+
+### 8. Write several different ads
+
+Keep them short. OpenAI recommends **titles of 16 to 24 characters** and **copy of 32 to
+48**, with limits of 50 and 100
+([OpenAI Help](https://help.openai.com/en/articles/20001209-launching-campaigns-in-ads-manager)).
+Write a few versions that each make a different point, since rewording one message
+teaches you nothing.
+
+<ComparisonTable
+  rowHeaders
+  caption="Example ads for a plumber (made up for illustration)"
+  columns={["Angle", "Title", "Copy"]}
+  rows={[
+    ["Weak", "Smith Plumbing", "Quality service you can count on"],
+    ["Speed", "24/7 Emergency Plumber", "Burst pipe? $89 call-out, day or night"],
+    ["Prevention", "Water Heater Checkups", "Yearly service that catches leaks early"],
+  ]}
+/>
+
+Send each ad to the page about that service, not your homepage. The price and offer on
+the page have to match the ad.
+
+### 9. Submit, then leave it alone for a day
+
+Every ad is reviewed before it runs. If one isn't serving, hover over its status to see
+why. OpenAI says to give a new campaign at least 24 hours before reporting that nothing
+is showing.
+
+<Callout variant="insight" title="Want it done for you?">
+  We set up, run and adjust ChatGPT ads for small businesses for $495 a month,
+  plus what you spend on ads. It starts with a free consultation, and if ads
+  aren't a good fit for you, we'll say so. [See how managed ChatGPT ads
+  work](/ai-consulting/chatgpt-ads).
+</Callout>
+
+## What does a small budget buy?
+
+Fewer leads than you might hope, so do the math first. This table assumes $4 a click and
+5 leads from every 100 clicks. Put in your own numbers when you have them.
+
+<ComparisonTable
+  rowHeaders
+  caption="What a month of ChatGPT ads might buy (example math, not a forecast)"
+  columns={["Daily budget", "Monthly spend", "Clicks at $4", "Leads at 5%", "Cost per lead"]}
+  rows={[
+    ["$25 (US minimum)", "$750", "About 188", "About 9", "$80"],
+    ["$50", "$1,500", "375", "About 19", "$80"],
+    ["$100", "$3,000", "750", "About 38", "$80"],
+  ]}
+/>
+
+Your cost per click could be quite different. Published tests range from $1.72 a click
+([Opascope](https://opascope.com/insights/chatgpt-ads-benchmarks/)) to $9.89
+([Zenox Media](https://zenoxmedia.com/research/chatgpt-ads-benchmarks)).
+
+## Are ChatGPT ads working for other businesses?
+
+For some, but the early numbers are sobering. OpenAI says it has
+[no performance benchmarks yet](https://help.openai.com/en/articles/20001220-chatgpt-ads-faq-for-advertisers),
+and we found no solid data on local service businesses. Here's what has been published:
+
+- **Few people click.** The US click rate was about 0.73% through mid-September ([Search Engine Journal](https://www.searchenginejournal.com/chatgpt-ad-ctr-markets-report/591384/)).
+- **Visits earned less than Google's.** Across 102 advertiser sites, a US visit from a ChatGPT ad brought in $0.89, against $2.45 from a paid Google search ad ([Search Engine Journal](https://www.searchenginejournal.com/google-search-chatgpt-ad-revenue-per-visit/595596/)).
+- **Results vary widely.** Of 30 large brands, 52% struggled to earn back their spending, while 26% matched or beat Google Ads ([Search Engine Journal](https://www.searchenginejournal.com/chatgpt-ads-are-growth-fast-but-are-advertisers-seeing-results/598052/)).
+
+OpenAI told Search Engine Journal that the 102-site study covers an earlier period and a
+small sample, and that it has launched better bidding tools since.
+
+<Callout variant="warning" title="Cheap leads can still be worthless">
+  One bankruptcy lawyer got up to 20 leads a month at a low cost, and after two
+  months had not signed a single client. People were asking for work the firm
+  didn't take. In Ads Manager, those leads would have looked like a success
+  ([Search Engine Journal](https://www.searchenginejournal.com/chatgpt-ads-are-growth-fast-but-are-advertisers-seeing-results/598052/)).
+</Callout>
+
+## What should I check once ads are running?
+
+Look once or twice a week. Daily changes on a small budget are mostly noise.
+
+<Steps
+  items={[
+    { title: "Are the ads serving?", body: "Check status and any bid warnings. If nothing is showing, your target may be too low." },
+    { title: "Which ad group gets leads?", body: "Compare leads, not clicks. Move budget toward the need that brings in real inquiries." },
+    { title: "Were the leads any good?", body: "Write down who called, what they wanted and whether they bought. If they want something you don't offer, fix the ad or the page." },
+    { title: "What did a customer cost?", body: "Divide total spend by new customers and compare it with your other advertising." },
+    { title: "Keep going or stop?", body: "Set a spending limit before you start. If you reach it with no paying customers, stop and work out why." },
+  ]}
+/>
+
+The numbers don't update together. OpenAI says clicks refresh about every 15 minutes,
+spend can lag 7 to 8 hours, and conversions can take 24 to 48 hours
+([OpenAI Help](https://help.openai.com/en/articles/20001214-measuring-campaign-performance-in-ads-manager)).
+Don't panic over a morning that shows clicks and no spend.
+
+## Should I run them myself or have them managed?
+
+<DecisionBlock
+  title="Run it yourself or hand it over?"
+  options={[
+    {
+      label: "running it yourself",
+      when: [
+        "You've run Google or Facebook ads before.",
+        "You have an hour or two a week for it.",
+        "You can set up tracking on your own website.",
+        "You're testing with the smallest budget possible.",
+      ],
+    },
+    {
+      label: "managed ads",
+      when: [
+        "You'd rather spend that time on customers.",
+        "Tracking and landing pages are where you'd get stuck.",
+        "You plan to spend enough that mistakes get expensive.",
+        "You want someone to tell you plainly if it isn't working.",
+      ],
+    },
+  ]}
+/>
+
+If you hire anyone, keep the ad account in your own business's name and invite them to
+it. Ads Manager has separate roles for admins, members and viewers, so nobody needs your
+password, and your history stays with you if you part ways.
+
+We offer this as a service: [ChatGPT ads, managed for you](/ai-consulting/chatgpt-ads),
+at $495 a month plus ad spend. To see how ads compare with earning the recommendation
+itself, read [ads in AI answers](/learn/ads-in-ai-answers). For the free side, see
+[how to get ChatGPT to recommend your local business](/learn/chatgpt-local-recommendations).
