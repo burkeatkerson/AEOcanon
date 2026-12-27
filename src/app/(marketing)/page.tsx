@@ -117,7 +117,7 @@ export default function HomePage() {
                   className="inline-block size-[7px] rounded-full"
                   style={{ background: "var(--ok)" }}
                 />
-                No signup to see your score · results in ~60 seconds
+                The first call is free · we’ll check how AI describes you
               </p>
             </div>
 
