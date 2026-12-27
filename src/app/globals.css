@@ -7,10 +7,15 @@
  */
 
 :root {
-  /* Font stacks. The --font-* vars are provided by next/font (see layout.tsx). */
-  --serif: var(--font-newsreader), Georgia, serif;
-  --sans: var(--font-spline), system-ui, sans-serif;
-  --mono: var(--font-jetbrains), ui-monospace, monospace;
+  /*
+   * Font stacks. The --font-* vars are provided by next/font (see layout.tsx).
+   * "Extended" comes first because each --font-* var ends in a system fallback;
+   * its unicode-range limits it to letters outside basic Latin.
+   */
+  --serif: "Newsreader Extended", var(--font-newsreader), Georgia, serif;
+  --sans: "Spline Sans Extended", var(--font-spline), system-ui, sans-serif;
+  --mono:
+    "JetBrains Mono Extended", var(--font-jetbrains), ui-monospace, monospace;
 }
 
 [data-theme="light"] {

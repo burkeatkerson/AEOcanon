@@ -62,7 +62,8 @@ Rule of thumb: **primitive** (`ui/`) → **block** (`library/` or `sections/`) �
 - **Theme** is the `data-theme` attribute, set before paint by the inline script
   in `layout.tsx` and toggled by `brand/ThemeToggle`. Persisted to `localStorage`.
 - **Fonts**: Newsreader (serif), Spline Sans (sans), JetBrains Mono (mono) via
-  `next/font` → `--font-*` → `--serif/--sans/--mono`.
+  `next/font/local` → `--font-*` → `--serif/--sans/--mono`. The files live in
+  `src/app/fonts`, so builds don't fetch from Google.
 - Visual references live at `/styleguide/brand` and `/styleguide/library`, built
   from the same components the site ships (no drift). The original static design
   lives in `Design/` for reference.

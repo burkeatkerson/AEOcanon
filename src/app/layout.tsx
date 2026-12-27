@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Newsreader, Spline_Sans, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import "./fonts/extended.css";
 import "./globals.css";
 import { SITE_URL, siteConfig } from "@/lib/site";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -11,24 +12,37 @@ import { ThemeToggle } from "@/components/brand/theme-toggle";
 import { JsonLd } from "@/components/seo/json-ld";
 import { graph, organizationNode, websiteNode } from "@/lib/structured-data";
 
-const serif = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+// The font files live in ./fonts so a build never depends on Google Fonts.
+// next/font/google fails when Google returns extensionless font URLs:
+// https://github.com/vercel/next.js/issues/99114
+const newsreader = localFont({
+  src: [
+    {
+      path: "./fonts/newsreader-latin.woff2",
+      weight: "400 600",
+      style: "normal",
+    },
+    {
+      path: "./fonts/newsreader-italic-latin.woff2",
+      weight: "400 600",
+      style: "italic",
+    },
+  ],
   variable: "--font-newsreader",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const sans = Spline_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const splineSans = localFont({
+  src: "./fonts/spline-sans-latin.woff2",
+  weight: "400 600",
   variable: "--font-spline",
   display: "swap",
 });
 
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const jetbrainsMono = localFont({
+  src: "./fonts/jetbrains-mono-latin.woff2",
+  weight: "400 500",
   variable: "--font-jetbrains",
   display: "swap",
 });
@@ -66,7 +80,7 @@ export default function RootLayout({
     <html
       lang="en"
       data-theme-default="light"
-      className={`${serif.variable} ${sans.variable} ${mono.variable} h-full`}
+      className={`${newsreader.variable} ${splineSans.variable} ${jetbrainsMono.variable} h-full`}
       suppressHydrationWarning
     >
       <body className="flex min-h-full flex-col">
