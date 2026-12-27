@@ -15,12 +15,13 @@ import {
   faqNode,
   graph,
   serviceNode,
+  type OfferPrice,
 } from "@/lib/structured-data";
 
 const PATH = "/ai-consulting";
 
 const DESCRIPTION =
-  "Customized AI consulting for small businesses. We find where AI is worth using in your business, set it up around the tools you already have, and train your team to run it.";
+  "Customized AI consulting for small businesses: AI ads management, AEO website and content rebuilds, AI integration, and custom software. Starts with a free consultation and AEO review.";
 
 export const metadata: Metadata = buildMetadata({
   title: "AI Consulting for Small Businesses",
@@ -86,47 +87,96 @@ const EXAMPLES = [
   },
 ];
 
-const WAYS = [
+interface Package {
+  name: string;
+  /** Display price. Keep in step with `offer`, which feeds the JSON-LD. */
+  price: string;
+  per: string;
+  note?: string;
+  d: string;
+  features: string[];
+  link?: { href: string; label: string };
+  offer: OfferPrice;
+}
+
+const PACKAGES: Package[] = [
   {
-    name: "AI roadmap",
-    d: "For owners who want a clear plan before they spend money on tools.",
+    name: "AI Ads Management",
+    price: "$495",
+    per: "/ month",
+    note: "plus ad spend",
+    d: "We manage your ads on AI-based ad platforms, such as ChatGPT ads.",
     features: [
-      "A walk-through of how your business runs today",
-      "A short, ranked list of where AI is worth using",
-      "Tool picks that fit your budget and current software",
-      "A plain-English plan you can follow with or without us",
+      "Ongoing ads management",
+      "Ad spend is on top of the monthly fee",
     ],
+    link: {
+      href: "/learn/chatgpt-ads-for-small-business",
+      label: "How ChatGPT ads work →",
+    },
+    offer: { amount: 495, monthly: true },
   },
   {
-    name: "Hands-on setup",
-    d: "For owners who know what they want fixed and need it working.",
+    name: "AEO Website & Content",
+    price: "$1,200",
+    per: "/ month",
+    d: "Your website and content, rebuilt so AI can read, quote, and recommend your business.",
     features: [
-      "Real tasks from your business, set up and tested with you",
-      "Built around the tools you already use wherever possible",
-      "Training for the people who will use it",
-      "Written instructions your team can follow",
+      "AEO-optimized website rebuild",
+      "Rebuild of your existing content",
+      "New hand-written content every month",
+      "2 hours of consulting every month",
     ],
+    offer: { amount: 1200, monthly: true },
   },
   {
-    name: "Ongoing advisor",
-    d: "For owners who want someone to call as the tools keep changing.",
+    name: "AI Integration Consulting",
+    price: "$2,400",
+    per: "/ 6 weeks",
+    d: "Hands-on consulting to bring AI into the way your business runs.",
     features: [
-      "Regular check-ins on what is working and what isn't",
-      "A straight opinion on new tools before you buy them",
-      "Changes as your team and workload change",
-      "Help staying visible in AI answers",
+      "Six 90-minute sessions",
+      "Completed over 6 weeks",
+      "Customized for your business",
     ],
+    offer: { amount: 2400 },
   },
 ];
 
+const BUNDLE: Package = {
+  name: "All Three Together",
+  price: "$3,000",
+  per: "/ month",
+  note: "plus ad spend",
+  d: "AI ads, your AEO website and content, and AI integration consulting in one monthly package.",
+  features: [
+    "AI ads management",
+    "AEO website and content rebuild, with new hand-written content every month",
+    "AI integration consulting, in two 60- to 90-minute sessions every month",
+  ],
+  offer: { amount: 3000, monthly: true },
+};
+
+const CUSTOM: Package = {
+  name: "Custom AI Software",
+  price: "$9,000–$21,000",
+  per: "",
+  d: "A custom software solution for your company, fully integrated with AI.",
+  features: [
+    "Connects and automates the way your company works",
+    "Built to adapt as AI platforms change, so you can take advantage of the latest ones",
+  ],
+  offer: { min: 9000, max: 21000 },
+};
+
 const PROCESS = [
   {
-    t: "Free call",
-    d: "Tell us how the business runs and where the time goes. If AI isn't the answer, we'll say so.",
+    t: "Free consultation and AEO review",
+    d: "Tell us how the business runs, and we'll review how AI describes it today. If AI isn't the answer, we'll say so.",
   },
   {
-    t: "A scope written for you",
-    d: "You see what we would do, which tools we'd use, and the price before you commit to anything.",
+    t: "Choose what fits",
+    d: "Pick a package, or have us scope custom software. You'll know the price before you commit to anything.",
   },
   {
     t: "Set it up together",
@@ -141,11 +191,15 @@ const PROCESS = [
 const FAQ = [
   {
     q: "What does AI consulting for a small business include?",
-    a: "It includes finding where AI is worth using in your business, choosing tools, setting them up around how you already work, and training your team. The mix depends on you: some owners only need a plan, and others want help putting it in place.",
+    a: "It can include managing your ads on AI platforms, rebuilding your website and content so AI recommends you, and bringing AI into your daily work. You can choose one package, combine all three, or have custom software built for your company.",
   },
   {
     q: "How much does it cost?",
-    a: "It depends on the work, so there is no standard price list. The first call is free. After that you get a scope and a price written for your business, and you see both before you commit to anything.",
+    a: "The consultation and AEO review are free. AI ads management is $495 a month plus ad spend, the AEO website and content package is $1,200 a month, and six weeks of AI integration consulting is $2,400. All three together are $3,000 a month plus ad spend. Custom AI software runs from $9,000 to $21,000.",
+  },
+  {
+    q: "Will I pay for travel?",
+    a: "Only if the work requires a visit to your facilities. In that case a $250 per diem covers all of the consultant's travel for the full estimated number of days. It must be paid in advance, at least 48 hours before travel, or the consulting agreement will be canceled.",
   },
   {
     q: "Do I need to be technical?",
@@ -161,9 +215,64 @@ const FAQ = [
   },
   {
     q: "Is this the same as Answer Engine Optimization (AEO)?",
-    a: "AEO is one part of it. AEO helps AI assistants find and recommend your business to new customers. AI consulting also covers how you use AI inside the business, from customer replies to paperwork.",
+    a: "AEO is one part of it. AEO helps AI assistants find and recommend your business to new customers. AI consulting also covers how you use AI inside the business, from customer replies to paperwork, and advertising on AI platforms.",
   },
 ];
+
+function PackageCard({
+  pkg,
+  featured = false,
+  badge,
+}: {
+  pkg: Package;
+  featured?: boolean;
+  badge?: string;
+}) {
+  return (
+    <div
+      className={`relative flex flex-col rounded-2xl border p-7 ${
+        featured ? "border-accent bg-panel" : "border-line bg-paper"
+      }`}
+    >
+      {badge ? (
+        <span className="bg-accent absolute -top-3 left-7 rounded-full px-3 py-1 text-[12px] font-medium text-white">
+          {badge}
+        </span>
+      ) : null}
+      <h3 className="text-[19px] leading-snug font-medium">{pkg.name}</h3>
+      <div className="mt-3 flex flex-wrap items-baseline gap-x-2">
+        <span className="font-serif text-[clamp(34px,4vw,42px)] leading-none tracking-[-0.02em] whitespace-nowrap">
+          {pkg.price}
+        </span>
+        {pkg.per ? (
+          <span className="text-muted text-[15px]">{pkg.per}</span>
+        ) : null}
+      </div>
+      {pkg.note ? (
+        <p className="text-muted mt-1.5 text-[13.5px]">{pkg.note}</p>
+      ) : null}
+      <p className="text-ink-2 mt-4 text-[14.5px] leading-relaxed">{pkg.d}</p>
+      <ul className="border-line mt-5 flex flex-1 flex-col gap-2.5 border-t pt-5">
+        {pkg.features.map((f) => (
+          <li key={f} className="text-ink-2 flex gap-2.5 text-[14px]">
+            <span aria-hidden="true" className="text-accent font-bold">
+              ✓
+            </span>
+            {f}
+          </li>
+        ))}
+      </ul>
+      {pkg.link ? (
+        <Link
+          href={pkg.link.href}
+          className="text-accent mt-5 text-[14px] underline-offset-4 hover:underline"
+        >
+          {pkg.link.label}
+        </Link>
+      ) : null}
+    </div>
+  );
+}
 
 export default function AiConsultingPage() {
   const founder = getAuthor("burke-atkerson");
@@ -175,7 +284,11 @@ export default function AiConsultingPage() {
       path: PATH,
       serviceType: "AI consulting",
       audience: "Small businesses",
-      offerings: WAYS.map((w) => ({ name: w.name, description: w.d })),
+      offerings: [...PACKAGES, BUNDLE, CUSTOM].map((p) => ({
+        name: p.name,
+        description: p.d,
+        price: p.offer,
+      })),
     }),
     faqNode(PATH, FAQ),
     breadcrumbNode([{ name: "AI Consulting", path: PATH }]),
@@ -194,15 +307,15 @@ export default function AiConsultingPage() {
             </em>
           </h1>
           <p className="text-ink-2 mt-5 text-[19px] leading-relaxed">
-            We help small-business owners work out where AI is worth using, set
-            it up around the tools and people they already have, and train the
-            team to run it. There&rsquo;s no standard package. The plan starts
-            with how your business actually works.
+            We help small-business owners get recommended by AI, advertise on
+            it, and use it to run the business. Choose a package or have us
+            build something custom. Either way, it starts with a free
+            consultation and AEO review.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <BookCallButton size="lg" label="Book your free call →" />
-            <Button href="#help" variant="ghost" size="lg">
-              What we can help with
+            <BookCallButton size="lg" label="Book your free consultation →" />
+            <Button href="#pricing" variant="ghost" size="lg">
+              See packages &amp; pricing
             </Button>
           </div>
         </Container>
@@ -227,6 +340,43 @@ export default function AiConsultingPage() {
               </p>
             </div>
           ))}
+        </div>
+      </Section>
+
+      {/* packages & pricing */}
+      <Section id="pricing">
+        <SectionHead title="Packages &amp; pricing" />
+        <div className="border-line-2 bg-accent-soft mb-8 flex flex-wrap items-center justify-between gap-5 rounded-2xl border px-7 py-6">
+          <div>
+            <h3 className="text-[21px] font-medium">
+              Start with a free consultation &amp; AEO review
+            </h3>
+            <p className="text-ink-2 mt-1 max-w-[62ch] text-[14.5px] leading-relaxed">
+              We&rsquo;ll talk through your business, look at how AI describes
+              and recommends it today, and help you choose what fits.
+            </p>
+          </div>
+          <BookCallButton size="md" label="Book your free consultation →" />
+        </div>
+        <div className="grid gap-5 lg:grid-cols-3">
+          {PACKAGES.map((pkg) => (
+            <PackageCard key={pkg.name} pkg={pkg} />
+          ))}
+        </div>
+        <div className="mt-8 grid gap-x-5 gap-y-8 lg:grid-cols-2">
+          <PackageCard pkg={BUNDLE} featured badge="Includes all three" />
+          <PackageCard pkg={CUSTOM} />
+        </div>
+        <div className="border-line mt-8 border-t pt-6">
+          <h3 className="text-[16px] font-medium">
+            Travel, when it&rsquo;s needed: $250 per day
+          </h3>
+          <p className="text-ink-2 mt-1.5 max-w-[78ch] text-[14.5px] leading-relaxed">
+            If the work requires a visit to your facilities, a $250 per diem
+            covers all of the consultant&rsquo;s travel for the full estimated
+            number of days. It must be paid in advance, at least 48 hours before
+            travel, or the consulting agreement will be canceled.
+          </p>
         </div>
       </Section>
 
@@ -274,50 +424,6 @@ export default function AiConsultingPage() {
               </li>
             ))}
           </ul>
-        </div>
-      </Section>
-
-      {/* ways to work together */}
-      <Section id="ways">
-        <SectionHead
-          title="Ways to work together"
-          eyebrow="Combine or change them to fit"
-        />
-        <div className="grid gap-5 lg:grid-cols-3">
-          {WAYS.map((way) => (
-            <div
-              key={way.name}
-              className="border-line bg-paper flex flex-col rounded-2xl border p-7"
-            >
-              <h3 className="font-serif text-[25px] leading-tight tracking-[-0.01em]">
-                {way.name}
-              </h3>
-              <p className="text-ink-2 mt-2.5 text-[14.5px] leading-relaxed">
-                {way.d}
-              </p>
-              <ul className="border-line mt-5 flex flex-col gap-2.5 border-t pt-5">
-                {way.features.map((f) => (
-                  <li key={f} className="text-ink-2 flex gap-2.5 text-[14px]">
-                    <span aria-hidden="true" className="text-accent font-bold">
-                      ✓
-                    </span>
-                    {f}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-        <div className="border-line-2 bg-accent-soft mt-5 flex flex-wrap items-center justify-between gap-5 rounded-2xl border px-7 py-6">
-          <div>
-            <h3 className="text-[20px] font-medium">What does it cost?</h3>
-            <p className="text-ink-2 mt-1 max-w-[62ch] text-[14.5px] leading-relaxed">
-              That depends on the work, so we price each project after we
-              understand it. The first call is free, and you&rsquo;ll see the
-              scope and the price before you commit to anything.
-            </p>
-          </div>
-          <BookCallButton size="md" label="Book your free call →" />
         </div>
       </Section>
 
@@ -404,12 +510,12 @@ export default function AiConsultingPage() {
             <>
               Find out where AI fits in your business.{" "}
               <em className="text-accent [font-style:italic] sm:block">
-                The first call is free.
+                The consultation is free.
               </em>
             </>
           }
-          description="Bring the job you're tired of doing by hand. We'll talk through whether AI can help."
-          primary={{ href: "/contact", label: "Book a free call →" }}
+          description="Bring your questions. We'll review how AI sees your business and talk through what would help most."
+          primary={{ href: "/contact", label: "Book your free consultation →" }}
           secondary={{ href: "/industries", label: "Find your industry" }}
         />
       </Section>

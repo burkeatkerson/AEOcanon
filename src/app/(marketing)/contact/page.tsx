@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
 
 const REASONS = [
   {
-    t: "A free AEO audit",
+    t: "A free consultation and AEO review",
     d: "See exactly how ChatGPT, Perplexity, and Google AI describe your business today — and what to fix first.",
   },
   {

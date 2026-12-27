@@ -492,10 +492,40 @@ export function definedTermSetNode(opts: {
   };
 }
 
+/** A flat price (one-time unless `monthly`) or a from/to range, in USD. */
+export type OfferPrice =
+  { amount: number; monthly?: boolean } | { min: number; max: number };
+
+function offerPriceFields(price: OfferPrice) {
+  if ("min" in price) {
+    return {
+      priceSpecification: {
+        "@type": "PriceSpecification" as const,
+        minPrice: price.min,
+        maxPrice: price.max,
+        priceCurrency: "USD",
+      },
+    };
+  }
+  return {
+    price: price.amount,
+    priceCurrency: "USD",
+    ...(price.monthly
+      ? {
+          priceSpecification: {
+            "@type": "UnitPriceSpecification" as const,
+            price: price.amount,
+            priceCurrency: "USD",
+            unitText: "MONTH",
+          },
+        }
+      : {}),
+  };
+}
+
 /**
- * Service node for a quoted-to-order service. The ways of working are listed as
- * an OfferCatalog with no prices, because each project is priced after a call.
- * Add `price` here only if the page itself publishes one.
+ * Service node with its packages as an OfferCatalog. Prices here must match the
+ * ones shown on the page.
  */
 export function serviceNode(opts: {
   name: string;
@@ -503,7 +533,7 @@ export function serviceNode(opts: {
   path: string;
   serviceType: string;
   audience: string;
-  offerings: { name: string; description: string }[];
+  offerings: { name: string; description: string; price: OfferPrice }[];
 }): Service {
   return {
     "@type": "Service",
@@ -519,6 +549,7 @@ export function serviceNode(opts: {
       name: opts.name,
       itemListElement: opts.offerings.map((o) => ({
         "@type": "Offer",
+        ...offerPriceFields(o.price),
         itemOffered: {
           "@type": "Service",
           name: o.name,
