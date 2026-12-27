@@ -21,7 +21,7 @@ import {
 const PATH = "/ai-consulting";
 
 const DESCRIPTION =
-  "Customized AI consulting for small businesses: AI ads management, AEO website and content rebuilds, AI integration, and custom software. Starts with a free consultation and AEO review.";
+  "Customized AI consulting for small businesses. Get recommended by AI, advertise on it, and put it to work. Starts with a free consultation and AEO review.";
 
 export const metadata: Metadata = buildMetadata({
   title: "AI Consulting for Small Businesses",
@@ -93,6 +93,8 @@ interface Package {
   price: string;
   per: string;
   note?: string;
+  /** The outcome, in one short line. */
+  lead: string;
   d: string;
   features: string[];
   link?: { href: string; label: string };
@@ -105,10 +107,11 @@ const PACKAGES: Package[] = [
     price: "$495",
     per: "/ month",
     note: "plus ad spend",
-    d: "We manage your ads on AI-based ad platforms, such as ChatGPT ads.",
+    lead: "Show up while customers are asking.",
+    d: "People ask ChatGPT who to hire and what to buy. We run your ads there and on other AI platforms, so you can reach them without learning a new ad system.",
     features: [
-      "Ongoing ads management",
-      "Ad spend is on top of the monthly fee",
+      "Ongoing management of your AI ads",
+      "Ad spend is separate from our fee",
     ],
     link: {
       href: "/learn/chatgpt-ads-for-small-business",
@@ -120,10 +123,11 @@ const PACKAGES: Package[] = [
     name: "AEO Website & Content",
     price: "$1,200",
     per: "/ month",
-    d: "Your website and content, rebuilt so AI can read, quote, and recommend your business.",
+    lead: "Give AI a reason to recommend you.",
+    d: "If AI can't tell what you do, where you work, or why customers choose you, it has little to go on. We rebuild your website and content to make all three clear.",
     features: [
-      "AEO-optimized website rebuild",
-      "Rebuild of your existing content",
+      "Your website rebuilt for AI search",
+      "Your existing content rebuilt so AI can read and quote it",
       "New hand-written content every month",
       "2 hours of consulting every month",
     ],
@@ -132,23 +136,25 @@ const PACKAGES: Package[] = [
   {
     name: "AI Integration Consulting",
     price: "$2,400",
-    per: "/ 6 weeks",
-    d: "Hands-on consulting to bring AI into the way your business runs.",
+    per: "for 6 weeks",
+    lead: "Six weeks to put AI to work.",
+    d: "You know AI could save you time, but not where to start. We go through your business with you, pick the jobs worth handing over, and build AI into the way you already work.",
     features: [
-      "Six 90-minute sessions",
-      "Completed over 6 weeks",
-      "Customized for your business",
+      "Six 90-minute sessions over 6 weeks",
+      "Customized to your business, tools, and team",
+      "One price for all six sessions",
     ],
     offer: { amount: 2400 },
   },
 ];
 
 const BUNDLE: Package = {
-  name: "All Three Together",
+  name: "The Complete Package",
   price: "$3,000",
   per: "/ month",
   note: "plus ad spend",
-  d: "AI ads, your AEO website and content, and AI integration consulting in one monthly package.",
+  lead: "Get recommended, reach customers, and save time.",
+  d: "We run your AI ads, rebuild your website and content, and help you put AI to work, all in one monthly plan.",
   features: [
     "AI ads management",
     "AEO website and content rebuild, with new hand-written content every month",
@@ -161,10 +167,12 @@ const CUSTOM: Package = {
   name: "Custom AI Software",
   price: "$9,000–$21,000",
   per: "",
-  d: "A custom software solution for your company, fully integrated with AI.",
+  lead: "Software built around how you work.",
+  d: "When off-the-shelf tools don't fit, we build one that does. It ties your systems together, takes over repeat jobs, and has AI built in from the start.",
   features: [
-    "Connects and automates the way your company works",
-    "Built to adapt as AI platforms change, so you can take advantage of the latest ones",
+    "Automates work across your company",
+    "Designed to keep up as AI platforms change, so you can use the latest ones",
+    "Priced to the size of the project",
   ],
   offer: { min: 9000, max: 21000 },
 };
@@ -172,7 +180,7 @@ const CUSTOM: Package = {
 const PROCESS = [
   {
     t: "Free consultation and AEO review",
-    d: "Tell us how the business runs, and we'll review how AI describes it today. If AI isn't the answer, we'll say so.",
+    d: "Tell us how the business runs. We'll show you how AI describes it today, and if AI isn't the answer, we'll say so.",
   },
   {
     t: "Choose what fits",
@@ -191,15 +199,15 @@ const PROCESS = [
 const FAQ = [
   {
     q: "What does AI consulting for a small business include?",
-    a: "It can include managing your ads on AI platforms, rebuilding your website and content so AI recommends you, and bringing AI into your daily work. You can choose one package, combine all three, or have custom software built for your company.",
+    a: "Whatever mix you need. We can run your ads on AI platforms, rebuild your website and content so AI has a reason to recommend you, and help you use AI in your daily work. Choose one package, combine all three, or have us build custom software.",
   },
   {
     q: "How much does it cost?",
-    a: "The consultation and AEO review are free. AI ads management is $495 a month plus ad spend, the AEO website and content package is $1,200 a month, and six weeks of AI integration consulting is $2,400. All three together are $3,000 a month plus ad spend. Custom AI software runs from $9,000 to $21,000.",
+    a: "It starts free, with a consultation and AEO review. After that, AI ads management is $495 a month plus ad spend, the AEO website and content package is $1,200 a month, and AI integration consulting is $2,400 for six weeks. The Complete Package combines all three for $3,000 a month plus ad spend. Custom AI software runs from $9,000 to $21,000.",
   },
   {
     q: "Will I pay for travel?",
-    a: "Only if the work requires a visit to your facilities. In that case a $250 per diem covers all of the consultant's travel for the full estimated number of days. It must be paid in advance, at least 48 hours before travel, or the consulting agreement will be canceled.",
+    a: "Only if your project needs a visit to your location. A $250 per diem then covers all of the consultant's travel for the full estimated number of days. It's due at least 48 hours before travel. If it isn't paid by then, the consulting agreement will be canceled.",
   },
   {
     q: "Do I need to be technical?",
@@ -215,7 +223,7 @@ const FAQ = [
   },
   {
     q: "Is this the same as Answer Engine Optimization (AEO)?",
-    a: "AEO is one part of it. AEO helps AI assistants find and recommend your business to new customers. AI consulting also covers how you use AI inside the business, from customer replies to paperwork, and advertising on AI platforms.",
+    a: "AEO is one part of it. AEO helps AI assistants find and recommend your business. AI consulting also covers advertising on AI platforms and using AI inside the business, from customer replies to paperwork.",
   },
 ];
 
@@ -251,7 +259,8 @@ function PackageCard({
       {pkg.note ? (
         <p className="text-muted mt-1.5 text-[13.5px]">{pkg.note}</p>
       ) : null}
-      <p className="text-ink-2 mt-4 text-[14.5px] leading-relaxed">{pkg.d}</p>
+      <p className="mt-4 text-[15.5px] leading-snug font-medium">{pkg.lead}</p>
+      <p className="text-ink-2 mt-1.5 text-[14.5px] leading-relaxed">{pkg.d}</p>
       <ul className="border-line mt-5 flex flex-1 flex-col gap-2.5 border-t pt-5">
         {pkg.features.map((f) => (
           <li key={f} className="text-ink-2 flex gap-2.5 text-[14px]">
@@ -307,10 +316,10 @@ export default function AiConsultingPage() {
             </em>
           </h1>
           <p className="text-ink-2 mt-5 text-[19px] leading-relaxed">
-            We help small-business owners get recommended by AI, advertise on
-            it, and use it to run the business. Choose a package or have us
-            build something custom. Either way, it starts with a free
-            consultation and AEO review.
+            Your customers are starting to ask AI who to hire. We help you get
+            recommended, advertise where they&rsquo;re asking, and use AI to
+            take work off your plate. It starts with a free consultation and AEO
+            review.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <BookCallButton size="lg" label="Book your free consultation →" />
@@ -345,15 +354,19 @@ export default function AiConsultingPage() {
 
       {/* packages & pricing */}
       <Section id="pricing">
-        <SectionHead title="Packages &amp; pricing" />
+        <SectionHead
+          title="Packages &amp; pricing"
+          eyebrow="Choose one or combine all three"
+        />
         <div className="border-line-2 bg-accent-soft mb-8 flex flex-wrap items-center justify-between gap-5 rounded-2xl border px-7 py-6">
           <div>
             <h3 className="text-[21px] font-medium">
-              Start with a free consultation &amp; AEO review
+              Start free, with a consultation and AEO review
             </h3>
             <p className="text-ink-2 mt-1 max-w-[62ch] text-[14.5px] leading-relaxed">
-              We&rsquo;ll talk through your business, look at how AI describes
-              and recommends it today, and help you choose what fits.
+              Find out what AI says about your business today. We&rsquo;ll talk
+              through where you want help and which package fits. If none of
+              them do, we&rsquo;ll say so.
             </p>
           </div>
           <BookCallButton size="md" label="Book your free consultation →" />
@@ -369,13 +382,14 @@ export default function AiConsultingPage() {
         </div>
         <div className="border-line mt-8 border-t pt-6">
           <h3 className="text-[16px] font-medium">
-            Travel, when it&rsquo;s needed: $250 per day
+            If we need to visit: $250 per day
           </h3>
           <p className="text-ink-2 mt-1.5 max-w-[78ch] text-[14.5px] leading-relaxed">
-            If the work requires a visit to your facilities, a $250 per diem
-            covers all of the consultant&rsquo;s travel for the full estimated
-            number of days. It must be paid in advance, at least 48 hours before
-            travel, or the consulting agreement will be canceled.
+            Some projects need a visit to your location. When yours does, a $250
+            per diem covers all of the consultant&rsquo;s travel for the full
+            estimated number of days. It&rsquo;s due at least 48 hours before
+            travel. If it isn&rsquo;t paid by then, the consulting agreement
+            will be canceled.
           </p>
         </div>
       </Section>
