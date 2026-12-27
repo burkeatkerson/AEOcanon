@@ -7,7 +7,7 @@ topics:
   - aeo-fundamentals
 author: burke-atkerson
 published: 2026-07-21
-updated: 2026-07-21
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: How do I rank in ChatGPT?
@@ -159,23 +159,22 @@ Each of those tabs has a full deep dive behind it:
 ## Which engine should I prioritize?
 
 Prioritize by where your audience actually is, but know that the traffic is
-overwhelmingly concentrated in one place.
-[SearchEngineLand's referral session data found ChatGPT drives roughly 87–92% of
-all AI referral traffic](https://searchengineland.com/chatgpt-ai-referral-traffic-sessions-data-481630),
-leaving every other engine to split what remains. Perplexity sits near 2.8%
-despite citing more sources per answer, and
-[Trakkr tracked Claude referral sessions growing roughly 64x](https://trakkr.ai/ai-search-traffic)
-— from about 133 in November 2024 to about 8,528 by May 2026 — overtaking
-Perplexity around March 2026.
+heavily concentrated in one place. In Statcounter's worldwide data, ChatGPT sent
+about 77–82% of AI chatbot referrals to websites every month from November 2025
+to September 2026, with Gemini second at about 11% and Perplexity about 6% by
+September ([Statcounter](https://gs.statcounter.com/ai-chatbot-market-share)).
+Since October 2026 many ChatGPT clicks arrive without a referrer, so newer share
+figures understate it. Audience matters too: in a mostly-B2B panel, Goodie
+measured Claude at about 18.5% of AI referrals in March and April 2026.
 
 <BarChart
-  caption="Approximate share of AI referral traffic by engine (SearchEngineLand / Trakkr; ChatGPT ~87–92%, others approximate)"
+  caption="Share of AI chatbot referrals to websites, worldwide, September 2026 (Statcounter, rounded)"
   data={[
-    { label: "ChatGPT", value: 90, display: "~90%", emphasis: true },
-    { label: "Perplexity", value: 2.8, display: "~2.8%", color: "var(--c3)" },
-    { label: "Claude", value: 2, display: "growing", color: "var(--c4)" },
-    { label: "Gemini", value: 1.5, display: "small", color: "var(--muted)" },
-    { label: "Copilot", value: 1, display: "small", color: "var(--muted)" },
+    { label: "ChatGPT", value: 80, display: "80%", emphasis: true },
+    { label: "Google Gemini", value: 11, display: "11%", color: "var(--c3)" },
+    { label: "Perplexity", value: 6, display: "6%", color: "var(--c4)" },
+    { label: "Microsoft Copilot", value: 2, display: "2%", color: "var(--muted)" },
+    { label: "Claude", value: 1, display: "1%", color: "var(--muted)" },
   ]}
 />
 
