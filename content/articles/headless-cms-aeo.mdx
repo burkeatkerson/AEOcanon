@@ -6,7 +6,7 @@ topics:
   - technical-seo
 author: burke-atkerson
 published: 2026-06-25
-updated: 2026-06-25
+updated: 2026-12-27
 schemaType: Article
 faqs:
   - q: Can a headless CMS site get cited by AI engines?
@@ -19,7 +19,7 @@ faqs:
     a: Effectively yes for client-heavy frameworks. You need the answer text present in the HTML the server returns, which you achieve through SSR, static generation, or prerendering. The technique matters less than the outcome — complete, readable HTML in the initial response.
 ---
 
-**Modern decoupled architectures can absolutely get cited, but only when they deliver the answer in server-rendered HTML.** Headless CMS, JAMstack, and API-first stacks are neutral. The risk is a purely client-rendered single-page app that looks flawless in a browser yet returns an empty shell to crawlers that do not run JavaScript.
+**Modern decoupled architectures can absolutely get cited, but only when they deliver the answer in server-rendered HTML.** Headless CMS, JAMstack, and API-first stacks are neutral. The risk is a purely client-rendered single-page app that looks flawless in a browser yet returns an empty shell to crawlers that do not run JavaScript. Google can render JavaScript, though it does so in [a separate step after crawling](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics); Vercel's analysis of AI crawler traffic found that [ChatGPT's and Claude's crawlers fetch JavaScript files but don't execute them](https://vercel.com/blog/the-rise-of-the-ai-crawler).
 
 <Callout variant="key" title="Quick answer"><p>AI crawlers want complete HTML in the initial server response. Most do not reliably execute JavaScript, so a client-rendered SPA can be invisible even when it renders perfectly in a browser. Headless and API-first sites are fine as long as they render answer text server-side via SSR, SSG, or prerendering.</p></Callout>
 

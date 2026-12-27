@@ -1,26 +1,27 @@
 ---
 title: "JSON-LD vs Microdata vs RDFa — Which to Use"
 slug: json-ld-vs-microdata-rdfa
-summary: Use JSON-LD. It lives in a separate script block, is the easiest format to add and maintain, and is the one Google recommends. Microdata and RDFa embed markup as inline HTML attributes, which is verbose and harder to maintain — and both Google and AI parsers favor JSON-LD.
+summary: Use JSON-LD. It lives in a separate script block, is the easiest format to add and maintain, and is the one Google recommends. Microdata and RDFa embed markup as inline HTML attributes, which is verbose and harder to maintain. Google accepts all three when the markup is valid.
 topics:
   - structured-data
 author: burke-atkerson
 published: 2026-07-01
-updated: 2026-07-01
+updated: 2026-12-27
 schemaType: Article
 faqs:
   - q: Which structured data format should I use?
-    a: JSON-LD. It sits in a self-contained script block separate from your HTML, is the easiest to add and maintain, and is the format Google explicitly recommends. Microdata and RDFa work but are inline and harder to keep clean.
+    a: JSON-LD. It sits in a self-contained script block separate from your HTML, is the easiest to add and maintain, and is the format Google suggests for most sites. Microdata and RDFa work equally well for Google but are inline and harder to keep clean.
   - q: What is the difference between JSON-LD and Microdata?
     a: JSON-LD is a standalone script block of structured data, while Microdata is a set of attributes woven into your visible HTML tags. JSON-LD keeps markup separate from presentation; Microdata mixes them, which makes maintenance harder.
   - q: Do AI parsers prefer JSON-LD?
-    a: Yes, in practice. JSON-LD is a clean, self-contained block that is trivial to extract, and it is Google's recommended format. Inline formats like Microdata and RDFa are parseable but messier to read.
+    a: No engine has published a preference. JSON-LD is a clean, self-contained block that is easy to extract, while inline formats like Microdata and RDFa are parseable but tangled with the page's HTML, so JSON-LD is the safer choice.
 ---
 
 **Use [JSON-LD](/glossary/json-ld).** It lives in a separate script block, is the easiest
 format to add and maintain, and is the one Google recommends. Microdata and RDFa embed
-markup inline in your HTML — verbose and harder to maintain — and both Google and AI
-parsers favor JSON-LD.
+markup inline in your HTML — verbose and harder to maintain. Google says [all three formats
+are equally fine](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) when the markup is valid, but recommends the one that's easiest to
+maintain, which in most cases is JSON-LD.
 
 <Callout variant="key" title="Quick answer">
   <p>
@@ -36,7 +37,7 @@ parsers favor JSON-LD.
   items={[
     "JSON-LD is a separate script block — the easiest to add and maintain.",
     "Microdata and RDFa embed markup inline as HTML attributes.",
-    "Google recommends JSON-LD; AI parsers extract it cleanly.",
+    "Google accepts all three formats but suggests JSON-LD for most sites; it is also the easiest to extract.",
     "All three use the same schema.org vocabulary — the difference is placement.",
   ]}
 />
@@ -50,7 +51,9 @@ attributes directly onto your HTML tags. RDFa is similar — inline attributes l
 
 ## Which one does Google recommend?
 
-JSON-LD. Google names it as the preferred format, and the reasons are practical: it keeps
+JSON-LD, in most cases. Google's [structured data documentation](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) says all three formats
+are equally fine as long as the markup is valid, and recommends whichever is easiest to
+implement and maintain, which for most sites is JSON-LD. The reasons are practical: it keeps
 data separate from presentation, it's easy to generate from typed content, and it's simple
 to validate as one block. AI parsers benefit from the same trait — a clean, isolated
 object is trivial to lift.
@@ -59,9 +62,9 @@ object is trivial to lift.
   caption="The three schema.org formats compared"
   columns={["Format", "Where it lives", "Maintainability", "Recommended?"]}
   rows={[
-    ["JSON-LD", "Separate <script> block", "Easiest — one isolated object", "Yes — Google's pick"],
-    ["Microdata", "Inline HTML attributes", "Harder — tangled with markup", "Works, not preferred"],
-    ["RDFa", "Inline HTML attributes", "Hardest — most verbose", "Works, not preferred"],
+    ["JSON-LD", "Separate <script> block", "Easiest — one isolated object", "Yes, for most sites"],
+    ["Microdata", "Inline HTML attributes", "Harder — tangled with markup", "Supported, harder to maintain"],
+    ["RDFa", "Inline HTML attributes", "Hardest — most verbose", "Supported, harder to maintain"],
   ]}
 />
 

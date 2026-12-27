@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import {
   getAllVerticals,
   getVertical,
+  getArticle,
   getArticlesByVertical,
 } from "@/lib/content";
 import { findVertical } from "@/lib/industries";
@@ -17,6 +18,19 @@ import {
   collectionPageNodes,
   graph,
 } from "@/lib/structured-data";
+
+/** The in-depth general guides behind each step of an industry playbook. */
+const CORE_GUIDES = [
+  "how-ai-chooses-local-business-to-recommend",
+  "does-google-business-profile-help-ai-search",
+  "do-reviews-affect-ai-recommendations",
+  "local-schema-markup-for-ai",
+  "local-service-area-pages-for-ai",
+  "how-to-rank-in-ai-for-near-me-searches",
+  "how-to-find-questions-ai-users-ask",
+  "does-seasonal-content-work-for-aeo",
+  "how-to-measure-local-aeo",
+];
 
 export function generateStaticParams() {
   return getAllVerticals().map((vertical) => ({ slug: vertical.slug }));
@@ -71,6 +85,9 @@ export default async function IndustryPage({
   const family = entry?.family;
   const articles = getArticlesByVertical(slug);
   const color = family?.color ?? "var(--accent)";
+  const coreGuides = CORE_GUIDES.map((s) => getArticle(s)).filter(
+    (a) => a !== undefined,
+  );
 
   const jsonLd = graph([
     ...collectionPageNodes(vertical),
@@ -121,6 +138,22 @@ export default async function IndustryPage({
           Guides for this industry are being written.
         </p>
       )}
+
+      <h2 className="mt-14 text-[24px] font-medium tracking-tight">
+        Go deeper: guides for every local business
+      </h2>
+      <ul className="mt-5 grid max-w-[900px] gap-x-10 gap-y-3 sm:grid-cols-2">
+        {coreGuides.map((guide) => (
+          <li key={guide.slug} className="text-[15px] leading-snug">
+            <Link
+              href={guide.url}
+              className="hover:text-accent underline-offset-4 hover:underline"
+            >
+              {guide.title}
+            </Link>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 

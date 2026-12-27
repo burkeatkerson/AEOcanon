@@ -6,7 +6,7 @@ topics:
   - technical-seo
 author: burke-atkerson
 published: 2026-07-08
-updated: 2026-07-08
+updated: 2026-12-27
 schemaType: Article
 faqs:
   - q: What is the difference between a 404 and a 410 for AI crawlers?
@@ -17,7 +17,7 @@ faqs:
     a: A 429 Too Many Requests tells the crawler to slow down and try again later. Well-behaved bots back off and retry, but if your server keeps returning 429 or 503, the crawler may fetch you less often, which delays how quickly new content enters AI answers.
 ---
 
-**To an AI crawler, an HTTP status code is a command — it decides whether your page gets used, consolidated, retried, or dropped.** A 200 says use me; a 301 passes your signals forward; a 410 removes you fast. Getting these right keeps your best pages in the answer pool.
+**To an AI crawler, an HTTP status code is a command — it decides whether your page gets used, consolidated, retried, or dropped.** A 200 says use me; a 301 passes your signals forward; a 410 removes you fast. Getting these right keeps your best pages in the answer pool. Google's [status code guide](https://developers.google.com/search/docs/crawling-indexing/http-network-errors) spells out the same logic for Googlebot: URLs returning 4xx errors other than 429 are removed from the index, while 429 and 5xx responses make its crawlers slow down.
 
 <Callout variant="key" title="Quick answer">
   <p>

@@ -7,7 +7,7 @@ topics:
   - answer-engines
 author: burke-atkerson
 published: 2026-06-25
-updated: 2026-06-25
+updated: 2026-12-27
 schemaType: Article
 faqs:
   - q: Why does AI give different answers to the same prompt?
@@ -83,7 +83,7 @@ probabilities sum to a threshold, then samples within that set.
 
 Most public AI answer engines do not run at temperature zero. They keep some
 randomness for fluency and variety, which means you should expect — and plan around —
-answers that differ each time, even before retrieval enters the picture.
+answers that differ each time, even before retrieval enters the picture. Even at temperature zero, LLM APIs are not fully deterministic in practice: [Thinking Machines Lab traced this](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) to inference servers whose results shift with how many requests they are processing at once.
 
 ## Why do the cited sources change between runs?
 

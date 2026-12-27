@@ -1,0 +1,3342 @@
+[
+ {
+  "source": "/learn/aeo-for-auto-detailing",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-auto-glass-shops",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-auto-repair",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-bakeries",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-bookkeepers",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-boutiques",
+  "destination": "/industries/boutiques",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-breweries",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-caterers",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-coffee-shops",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-commercial-cleaning",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-concrete-contractors",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-consultants",
+  "destination": "/industries/consultants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-djs",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-dog-trainers",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-electricians",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-excavation-contractors",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-fence-and-deck-builders",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-flooring-contractors",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-florists",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-food-trucks",
+  "destination": "/industries/food-trucks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-furniture-stores",
+  "destination": "/industries/furniture",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-garage-door-companies",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-general-contractors",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-gyms",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-handyman-services",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-hobby-shops",
+  "destination": "/industries/hobby-shops",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-house-cleaning",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-hvac",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-jewelers",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-landscapers",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-locksmiths",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-maid-services",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-marketing-agencies",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-martial-arts-schools",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-mobile-mechanics",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-moving-companies",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-msps",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-painters",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-personal-trainers",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-pest-control",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-pet-groomers",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-photographers",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-plumbers",
+  "destination": "/industries/plumbing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-pool-services",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-print-and-sign-shops",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-rec-centers",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-remodelers",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-restaurants",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-roofers",
+  "destination": "/industries/roofing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-salons",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-solar-installers",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-sports-instructors",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-staffing-agencies",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-tattoo-studios",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-tire-shops",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-towing-companies",
+  "destination": "/industries/towing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-web-designers",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-window-and-gutter-services",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/aeo-for-yoga-studios",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/ai-for-electrical",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/ai-for-hvac",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/ai-for-landscaping",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/ai-for-pest-control",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/ai-for-roofing",
+  "destination": "/industries/roofing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-detailing-google-business-profile-ai",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-detailing-questions-customers-ask-ai",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-detailing-reviews-ai-recommendations",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-detailing-schema-markup",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-detailing-service-pages-for-ai",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-glass-schema-markup",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-glass-shop-google-business-profile-ai",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-glass-shop-reviews-ai-recommendations",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-glass-shop-service-pages-for-ai",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-glass-shop-website-rebuild-for-aeo",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-repair-google-business-profile-ai",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-repair-questions-customers-ask-ai",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-repair-reviews-ai-recommendations",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-repair-schema-markup",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-repair-service-pages-for-ai",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/auto-repair-website-rebuild-for-aeo",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bakery-google-business-profile-ai",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bakery-reviews-ai-recommendations",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bakery-schema-markup",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bakery-website-rebuild-for-aeo",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bookkeeper-google-business-profile-ai",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bookkeeper-reviews-ai-recommendations",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bookkeeper-schema-markup",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bookkeeper-service-pages-for-ai",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bookkeeper-website-rebuild-for-aeo",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/bookkeeping-questions-customers-ask-ai",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/boutique-google-business-profile-ai",
+  "destination": "/industries/boutiques",
+  "permanent": true
+ },
+ {
+  "source": "/learn/boutique-questions-customers-ask-ai",
+  "destination": "/industries/boutiques",
+  "permanent": true
+ },
+ {
+  "source": "/learn/boutique-reviews-ai-recommendations",
+  "destination": "/industries/boutiques",
+  "permanent": true
+ },
+ {
+  "source": "/learn/boutique-schema-markup",
+  "destination": "/industries/boutiques",
+  "permanent": true
+ },
+ {
+  "source": "/learn/boutique-website-rebuild-for-aeo",
+  "destination": "/industries/boutiques",
+  "permanent": true
+ },
+ {
+  "source": "/learn/brewery-google-business-profile-ai",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/brewery-reviews-ai-recommendations",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/brewery-schema-markup",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/brewery-website-rebuild-for-aeo",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/caterer-google-business-profile-ai",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/caterer-menu-pages-for-ai",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/caterer-reviews-ai-recommendations",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/caterer-schema-markup",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/caterer-website-rebuild-for-aeo",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/catering-questions-customers-ask-ai",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/coffee-shop-google-business-profile-ai",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/coffee-shop-menu-pages-for-ai",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/coffee-shop-reviews-ai-recommendations",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/coffee-shop-schema-markup",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/coffee-shop-website-rebuild-for-aeo",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-cleaning-google-business-profile-ai",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-cleaning-reviews-ai-recommendations",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-cleaning-schema-markup",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-cleaning-service-pages-for-ai",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-cleaning-website-rebuild-for-aeo",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-concrete-masonry-aeo",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-electrical-aeo",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-excavation-aeo",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-fencing-aeo",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-fleet-tire-aeo",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-flooring-aeo",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-garage-door-aeo",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-general-contractor-aeo",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-house-cleaning-aeo",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-hvac-aeo",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-landscaping-aeo",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-locksmith-aeo",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-office-moving-aeo",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-painting-aeo",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-pest-control-aeo",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-pool-service-aeo",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-solar-aeo",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/commercial-window-cleaning-aeo",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/concrete-contractor-google-business-profile-ai",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/concrete-contractor-reviews-ai-recommendations",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/concrete-contractor-schema-markup",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/concrete-contractor-service-pages-for-ai",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/concrete-contractor-website-rebuild-for-aeo",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/concrete-masonry-questions-customers-ask-ai",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/consultant-google-business-profile-ai",
+  "destination": "/industries/consultants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/consultant-schema-markup",
+  "destination": "/industries/consultants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/consultant-service-pages-for-ai",
+  "destination": "/industries/consultants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/consultant-website-rebuild-for-aeo",
+  "destination": "/industries/consultants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/corporate-yoga-wellness-aeo",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dj-google-business-profile-ai",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dj-questions-customers-ask-ai",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dj-reviews-ai-recommendations",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dj-schema-markup",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dj-service-pages-for-ai",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dj-website-rebuild-for-aeo",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dog-training-google-business-profile-ai",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dog-training-questions-customers-ask-ai",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dog-training-reviews-ai-recommendations",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dog-training-schema-markup",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dog-training-service-pages-for-ai",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/dog-training-website-rebuild-for-aeo",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/electrical-questions-customers-ask-ai",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/electrician-google-business-profile-ai",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/electrician-reviews-ai-recommendations",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/electrician-schema-markup",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/electrician-service-pages-for-ai",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/electrician-website-rebuild-for-aeo",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-auto-glass-ai-search",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-auto-repair-ai-search",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-electrician-ai-search",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-garage-door-repair-ai-search",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-hvac-ai-search",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-locksmith-ai-search",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-pest-control-ai-search",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-pool-service-ai-search",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/emergency-tire-ai-search",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/excavation-contractor-google-business-profile-ai",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/excavation-contractor-reviews-ai-recommendations",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/excavation-contractor-schema-markup",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/excavation-contractor-service-pages-for-ai",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/excavation-contractor-website-rebuild-for-aeo",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/excavation-questions-customers-ask-ai",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/fence-deck-builder-google-business-profile-ai",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/fence-deck-builder-reviews-ai-recommendations",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/fence-deck-builder-schema-markup",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/fence-deck-builder-service-pages-for-ai",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/fence-deck-builder-website-rebuild-for-aeo",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/fencing-deck-questions-customers-ask-ai",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/flooring-contractor-google-business-profile-ai",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/flooring-contractor-reviews-ai-recommendations",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/flooring-contractor-schema-markup",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/flooring-contractor-service-pages-for-ai",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/flooring-contractor-website-rebuild-for-aeo",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/flooring-questions-customers-ask-ai",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/florist-google-business-profile-ai",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/florist-product-pages-for-ai",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/florist-questions-customers-ask-ai",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/florist-reviews-ai-recommendations",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/florist-schema-markup",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/florist-website-rebuild-for-aeo",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/food-truck-reviews-ai-recommendations",
+  "destination": "/industries/food-trucks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/furniture-questions-customers-ask-ai",
+  "destination": "/industries/furniture",
+  "permanent": true
+ },
+ {
+  "source": "/learn/furniture-store-google-business-profile-ai",
+  "destination": "/industries/furniture",
+  "permanent": true
+ },
+ {
+  "source": "/learn/furniture-store-reviews-ai-recommendations",
+  "destination": "/industries/furniture",
+  "permanent": true
+ },
+ {
+  "source": "/learn/furniture-store-schema-markup",
+  "destination": "/industries/furniture",
+  "permanent": true
+ },
+ {
+  "source": "/learn/furniture-store-website-rebuild-for-aeo",
+  "destination": "/industries/furniture",
+  "permanent": true
+ },
+ {
+  "source": "/learn/garage-door-google-business-profile-ai",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/garage-door-questions-customers-ask-ai",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/garage-door-reviews-ai-recommendations",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/garage-door-schema-markup",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/garage-door-service-pages-for-ai",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/garage-door-website-rebuild-for-aeo",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/general-contractor-google-business-profile-ai",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/general-contractor-questions-customers-ask-ai",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/general-contractor-reviews-ai-recommendations",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/general-contractor-schema-markup",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/general-contractor-service-pages-for-ai",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/general-contractor-website-rebuild-for-aeo",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-auto-glass-shop-recommended-by-ai",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-auto-repair-shop-recommended-by-ai",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-bakery-recommended-by-ai",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-bookkeeper-recommended-by-ai",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-boutique-recommended-by-ai",
+  "destination": "/industries/boutiques",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-brewery-recommended-by-ai",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-caterer-recommended-by-ai",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-cleaning-company-recommended-by-ai",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-coffee-shop-recommended-by-ai",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-commercial-cleaning-company-recommended-by-ai",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-concrete-contractor-recommended-by-ai",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-consultant-recommended-by-ai",
+  "destination": "/industries/consultants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-detailer-recommended-by-ai",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-dj-recommended-by-ai",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-dog-trainer-recommended-by-ai",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-electrical-company-recommended-by-ai",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-excavation-contractor-recommended-by-ai",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-fence-deck-builder-recommended-by-ai",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-flooring-contractor-recommended-by-ai",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-florist-recommended-by-ai",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-food-truck-recommended-by-ai",
+  "destination": "/industries/food-trucks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-furniture-store-recommended-by-ai",
+  "destination": "/industries/furniture",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-garage-door-company-recommended-by-ai",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-general-contractor-recommended-by-ai",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-gym-recommended-by-ai",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-handyman-recommended-by-ai",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-hobby-shop-recommended-by-ai",
+  "destination": "/industries/hobby-shops",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-hvac-company-recommended-by-ai",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-jeweler-recommended-by-ai",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-landscaper-recommended-by-ai",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-locksmith-recommended-by-ai",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-maid-service-recommended-by-ai",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-marketing-agency-recommended-by-ai",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-martial-arts-school-recommended-by-ai",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-mobile-mechanic-recommended-by-ai",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-moving-company-recommended-by-ai",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-msp-recommended-by-ai",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-painter-recommended-by-ai",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-personal-trainer-recommended-by-ai",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-pest-control-company-recommended-by-ai",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-pet-groomer-recommended-by-ai",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-photographer-recommended-by-ai",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-pool-company-recommended-by-ai",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-print-shop-recommended-by-ai",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-rec-center-recommended-by-ai",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-remodeler-recommended-by-ai",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-restaurant-recommended-by-ai",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-salon-recommended-by-ai",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-solar-installer-recommended-by-ai",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-sports-instructor-recommended-by-ai",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-staffing-agency-recommended-by-ai",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-tattoo-studio-recommended-by-ai",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-tire-shop-recommended-by-ai",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-towing-company-recommended-by-ai",
+  "destination": "/industries/towing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-web-designer-recommended-by-ai",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-window-gutter-company-recommended-by-ai",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/get-yoga-studio-recommended-by-ai",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-bakery-with-ai-search",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-bookkeeping-business-with-ai-search",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-brewery-with-ai-search",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-catering-business-with-ai-search",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-coffee-shop-with-ai-search",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-commercial-cleaning-business-with-ai-search",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-concrete-masonry-business-with-ai-search",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-dj-business-with-ai-search",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-fencing-deck-business-with-ai-search",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-flooring-business-with-ai-search",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-garage-door-business-with-ai-search",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-general-contracting-business-with-ai-search",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-gym-with-ai-search",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-handyman-business-with-ai-search",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-house-cleaning-business-with-ai-search",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-landscaping-business-with-ai-search",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-locksmith-business-with-ai-search",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-maid-service-with-ai-search",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-marketing-agency-with-ai-search",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-martial-arts-school-with-ai-search",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-mobile-mechanic-business-with-ai-search",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-moving-business-with-ai-search",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-painting-business-with-ai-search",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-personal-training-business-with-ai-search",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-pest-control-business-with-ai-search",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-pet-grooming-business-with-ai-search",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-photography-business-with-ai-search",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-pool-service-business-with-ai-search",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-rec-center-with-ai-search",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-remodeling-business-with-ai-search",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-restaurant-with-ai-search",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-roofing-business-with-ai-search",
+  "destination": "/industries/roofing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-salon-with-ai-search",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-solar-business-with-ai-search",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-sports-instruction-business-with-ai-search",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-staffing-business-with-ai-search",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-tire-shop-with-ai-search",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-web-design-business-with-ai-search",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-window-gutter-business-with-ai-search",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-a-yoga-studio-with-ai-search",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-an-auto-detailing-business-with-ai-search",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-an-auto-glass-business-with-ai-search",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-an-auto-repair-business-with-ai-search",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-an-electrical-business-with-ai-search",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-an-excavation-business-with-ai-search",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-an-hvac-business-with-ai-search",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/grow-an-msp-with-ai-search",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/gym-google-business-profile-ai",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/gym-questions-customers-ask-ai",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/gym-reviews-ai-recommendations",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/gym-schema-markup",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/gym-service-pages-for-ai",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/gym-website-rebuild-for-aeo",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/handyman-google-business-profile-ai",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/handyman-questions-customers-ask-ai",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/handyman-reviews-ai-recommendations",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/handyman-schema-markup",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/handyman-service-pages-for-ai",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/handyman-website-rebuild-for-aeo",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-bookkeeping-ai-search",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-commercial-cleaning-ai-search",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-concrete-ai-search",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-excavation-ai-search",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-fence-deck-ai-search",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-flooring-ai-search",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-general-contractor-ai-search",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-marketing-agency-ai-search",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-painting-ai-search",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-remodeling-ai-search",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/high-intent-solar-ai-search",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hobby-shop-google-business-profile-ai",
+  "destination": "/industries/hobby-shops",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hobby-shop-reviews-ai-recommendations",
+  "destination": "/industries/hobby-shops",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hobby-shop-schema-markup",
+  "destination": "/industries/hobby-shops",
+  "permanent": true
+ },
+ {
+  "source": "/learn/house-cleaning-google-business-profile-ai",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/house-cleaning-questions-customers-ask-ai",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/house-cleaning-reviews-ai-recommendations",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/house-cleaning-schema-markup",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/house-cleaning-service-pages-for-ai",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/house-cleaning-website-rebuild-for-aeo",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-auto-glass-shops-get-found-by-ai",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-auto-repair-shops-get-found-by-ai",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-bakeries-get-found-by-ai",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-bookkeepers-get-found-by-ai",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-boutiques-get-found-by-ai",
+  "destination": "/industries/boutiques",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-breweries-get-found-by-ai",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-caterers-get-found-by-ai",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-cleaning-companies-get-found-by-ai",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-coffee-shops-get-found-by-ai",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-commercial-cleaning-companies-get-found-by-ai",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-concrete-contractors-get-found-by-ai",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-consultants-get-found-by-ai",
+  "destination": "/industries/consultants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-djs-get-found-by-ai",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-dog-trainers-get-found-by-ai",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-electricians-get-found-by-ai",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-excavation-contractors-get-found-by-ai",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-fence-and-deck-builders-get-found-by-ai",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-flooring-contractors-get-found-by-ai",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-florists-get-found-by-ai",
+  "destination": "/industries/florists",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-food-trucks-get-found-by-ai",
+  "destination": "/industries/food-trucks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-furniture-stores-get-found-by-ai",
+  "destination": "/industries/furniture",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-garage-door-companies-get-found-by-ai",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-general-contractors-get-found-by-ai",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-gyms-get-found-by-ai",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-handyman-services-get-found-by-ai",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-hobby-shops-get-found-by-ai",
+  "destination": "/industries/hobby-shops",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-hvac-companies-get-found-by-ai",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-it-services-get-found-by-ai",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-jewelers-get-found-by-ai",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-landscapers-get-found-by-ai",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-locksmiths-get-found-by-ai",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-maid-services-get-found-by-ai",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-marketing-agencies-get-found-by-ai",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-martial-arts-schools-get-found-by-ai",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-mobile-mechanics-get-found-by-ai",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-moving-companies-get-found-by-ai",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-painters-get-found-by-ai",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-personal-trainers-get-found-by-ai",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-pest-control-companies-get-found-by-ai",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-pet-groomers-get-found-by-ai",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-photographers-get-found-by-ai",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-pool-companies-get-found-by-ai",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-print-shops-get-found-by-ai",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-rec-centers-get-found-by-ai",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-remodelers-get-found-by-ai",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-restaurants-get-found-by-ai",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-salons-get-found-by-ai",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-solar-installers-get-found-by-ai",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-sports-instructors-get-found-by-ai",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-staffing-agencies-get-found-by-ai",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-tattoo-studios-get-found-by-ai",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-tire-shops-get-found-by-ai",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-towing-companies-get-found-by-ai",
+  "destination": "/industries/towing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-web-designers-get-found-by-ai",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-window-gutter-companies-get-found-by-ai",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/how-yoga-studios-get-found-by-ai",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hvac-google-business-profile-ai",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hvac-questions-customers-ask-ai",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hvac-reviews-ai-recommendations",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hvac-schema-markup",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hvac-service-pages-for-ai",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/hvac-website-rebuild-for-aeo",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/jeweler-google-business-profile-ai",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/jeweler-product-pages-for-ai",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/jeweler-reviews-ai-recommendations",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/jeweler-schema-markup",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/jeweler-website-rebuild-for-aeo",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/jewelry-questions-customers-ask-ai",
+  "destination": "/industries/jewelers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/landscaper-google-business-profile-ai",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/landscaper-reviews-ai-recommendations",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/landscaper-schema-markup",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/landscaper-service-pages-for-ai",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/landscaper-website-rebuild-for-aeo",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/landscaping-questions-customers-ask-ai",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-auto-detailing",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-auto-repair",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-bakeries",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-bookkeepers",
+  "destination": "/industries/bookkeeping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-breweries",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-caterers",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-coffee-shops",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-commercial-cleaning",
+  "destination": "/industries/commercial-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-concrete-contractors",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-consultants",
+  "destination": "/industries/consultants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-djs",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-dog-trainers",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-electricians",
+  "destination": "/industries/electrical",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-excavation-contractors",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-fence-and-deck-builders",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-flooring-contractors",
+  "destination": "/industries/flooring",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-garage-door-companies",
+  "destination": "/industries/garage-doors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-general-contractors",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-gyms",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-handyman-services",
+  "destination": "/industries/handyman",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-house-cleaning",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-hvac",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-landscapers",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-locksmiths",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-maid-services",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-marketing-agencies",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-martial-arts-schools",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-msps",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-painters",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-personal-trainers",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-pest-control",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-pet-groomers",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-photographers",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-pool-services",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-print-shops",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-rec-centers",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-remodelers",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-restaurants",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-salons",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-solar-installers",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-sports-instructors",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-staffing-agencies",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-tattoo-studios",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-web-designers",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-window-gutter",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/local-aeo-for-yoga-studios",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/locksmith-google-business-profile-ai",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/locksmith-questions-customers-ask-ai",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/locksmith-reviews-ai-recommendations",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/locksmith-schema-markup",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/locksmith-service-pages-for-ai",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/locksmith-website-rebuild-for-aeo",
+  "destination": "/industries/locksmiths",
+  "permanent": true
+ },
+ {
+  "source": "/learn/maid-service-google-business-profile-ai",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/maid-service-pages-for-ai",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/maid-service-questions-customers-ask-ai",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/maid-service-reviews-ai-recommendations",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/maid-service-schema-markup",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/maid-service-website-rebuild-for-aeo",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/marketing-agency-google-business-profile-ai",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/marketing-agency-questions-customers-ask-ai",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/marketing-agency-reviews-ai-recommendations",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/marketing-agency-schema-markup",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/marketing-agency-service-pages-for-ai",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/marketing-agency-website-rebuild-for-aeo",
+  "destination": "/industries/marketing-agencies",
+  "permanent": true
+ },
+ {
+  "source": "/learn/martial-arts-questions-customers-ask-ai",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/martial-arts-school-google-business-profile-ai",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/martial-arts-school-reviews-ai-recommendations",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/martial-arts-school-schema-markup",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/martial-arts-school-service-pages-for-ai",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/martial-arts-school-website-rebuild-for-aeo",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/mobile-mechanic-google-business-profile-ai",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/mobile-mechanic-questions-customers-ask-ai",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/mobile-mechanic-reviews-ai-recommendations",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/mobile-mechanic-schema-markup",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/mobile-mechanic-service-pages-for-ai",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/mobile-mechanic-website-rebuild-for-aeo",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/moving-company-google-business-profile-ai",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/moving-company-reviews-ai-recommendations",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/moving-company-schema-markup",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/moving-company-service-pages-for-ai",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/moving-company-website-rebuild-for-aeo",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/msp-google-business-profile-ai",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/msp-questions-customers-ask-ai",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/msp-reviews-ai-recommendations",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/msp-schema-markup",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/msp-service-pages-for-ai",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/msp-website-rebuild-for-aeo",
+  "destination": "/industries/it-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-bakery-ai-search",
+  "destination": "/industries/bakeries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-brewery-ai-search",
+  "destination": "/industries/breweries",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-climbing-gym-ai-search",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-coffee-shop-ai-search",
+  "destination": "/industries/cafes",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-dog-training-ai-search",
+  "destination": "/industries/dog-training",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-food-truck-ai-search",
+  "destination": "/industries/food-trucks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-gym-ai-search",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-house-cleaning-ai-search",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-landscaping-ai-search",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-maid-service-ai-search",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-martial-arts-ai-search",
+  "destination": "/industries/martial-arts",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-personal-trainer-ai-search",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-pet-grooming-ai-search",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-restaurant-ai-search",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-salon-ai-search",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-tattoo-ai-search",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/near-me-yoga-class-ai-search",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/painter-google-business-profile-ai",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/painter-reviews-ai-recommendations",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/painter-schema-markup",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/painter-service-pages-for-ai",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/painter-website-rebuild-for-aeo",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/personal-trainer-google-business-profile-ai",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/personal-trainer-questions-customers-ask-ai",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/personal-trainer-reviews-ai-recommendations",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/personal-trainer-schema-markup",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/personal-trainer-service-pages-for-ai",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/personal-trainer-website-rebuild-for-aeo",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pest-control-google-business-profile-ai",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pest-control-questions-customers-ask-ai",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pest-control-reviews-ai-recommendations",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pest-control-schema-markup",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pest-control-service-pages-for-ai",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pest-control-website-rebuild-for-aeo",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pet-grooming-google-business-profile-ai",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pet-grooming-questions-customers-ask-ai",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pet-grooming-reviews-ai-recommendations",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pet-grooming-schema-markup",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pet-grooming-service-pages-for-ai",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pet-grooming-website-rebuild-for-aeo",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/photographer-google-business-profile-ai",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/photographer-reviews-ai-recommendations",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/photographer-schema-markup",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/photographer-service-pages-for-ai",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/photographer-website-rebuild-for-aeo",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/photography-questions-customers-ask-ai",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pool-service-google-business-profile-ai",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pool-service-pages-for-ai",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pool-service-questions-customers-ask-ai",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pool-service-reviews-ai-recommendations",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pool-service-schema-markup",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/pool-service-website-rebuild-for-aeo",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/print-shop-google-business-profile-ai",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/print-shop-reviews-ai-recommendations",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/print-shop-schema-markup",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/print-shop-service-pages-for-ai",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/print-shop-website-rebuild-for-aeo",
+  "destination": "/industries/print-sign",
+  "permanent": true
+ },
+ {
+  "source": "/learn/rec-center-google-business-profile-ai",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/rec-center-questions-customers-ask-ai",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/rec-center-reviews-ai-recommendations",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/rec-center-schema-markup",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/rec-center-service-pages-for-ai",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/rec-center-website-rebuild-for-aeo",
+  "destination": "/industries/rec-centers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/remodeler-google-business-profile-ai",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/remodeler-reviews-ai-recommendations",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/remodeler-schema-markup",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/remodeler-service-pages-for-ai",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/remodeler-website-rebuild-for-aeo",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/remodeling-questions-customers-ask-ai",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/restaurant-google-business-profile-ai",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/restaurant-menu-pages-for-ai",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/restaurant-reviews-ai-recommendations",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/restaurant-schema-markup",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/restaurant-website-rebuild-for-aeo",
+  "destination": "/industries/restaurants",
+  "permanent": true
+ },
+ {
+  "source": "/learn/roofer-schema-markup",
+  "destination": "/industries/roofing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/salon-google-business-profile-ai",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/salon-questions-customers-ask-ai",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/salon-reviews-ai-recommendations",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/salon-schema-markup",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/salon-service-pages-for-ai",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/salon-website-rebuild-for-aeo",
+  "destination": "/industries/salons",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-auto-detailing-aeo",
+  "destination": "/industries/auto-detailing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-auto-glass-aeo",
+  "destination": "/industries/auto-glass",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-auto-repair-aeo",
+  "destination": "/industries/auto-repair",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-catering-aeo",
+  "destination": "/industries/caterers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-concrete-masonry-aeo",
+  "destination": "/industries/concrete-masonry",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-event-dj-aeo",
+  "destination": "/industries/event-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-excavation-aeo",
+  "destination": "/industries/excavation",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-fence-deck-aeo",
+  "destination": "/industries/fencing-decks",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-general-contractor-aeo",
+  "destination": "/industries/general-contractors",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-gym-aeo",
+  "destination": "/industries/gyms",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-house-cleaning-aeo",
+  "destination": "/industries/house-cleaning",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-hvac-aeo",
+  "destination": "/industries/hvac",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-landscaping-aeo",
+  "destination": "/industries/landscaping",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-maid-service-aeo",
+  "destination": "/industries/maid-services",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-mobile-mechanic-aeo",
+  "destination": "/industries/mobile-mechanics",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-moving-aeo",
+  "destination": "/industries/moving",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-painting-aeo",
+  "destination": "/industries/painting",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-personal-trainer-aeo",
+  "destination": "/industries/personal-trainers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-pest-control-aeo",
+  "destination": "/industries/pest-control",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-pet-grooming-aeo",
+  "destination": "/industries/pet-grooming",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-photography-aeo",
+  "destination": "/industries/photographers",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-pool-service-aeo",
+  "destination": "/industries/pool-spa",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-remodeling-aeo",
+  "destination": "/industries/remodeling",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-sports-instruction-aeo",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-tattoo-aeo",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-tire-aeo",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-window-gutter-aeo",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/seasonal-yoga-studio-aeo",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/solar-installer-google-business-profile-ai",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/solar-installer-reviews-ai-recommendations",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/solar-installer-schema-markup",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/solar-installer-service-pages-for-ai",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/solar-installer-website-rebuild-for-aeo",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/solar-questions-customers-ask-ai",
+  "destination": "/industries/solar",
+  "permanent": true
+ },
+ {
+  "source": "/learn/sports-instruction-questions-customers-ask-ai",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/sports-instructor-google-business-profile-ai",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/sports-instructor-reviews-ai-recommendations",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/sports-instructor-schema-markup",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/sports-instructor-service-pages-for-ai",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/sports-instructor-website-rebuild-for-aeo",
+  "destination": "/industries/sports-instruction",
+  "permanent": true
+ },
+ {
+  "source": "/learn/staffing-agency-google-business-profile-ai",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/staffing-agency-schema-markup",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/staffing-agency-service-pages-for-ai",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/staffing-agency-website-rebuild-for-aeo",
+  "destination": "/industries/staffing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tattoo-questions-customers-ask-ai",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tattoo-studio-google-business-profile-ai",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tattoo-studio-reviews-ai-recommendations",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tattoo-studio-schema-markup",
+  "destination": "/industries/tattoo",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tire-shop-google-business-profile-ai",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tire-shop-questions-customers-ask-ai",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tire-shop-reviews-ai-recommendations",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tire-shop-schema-markup",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tire-shop-service-pages-for-ai",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/tire-shop-website-rebuild-for-aeo",
+  "destination": "/industries/tire-wheel",
+  "permanent": true
+ },
+ {
+  "source": "/learn/towing-google-business-profile-ai",
+  "destination": "/industries/towing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/towing-reviews-ai-recommendations",
+  "destination": "/industries/towing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/towing-schema-markup",
+  "destination": "/industries/towing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/towing-service-pages-for-ai",
+  "destination": "/industries/towing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/towing-website-rebuild-for-aeo",
+  "destination": "/industries/towing",
+  "permanent": true
+ },
+ {
+  "source": "/learn/web-design-google-business-profile-ai",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/web-design-questions-customers-ask-ai",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/web-design-reviews-ai-recommendations",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/web-design-schema-markup",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/web-design-service-pages-for-ai",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/web-design-website-rebuild-for-aeo",
+  "destination": "/industries/web-design",
+  "permanent": true
+ },
+ {
+  "source": "/learn/window-gutter-google-business-profile-ai",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/window-gutter-questions-customers-ask-ai",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/window-gutter-reviews-ai-recommendations",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/window-gutter-schema-markup",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/window-gutter-service-pages-for-ai",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/window-gutter-website-rebuild-for-aeo",
+  "destination": "/industries/window-gutter",
+  "permanent": true
+ },
+ {
+  "source": "/learn/yoga-pilates-questions-customers-ask-ai",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/yoga-studio-google-business-profile-ai",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/yoga-studio-reviews-ai-recommendations",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/yoga-studio-schema-markup",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/yoga-studio-service-pages-for-ai",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ },
+ {
+  "source": "/learn/yoga-studio-website-rebuild-for-aeo",
+  "destination": "/industries/yoga-pilates",
+  "permanent": true
+ }
+]

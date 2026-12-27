@@ -1,4 +1,16 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import type { NextConfig } from "next";
+
+// Industry articles consolidated into their /industries/<slug> hub in
+// December 2026 (near-duplicate templates; see content/redirects.json).
+const consolidatedArticles: {
+  source: string;
+  destination: string;
+  permanent: boolean;
+}[] = JSON.parse(
+  readFileSync(join(process.cwd(), "content/redirects.json"), "utf8"),
+);
 
 const nextConfig: NextConfig = {
   // React Compiler is stable in Next 16. Automatic memoization, zero code changes.
@@ -23,8 +35,13 @@ const nextConfig: NextConfig = {
   // continue to resolve.
   async redirects() {
     return [
+      ...consolidatedArticles,
       { source: "/paths", destination: "/courses", permanent: true },
-      { source: "/paths/:slug", destination: "/courses/:slug", permanent: true },
+      {
+        source: "/paths/:slug",
+        destination: "/courses/:slug",
+        permanent: true,
+      },
       // The thin "framework" overview was consolidated into the comprehensive
       // /learn/aeo-canon hub (the canonical Canon page).
       {

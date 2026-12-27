@@ -6,7 +6,7 @@ topics:
   - technical-seo
 author: burke-atkerson
 published: 2026-06-25
-updated: 2026-06-25
+updated: 2026-12-27
 schemaType: Article
 faqs:
   - q: What is the difference between robots.txt and the robots meta tag?
@@ -19,7 +19,7 @@ faqs:
     a: Shipping a sitewide noindex from staging to production. Staging environments are usually set to noindex; if that configuration is deployed unchanged, the live site silently asks every compliant engine to drop it. A close second is an accidental X-Robots-Tag noindex header injected by a CDN or server config that overrides what the page itself says.
 ---
 
-**robots.txt controls whether a crawler may fetch a page; the robots meta tag and the X-Robots-Tag header control what happens to the page after it's fetched — and AI engines treat these differently than you might expect.** A directive meant to keep a page out of search results does not automatically make it ineligible for AI citation, because a separately-purposed AI crawler may read the same page for a different reason. Understanding which layer each control operates at is the difference between confidently shaping what AI cites and silently deindexing yourself.
+**robots.txt controls whether a crawler may fetch a page; the robots meta tag and the X-Robots-Tag header control what happens to the page after it's fetched — and AI engines treat these differently than you might expect.** A directive meant to keep a page out of search results does not automatically make it ineligible for AI citation, because a separately-purposed AI crawler may read the same page for a different reason. Understanding which layer each control operates at is the difference between confidently shaping what AI cites and silently deindexing yourself. Google lists the directives it supports, including `noindex`, `nosnippet` and `max-snippet`, in its [robots meta tag documentation](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag), and OpenAI explains what each of its user agents does in its [crawler documentation](https://platform.openai.com/docs/bots).
 
 <Callout variant="key" title="Quick answer">
   <p>

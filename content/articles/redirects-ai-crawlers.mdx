@@ -6,7 +6,7 @@ topics:
   - technical-seo
 author: burke-atkerson
 published: 2026-06-25
-updated: 2026-06-25
+updated: 2026-12-27
 schemaType: Article
 faqs:
   - q: Do AI crawlers follow redirects?
@@ -19,7 +19,7 @@ faqs:
     a: Use single-hop 301 redirects from every old URL to its exact new equivalent, update internal links and sitemaps to the new URLs, keep the redirects in place long enough for crawlers to recrawl, and make sure the new URLs return 200 with the same content and a self-referencing canonical. Map URLs one-to-one rather than redirecting everything to the homepage.
 ---
 
-**AI crawlers follow redirects much like search crawlers do — a 301 passes a page's accrued signals to the new URL, a 302 may strand them, and JavaScript or meta-refresh redirects can be missed entirely.** Redirect chains and loops waste crawl budget and decay the signals you're trying to preserve, and some crawlers stop following after a few hops. When you move URLs, the redirect type and structure decide whether your hard-won citations follow the content or evaporate.
+**AI crawlers follow redirects much like search crawlers do — a 301 passes a page's accrued signals to the new URL, a 302 may strand them, and JavaScript or meta-refresh redirects can be missed entirely.** Redirect chains and loops waste crawl budget and decay the signals you're trying to preserve, and some crawlers stop following after a few hops. When you move URLs, the redirect type and structure decide whether your hard-won citations follow the content or evaporate. Google's [redirect documentation](https://developers.google.com/search/docs/crawling-indexing/301-redirects) explains how its crawlers treat permanent (301, 308) and temporary (302, 307) redirects, and it is the best published reference for how crawlers in general handle them.
 
 <Callout variant="key" title="Quick answer">
   <p>

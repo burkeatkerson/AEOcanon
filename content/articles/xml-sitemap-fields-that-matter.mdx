@@ -6,7 +6,7 @@ topics:
   - technical-seo
 author: burke-atkerson
 published: 2026-07-06
-updated: 2026-07-06
+updated: 2026-12-27
 schemaType: Article
 faqs:
   - q: Do changefreq and priority tags do anything?
@@ -17,7 +17,7 @@ faqs:
     a: A single sitemap file is limited to 50,000 URLs and 50MB uncompressed. Larger sites split their URLs across multiple sitemap files and list them in a sitemap index file, which itself can reference up to 50,000 sitemaps. Only include canonical, indexable URLs that return a 200 status.
 ---
 
-**Most sitemap tags do almost nothing — the two that matter are `<loc>` and an honest `<lastmod>`.** Crawlers largely ignore `<changefreq>` and `<priority>`, so a lean sitemap of canonical 200 URLs beats a cluttered one every time.
+**Most sitemap tags do almost nothing — the two that matter are `<loc>` and an honest `<lastmod>`.** Crawlers largely ignore `<changefreq>` and `<priority>`, so a lean sitemap of canonical 200 URLs beats a cluttered one every time. Google says so directly: it [ignores `<priority>` and `<changefreq>`](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) and uses `<lastmod>` only when it is consistently and verifiably accurate.
 
 <Callout variant="key" title="Quick answer">
   <p>
