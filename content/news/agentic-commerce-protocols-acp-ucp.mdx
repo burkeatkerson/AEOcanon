@@ -6,8 +6,12 @@ category: industry-moves
 prediction: false
 author: burke-atkerson
 published: 2026-02-20
-updated: 2026-02-20
+updated: 2026-12-26
 sources:
+  - label: "Google Merchant Center Help — About UCP and UCP-powered checkout on Google"
+    url: https://support.google.com/merchants/answer/16837055?hl=en
+  - label: "Shopify Help Center — Selling on Google AI Mode and Gemini"
+    url: https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google
   - label: "OpenAI — Buy it in ChatGPT (ACP)"
     url: https://openai.com/index/buy-it-in-chatgpt/
   - label: "Fast Company — Google, OpenAI and the race to build agentic commerce"
@@ -15,6 +19,8 @@ sources:
 faqs:
   - q: What are ACP and UCP?
     a: ACP is the Agentic Commerce Protocol, co-developed by Stripe and OpenAI to power recommendations and buying in ChatGPT, with PayPal's ACP server bringing tens of millions of small businesses on board. UCP is Google's coalition-backed Universal Commerce Protocol, announced in January 2026 and coming to Google Search AI Mode and Gemini.
+  - q: Where can shoppers use UCP checkout today?
+    a: "In Google's AI Mode and Gemini, and in YouTube ads formats in the US, for select merchants with products eligible in the US, Canada and Australia. Shopify stores selling to those countries are set up for it by default. Google says UCP is expanding to lodging and food ordering next, with waitlists open."
   - q: Do I need to pick a protocol to compete?
     a: No. Both protocols let AI agents read product and catalog data to recommend or transact, so the shared requirement is structured, accurate, machine-readable product data. Get the data right and you are ready regardless of which protocol wins.
 ---
@@ -79,3 +85,31 @@ Start with [what agentic commerce means](/learn/agentic-commerce) and
 buyers actually use these tools in
 [AI buying guides](/learn/ai-buying-guides). For where the checkout side landed,
 read [why ChatGPT killed Instant Checkout](/news/chatgpt-instant-checkout-discontinued).
+
+## Where do the protocols stand now? (Update, December 2026)
+
+Google's side shipped; OpenAI's in-chat checkout didn't last. OpenAI discontinued
+ChatGPT's Instant Checkout in March 2026 after weak merchant adoption, and
+ChatGPT's newer buying features work differently: its agents shop on merchants'
+own websites, paying with ChatGPT Wallet after the user approves
+([ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)).
+
+UCP, meanwhile, is live in Google's products:
+
+<Timeline
+  caption="UCP by the end of 2026"
+  items={[
+    { label: "January", body: "Google announces the Universal Commerce Protocol with a coalition of commerce partners." },
+    { label: "By December", body: "UCP-powered checkout adds a buy button to eligible listings in AI Mode, Gemini and US YouTube ads formats, for select merchants selling in the US, Canada and Australia." },
+    { label: "Shopify", body: "Every Shopify store is set up for UCP by default; eligible stores get agentic checkout in AI Mode and Gemini switched on, and can turn it off." },
+    { label: "Next", body: "Google says UCP is expanding to lodging and food ordering, with waitlists open; Merchant Center onboarding reaches Canada and Australia next year." },
+  ]}
+/>
+
+Sources: [Google Merchant Center Help](https://support.google.com/merchants/answer/16837055?hl=en);
+[Shopify Help Center](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google);
+[Google for Developers](https://developers.google.com/merchant/ucp).
+The advice above holds: the agent reads your Merchant Center feed, prices, stock,
+shipping and return policy, so that data layer decides whether you're offered at
+all. For the full picture across engines, see
+[agentic commerce in December 2026](/learn/agentic-commerce).

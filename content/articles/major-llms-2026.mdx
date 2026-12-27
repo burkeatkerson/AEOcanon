@@ -1,19 +1,19 @@
 ---
 title: "The Major LLMs of 2026: A Living Reference"
 slug: major-llms-2026
-summary: A maintained guide to the major large language models of 2026 — the labs behind ChatGPT, Claude, Gemini, Llama, and Grok, their flagship models, and what sets each apart. Reviewed quarterly.
+summary: "A maintained guide to the major large language models of 2026: the labs behind ChatGPT, Claude, Gemini, Grok and Meta AI, their current flagship and fast models as of December 2026, and why the engine matters more than the model for getting cited."
 topics:
   - ai-fundamentals
   - answer-engines
 author: burke-atkerson
 published: 2026-03-16
-updated: 2026-04-09
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: What are the major LLMs in 2026?
-    a: "As of mid-2026, the most capable frontier models are OpenAI's GPT-5.5, Anthropic's Claude Opus 4.8, Google's Gemini 3.1 Pro (with Gemini 3.5 Flash for speed), xAI's Grok 4.3, and Meta's Llama 4 family. DeepSeek and Mistral remain notable for strong open or cost-efficient models. Specifics change frequently — always confirm against each lab's current documentation."
+    a: "As of December 2026, the flagship models are OpenAI's GPT-6.3 Astra, Anthropic's Claude Fable 5.2 (with Claude Opus 5.6 as its recommended default and Sonnet 5.6 as the Free-plan model), Google's Gemini Neon (with Gemini Helium for speed), xAI's Grok 4.7, and Meta's Muse Spark, with Llama 4 as Meta's open-weight family. DeepSeek and Mistral remain notable for strong open or cost-efficient models. Specifics change frequently, so confirm against each lab's documentation."
   - q: Which LLM is the best in 2026?
-    a: "There is no single 'best' — it depends on the task. As of mid-2026 the top models are close on general capability, with each leading on different dimensions: coding, reasoning, speed, cost, or context length. The honest answer is to test the leading models on your own workload, because rankings shift with every release."
+    a: "There is no single 'best' — it depends on the task. As of late 2026 the top models are close on general capability, with each leading on different dimensions: coding, reasoning, speed, cost, or context length. The honest answer is to test the leading models on your own workload, because rankings shift with every release."
   - q: What's the difference between these models for AEO?
     a: For AEO, what matters most is which engines your audience uses and how each retrieves and cites sources — not the raw model. The same answer-first, well-evidenced, crawlable content competes across all of them, because they share the same retrieval-and-rerank approach. Optimize once for the behavior, not per model.
   - q: How often is this page updated?
@@ -28,7 +28,7 @@ landscape changes monthly.
 
 <Callout variant="warning" title="Freshness flag — reviewed quarterly">
   <p>
-    <strong>Last reviewed: June 2026 · Next review: September 2026.</strong> Model
+    <strong>Last reviewed: December 26, 2026 · Next review: March 2027.</strong> Model
     versions, knowledge cutoffs, and capabilities change fast. Treat everything
     below as a point-in-time snapshot and confirm specifics against each lab's
     current documentation before relying on them.
@@ -38,7 +38,8 @@ landscape changes monthly.
 <KeyTakeaways
   items={[
     "Five labs lead the frontier in 2026: OpenAI, Anthropic, Google, Meta, and xAI.",
-    "Flagships as of mid-2026: GPT-5.5, Claude Opus 4.8, Gemini 3.1 Pro, Grok 4.3, Llama 4.",
+    "Top models as of December 2026: GPT-6.3 Astra, Claude Fable 5.2, Gemini Neon, Grok 4.7, Meta Muse Spark.",
+    "December alone brought GPT-6.3 Astra (Dec 11), Gemini Helium (Dec 18) and Claude Opus and Sonnet 5.6 (Dec 21).",
     "There's no single 'best' — leaders differ on coding, reasoning, speed, cost, and context length.",
     "DeepSeek and Mistral remain notable for strong open and cost-efficient models.",
     "For AEO, the engine's retrieval behavior matters more than the underlying model.",
@@ -48,25 +49,29 @@ landscape changes monthly.
 ## Who are the major LLM makers in 2026?
 
 The frontier of 2026 is led by five labs, each with a flagship model and a lineup
-of smaller, faster, or cheaper variants. The table below is a snapshot as of June
-2026; capabilities and versions move quickly, so check each lab's documentation
-for current details.
+of smaller, faster, or cheaper variants. The table below is a snapshot as of
+December 26, 2026; capabilities and versions move quickly, so check each lab's
+documentation for current details.
 
 <ComparisonTable
-  caption="Major frontier LLMs as of June 2026 (snapshot — verify against lab docs)"
-  columns={["Lab", "Flagship (mid-2026)", "Known for"]}
+  caption="Major frontier LLMs as of December 26, 2026 (snapshot — verify against lab docs)"
+  columns={["Lab", "Flagship (Dec 2026)", "Faster or everyday model", "Latest change"]}
   rows={[
-    ["OpenAI", "GPT-5.5", "Agentic and professional work — coding, tool use, long-horizon tasks"],
-    ["Anthropic", "Claude Opus 4.8", "Top-tier coding and reasoning; parallel-subagent workflows"],
-    ["Google", "Gemini 3.1 Pro (3.5 Flash for speed)", "Reasoning and data analysis; very large context; fast Flash tier"],
-    ["xAI", "Grok 4.3", "Competitive capability at aggressive pricing"],
-    ["Meta", "Llama 4 (incl. Scout)", "Open-weight access; extreme long context (Scout ~10M tokens)"],
+    ["OpenAI", "GPT-6.3 Astra", "—", "Dec 11: persistent reasoning for up to 24 hours, native audio and video understanding in the API"],
+    ["Anthropic", "Claude Fable 5.2", "Claude Opus 5.6 (Anthropic's recommended default) and Sonnet 5.6, now the default on Claude's Free plan; Haiku 5.5 for speed", "Dec 21: Opus and Sonnet 5.6 launched at the same prices as 5.5"],
+    ["Google", "Gemini Neon", "Gemini Helium (1M-token context), replacing Hydrogen", "Dec 18: Helium in the Gemini app, the API, and AI Mode for AI Pro and Ultra subscribers"],
+    ["xAI", "Grok 4.7", "—", "Listed as the latest model in xAI's API docs"],
+    ["Meta", "Muse Spark 1.1", "Llama 4 family (open weights; Scout ~10M tokens)", "Jul 9: Muse Spark 1.1"],
   ]}
 />
 
-For authoritative, current specifics, go to the source — the labs' own model
-documentation:
-[OpenAI](https://platform.openai.com/docs/models),
+Sources: [OpenAI](https://developers.openai.com/api/docs/guides/latest-model);
+[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) and [its model docs](https://platform.claude.com/docs/en/models/overview);
+[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/);
+[xAI](https://docs.grok.com/developers/release-notes);
+[Meta](https://ai.meta.com/blog/). For authoritative, current specifics, go to the
+labs' own model documentation:
+[OpenAI](https://developers.openai.com/api/docs/models),
 [Anthropic](https://docs.anthropic.com),
 and [Google AI](https://ai.google.dev/gemini-api/docs/models).
 Beyond the five, **DeepSeek** and **Mistral** remain widely used for strong
@@ -78,7 +83,7 @@ and the products wrapped around them.
 ## Which LLM is "the best" in 2026?
 
 There is no single best LLM in 2026 — the leaders are close on general capability
-and each wins on different dimensions. As of mid-2026, independent leaderboards put
+and each wins on different dimensions. As of late 2026, independent leaderboards put
 the top models within a narrow band overall, while specific strengths diverge: one
 may lead on coding, another on reasoning or data analysis, another on creative
 writing, and another on price or raw context length.
@@ -128,3 +133,10 @@ this quarter's rankings — it's understanding [what an LLM is](/learn/what-is-a
 how it's [grounded](/learn/what-is-grounding), and how to become the source it
 cites, which is the whole of [what is AEO](/learn/what-is-aeo) and
 [The AEO Canon](/learn/aeo-canon).
+
+## Where should I go next?
+
+See how the engines built on these models pick sources in
+[how AI engines choose citations](/learn/how-ai-engines-choose-citations), and
+which of them send visitors in
+[which AI engines send the most traffic](/learn/which-ai-engines-send-most-traffic).

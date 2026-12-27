@@ -6,15 +6,25 @@ category: policy-legal
 prediction: false
 author: burke-atkerson
 published: 2026-06-18
-updated: 2026-06-18
+updated: 2026-12-26
 sources:
   - label: "TechPolicy.Press — Reviewing European antitrust activity in 2025 and 2026"
     url: https://www.techpolicy.press/reviewing-european-antitrust-activity-in-2025-and-what-it-all-means-for-2026/
   - label: "TechCrunch — Cloudflare pushes AI companies to pay for publishers' content"
     url: https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/
+  - label: "UK CMA — Google search publisher conduct requirement"
+    url: https://www.gov.uk/find-digital-markets-measures/google-search-publisher-conduct-requirement
+  - label: "European Commission — Commission fines Google €890 million for breaches of the Digital Markets Act"
+    url: https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en
+  - label: "Google Search Console Help — Search generative AI control"
+    url: https://support.google.com/webmasters/answer/16908024
+  - label: "PPC Land — Google faces EU complaint from five French publisher groups over AI Overviews"
+    url: https://ppc.land/google-faces-eu-complaint-from-five-french-publisher-groups-over-ai-overviews/
 faqs:
   - q: What regulatory action is AI search facing in 2026?
     a: Several fronts at once. The US Google search antitrust case is in its remedies and appeals phase, the EU is probing Google under the Digital Markets Act and opened a formal antitrust investigation into AI use of publisher content, a German court held Google liable for false AI Overview claims, and Penske Media filed a US antitrust suit over AI content practices.
+  - q: What changed in AI search regulation in the second half of 2026?
+    a: "The UK's CMA imposed a conduct requirement on June 3, 2026 that obliges Google to give publishers effective controls over how their content is used in its generative AI. Google now offers a Search Console setting that excludes a site from AI Overviews and AI Mode, open worldwide since August 31. The EU fined Google €460 million on July 23 for self-preferencing in Search, and five French publisher groups filed an EU complaint over AI Overviews and AI Mode on October 29."
   - q: What does AI search regulation mean for my business?
     a: The likely direction is more transparency and clearer source attribution in AI answers, plus compensation pressure on the engines. That favors brands that build genuine authority and produce clear, attribution-worthy content rather than chasing loopholes.
 ---
@@ -40,6 +50,7 @@ more transparency and compensation pressure on the engines.
     "EU opened a formal antitrust probe (Dec 9, 2025) into Google's use of publisher and YouTube content for AI.",
     "A German court held Google liable for false claims in AI Overviews.",
     "Penske Media filed a US federal antitrust suit (Sept 12, 2025) over AI content practices.",
+    "Update: the UK CMA's June 2026 rules led to Google's Search Console opt-out from AI Overviews and AI Mode, and the EU fined Google €460M for self-preferencing in Search.",
   ]}
 />
 
@@ -59,6 +70,30 @@ opened a formal antitrust investigation into whether Google used publisher and
 YouTube content for AI purposes without appropriate compensation. Separately, a
 German court held Google liable for false claims surfaced in AI Overviews — an
 early signal that engines may be accountable for what their answers assert.
+
+## What has changed since June? (Update, December 2026)
+
+The second half of 2026 turned some of this pressure into concrete rules, and
+one of them gave every site owner a new setting.
+
+<Timeline
+  caption="AI search regulation, June to December 2026"
+  items={[
+    { label: "June 3", body: "The UK's CMA imposes a publisher conduct requirement on Google. Google must give publishers effective controls over the use of their content in its generative AI, explain how that content is used, report engagement metrics, and attribute sources clearly.", highlight: true },
+    { label: "July 23", body: "The European Commission fines Google €460 million under the Digital Markets Act for favoring its own shopping, hotels, transport and sports results in Search (and €430 million over Google Play)." },
+    { label: "August 31", body: "Google's Search generative AI control in Search Console, which first reached some UK site owners, is open worldwide. It lets a site leave AI Overviews and AI Mode without leaving regular results." },
+    { label: "October 29", body: "Five French publisher groups (CPA, FNPS, GESTE, SEPM and SPIIL) file a complaint with the European Commission over how Google deployed AI Overviews and AI Mode in France, adding evidence to the probe the Commission opened in December 2025." },
+  ]}
+/>
+
+The control is the part that touches small businesses. Google's
+[Search Console help page](https://support.google.com/webmasters/answer/16908024)
+says the setting covers AI Overviews, AI Mode and generative features in
+Discover, takes a day or two to apply, and does not affect ranking. Excluding
+your site also means you can't be cited there, which for most local businesses is
+the opposite of what you want. We cover the trade-off in
+[should I block AI crawlers](/learn/should-i-block-ai-crawlers). None of the
+cases above has yet changed how AI answers pick or credit sources.
 
 ## What does this mean for AEO?
 
