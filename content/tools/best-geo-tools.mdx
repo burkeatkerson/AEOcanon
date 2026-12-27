@@ -5,7 +5,7 @@ summary: GEO tools split into five jobs — visibility tracking, prompt-set moni
 type: roundup
 author: burke-atkerson
 published: 2026-07-21
-updated: 2026-07-21
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: What are GEO tools?
@@ -94,24 +94,24 @@ already pay for.
 ## Which tools fall into which category?
 
 Here is the field we have reviewed, sorted by the job each one does rather than by
-a score. Pricing below is only what our own reviews recorded in June 2026 — tiers
-change constantly, so confirm on each vendor's page.
+a score. Pricing below is what we checked on each vendor's pricing page in
+December 2026 — tiers change constantly, so confirm before you buy.
 
 <ToolComparison
-  caption="GEO tools by category (pricing as recorded in our June 2026 reviews — verify before buying)"
+  caption="GEO tools by category (pricing checked December 2026 — verify before buying)"
   columns={["Category", "Best for", "Pricing from*", "Engines"]}
   rows={[
-    { name: "Otterly.AI", href: "/tools/otterly-review", cells: ["AI visibility tracking", "Solo / SMB on-ramp", "~$29/mo (Lite, ~10 prompts)", "6"] },
-    { name: "Peec AI", href: "/tools/peec-ai-review", cells: ["AI visibility tracking", "Marketing teams & agencies", "~$95/mo (Starter, 50 prompts)", "6"] },
-    { name: "Profound", href: "/tools/profound-review", cells: ["Tracking + content workflow", "Enterprises", "~$80–$400/mo entry; enterprise custom", "10+"] },
-    { name: "Scrunch AI", href: "/tools/scrunch-ai-review", cells: ["Tracking + crawler-facing layer", "Mid-market / enterprise", "~$250/mo (reported)", "Major engines"] },
-    { name: "SE Ranking (SE Visible)", href: "/tools/se-ranking-ai-review", cells: ["SEO suite with AI module", "SEO teams wanting one tool", "~$89/mo add-on; ~$189/mo standalone", "6"] },
-    { name: "Semrush AI Visibility", href: "/tools/semrush-ai-visibility-review", cells: ["SEO suite with AI module", "Existing Semrush users", "Within Semrush One; Enterprise AIO custom", "5"] },
-    { name: "Ahrefs Brand Radar", href: "/tools/ahrefs-brand-radar-review", cells: ["SEO suite with AI module", "Existing Ahrefs users", "~$199/mo per AI index; ~$699/mo bundled", "6"] },
+    { name: "Otterly.AI", href: "/tools/otterly-review", cells: ["AI visibility tracking", "Solo / SMB on-ramp", "~$29/mo (Lite, ~15 prompts)", "Up to 12"] },
+    { name: "Peec AI", href: "/tools/peec-ai-review", cells: ["AI visibility tracking", "Marketing teams & agencies", "~$95/mo (Starter, 50 prompts)", "3 of ~10"] },
+    { name: "Profound", href: "/tools/profound-review", cells: ["Tracking + content workflow", "Enterprises", "Custom enterprise only", "Up to 11"] },
+    { name: "Scrunch AI", href: "/tools/scrunch-ai-review", cells: ["Tracking + crawler-facing layer", "Mid-market / enterprise", "~$250/mo (Core)", "8 (Claude add-on)"] },
+    { name: "SE Ranking (SE Visible)", href: "/tools/se-ranking-ai-review", cells: ["SEO suite with AI module", "SEO teams wanting one tool", "25 prompts in plans from ~$129/mo; SE Visible from ~$89/mo", "5"] },
+    { name: "Semrush AI Visibility", href: "/tools/semrush-ai-visibility-review", cells: ["SEO suite with AI module", "Existing Semrush users", "~$99/mo per domain; Enterprise AIO custom", "5"] },
+    { name: "Ahrefs Brand Radar", href: "/tools/ahrefs-brand-radar-review", cells: ["SEO suite with AI module", "Existing Ahrefs users", "~$199/mo index (~$699 all platforms); prompts from ~$50", "6 + Claude"] },
   ]}
 />
 
-<p>* Figures are those stated in our individual reviews as of June 2026 and are reported, not quoted. Always confirm current pricing with the vendor.</p>
+<p>* Checked on each vendor's pricing page in December 2026. Always confirm current pricing with the vendor.</p>
 
 Two categories are missing from that table on purpose. **Prompt-set monitoring**
 and **crawler/log analysis** have no vetted commercial vendor in this corpus,
@@ -164,16 +164,16 @@ schedule, record which brands and sources each engine cites, and report the tren
 and price.
 
 Our reviews put the trade-offs like this.
-[Otterly.AI](/tools/otterly-review) is the accessible on-ramp: six engines, daily
-checks, and a GEO audit that turns findings into next steps, with the caveat that
-its per-prompt pricing climbs steeply at volume.
-[Peec AI](/tools/peec-ai-review) covers the same six engines daily but adds
-unlimited users on every plan and multi-brand reporting, which is why it suits
-teams and agencies. [Profound](/tools/profound-review) has the widest coverage we
-have recorded — 10+ engines including Claude, Grok, DeepSeek, and Meta AI — plus
-its Agents workflow that generates and refreshes content and publishes to a CMS.
-[Scrunch AI](/tools/scrunch-ai-review) sits at mid-market-to-enterprise and
-differentiates with an Agent Experience Platform that serves structured,
+[Otterly.AI](/tools/otterly-review) is the accessible on-ramp: up to 12 engines
+(including Claude and Grok), daily checks, unlimited users, and a GEO audit that
+turns findings into next steps, with the caveat that its credits shrink as you add
+engines. [Peec AI](/tools/peec-ai-review) sells fixed bundles of prompts on three
+models you choose, with unlimited users, agency pricing, and an agent that pushes
+approved changes to your CMS, which is why it suits teams and agencies.
+[Profound](/tools/profound-review) covers up to 11 engines and pairs tracking with
+content agents, but since September 2026 it sells brands only custom enterprise
+plans. [Scrunch AI](/tools/scrunch-ai-review) starts at ~$250/month and
+differentiates with Agent Pages, an Enterprise feature that serves structured,
 LLM-optimized content to AI crawlers.
 
 For the pairwise decisions, see
@@ -187,34 +187,36 @@ making.
 <Callout variant="insight" title="Cadence is the underrated spec">
   <p>
     Engine coverage gets the marketing, but sampling cadence decides whether your
-    data is usable. Our reviews record Otterly, Peec, and Profound sampling{" "}
-    <strong>daily</strong>, while SE Visible and Semrush's toolkit refresh{" "}
-    <strong>weekly</strong>. Because AI citations are volatile, weekly readings
-    give you fewer data points to separate a real trend from noise.
+    data is usable. As of December 2026, every tracker we review offers{" "}
+    <strong>daily</strong> checks on its standard plans — SE Visible and
+    Semrush's toolkit both moved to daily prompt tracking — but some higher tiers
+    let you drop to <strong>weekly</strong> to stretch your allowance. Because AI
+    citations are volatile, weekly readings give you fewer data points to
+    separate a real trend from noise.
   </p>
 </Callout>
 
 ## Where do the SEO suites fit?
 
 If you already pay for a major SEO suite, its AI module is almost always the
-cheapest sensible starting point — because the marginal cost is an add-on rather
-than a new vendor, and your AI data sits beside the keyword and backlink data you
-already trust.
+cheapest sensible starting point — because the marginal cost is small or zero
+rather than a new vendor, and your AI data sits beside the keyword and backlink
+data you already trust.
 
-[SE Ranking](/tools/se-ranking-ai-review) is the clearest example: existing
-customers can add AI Search tracking for around $89/month, covering six platforms,
-with the standalone SE Visible product from ~$189/month — though our review flags
-that SE Visible refreshes weekly rather than daily.
-[Semrush's AI Visibility Toolkit](/tools/semrush-ai-visibility-review) folds
-share-of-voice, sentiment, prompt and competitor research, and an AI site audit
-into Semrush One, with Enterprise AIO custom-quoted; reports there also update
-weekly. [Ahrefs Brand Radar](/tools/ahrefs-brand-radar-review) is backed by a very
-large prompt database and cross-references AI mentions with branded search, but
-its AI indexes are sold per platform at ~$199/month each (~$699/month bundled),
-and our review notes it does not track Claude or Grok.
+[SE Ranking](/tools/se-ranking-ai-review) is the clearest example: as of December
+2026 every plan (from ~$129/month) includes 25 AI-tracked prompts across five
+engines, checked daily, and the standalone SE Visible starts at ~$89/month for 75
+prompts. [Semrush's AI Visibility Toolkit](/tools/semrush-ai-visibility-review)
+brings share-of-voice, sentiment, prompt and competitor research, and an AI site
+audit into the Semrush ecosystem from ~$99/month per domain, with daily rankings
+for 25 custom prompts and Enterprise AIO custom-quoted.
+[Ahrefs Brand Radar](/tools/ahrefs-brand-radar-review) is backed by a very large
+prompt database and cross-references AI mentions with branded search; its AI
+index starts at ~$199/month (~$699/month for all platforms), custom prompts start
+at ~$50/month, and our review notes it does not track Grok.
 
 The pattern across all three: convenience and consolidation in exchange for
-slower refresh or per-module pricing. That is often the right trade — just make it
+small prompt allowances or per-module pricing. That is often the right trade — just make it
 knowingly.
 
 ## Which GEO tools are free?
