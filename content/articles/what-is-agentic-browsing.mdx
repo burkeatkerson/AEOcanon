@@ -1,0 +1,177 @@
+---
+title: "Agentic Browsing: When the Visitor Is Software"
+slug: what-is-agentic-browsing
+summary: Agentic browsing is AI using the web for a person, reading pages, comparing options, filling in forms and handing off bookings. By late 2026 it runs inside ChatGPT, Google's AI Mode and Perplexity's tools. Here is what it is, who offers it, and what your website needs so an agent can use it.
+topics:
+  - answer-engines
+  - ai-fundamentals
+author: burke-atkerson
+published: 2026-12-26
+updated: 2026-12-26
+schemaType: Article
+faqs:
+  - q: What is agentic browsing?
+    a: "Agentic browsing is an AI agent using a web browser for a person: opening pages, reading them, comparing options, filling in forms and moving a task forward, such as finding an appointment or a table. The person states the goal and the agent does the clicking, usually asking for approval before it signs in, sends anything or pays."
+  - q: Which products offer agentic browsing in 2026?
+    a: "ChatGPT has a built-in browser it can use to act on the web, and its proactive 'dots' can sign in to supported sites with the user's saved logins and email people on the user's behalf. Google's AI Mode works with Connected Apps such as Angi and Thumbtack in the US. Perplexity offers its Comet browser and, since December 2026, a browser tool for developers in its Agent API. OpenAI retired its standalone Atlas browser in August 2026."
+  - q: How do I make my website work for AI agents?
+    a: "Keep key facts such as prices, hours, service areas and policies in plain text on the page, use clearly labeled forms that a program can complete, let the crawlers and agents you want through your robots.txt and firewall, and keep your listings and booking platforms accurate. Our free AI agent readiness checklist walks through it in about 15 minutes."
+  - q: Is agentic browsing the same as agentic commerce?
+    a: "They overlap. Agentic commerce is AI agents researching and buying products. Agentic browsing is the wider ability underneath: an agent using any website for any task, from research to filling in a quote form to emailing a venue. Commerce is the highest-stakes use of agentic browsing, not the whole of it."
+  - q: Does agentic browsing reduce website traffic?
+    a: "It changes what a visit is. An agent may read your page and report back without a person ever seeing it, and Cloudflare found bots made up about 60% of requests for web pages in 2026. But when it is time to pay, sign in or book, today's agents usually hand the step back to the person or to a partner site, and those handoffs are high-intent visits."
+---
+
+**Agentic browsing is AI using the web on a person's behalf: reading pages,
+comparing options, filling in forms and moving a task to the point of booking or
+buying.** The person states the goal; the agent does the clicking. By December
+2026 it runs inside the assistants people already use, ChatGPT, Google's AI Mode
+and Perplexity, and it has changed your website's job: it now has to be usable
+by a program, not just readable by a person.
+
+<Callout variant="definition" title="Agentic browsing, defined">
+  <p>
+    An AI agent using a browser the way a person would, navigating, reading,
+    comparing, filling in and submitting, to complete a task someone delegated.
+    It is the difference between an assistant that <em>tells you</em> which
+    plumber to call and one that <em>contacts the plumber for you</em>.
+  </p>
+</Callout>
+
+<KeyTakeaways
+  items={[
+    "Agentic browsing means AI operating websites to finish a task, not just answering questions about them.",
+    "ChatGPT's dots can sign in to supported sites with saved logins (Dec 2, 2026) and email people for the user (Dec 15).",
+    "OpenAI retired the standalone Atlas browser on August 9, 2026 and moved its browser agent into ChatGPT.",
+    "Bots made about 60% of requests for web pages in 2026, and Claude led AI agent requests in Q4 (Cloudflare).",
+    "Agents read structure, not design. Plain-text facts and simple forms decide whether an agent can use your site.",
+  ]}
+/>
+
+## What is agentic browsing, really?
+
+It is delegation, applied to the web. A traditional assistant answers a question
+and hands the task back to you; an agent keeps the task. Ask it to find a dentist
+taking new patients this week, and it searches, reads practice sites, checks
+booking pages and comes back with options, or with the one step it needs you to
+approve. Under the hood that is [agentic search](/glossary/agentic-search), finding
+and reading, joined to action: forms, sign-ins and checkouts. Every one of those
+steps happens on someone's website, and each website either cooperates with the
+agent or stops it.
+
+## Who offers agentic browsing in December 2026?
+
+<ComparisonTable
+  rowHeaders
+  caption="Major agentic browsing surfaces, December 2026"
+  columns={["Surface", "Who has it", "What the agent does"]}
+  rows={[
+    ["ChatGPT (built-in browser)", "Plus, Pro and Business, at medium reasoning or higher (from Dec 14, 2026)", "Uses ChatGPT's built-in browser to take action on the web inside one conversation"],
+    ["ChatGPT dots", "Plus in supported regions; Pro, now including the EEA, UK and Switzerland", "Works between conversations; with approval, signs in to supported sites using saved logins; emails people for the user (Plus, Pro, Business)"],
+    ["ChatGPT partner handoffs", "Free and paid users, mostly US", "Finds tables via OpenTable, Resy and Yelp, showtimes via Fandango, doctor and lab appointments via Zocdoc, Labcorp and Quest, then links out to finish"],
+    ["Google AI Mode Connected Apps", "Signed-in users 18+, select apps by country", "Works with apps such as Angi and Thumbtack (US) to act on a request, and may send the user to the app to finish"],
+    ["Perplexity", "Comet browser users; developers via the Agent API", "Comet's assistant browses for the user; the Agent API's browser tool opens pages, clicks, types and downloads files"],
+  ]}
+/>
+
+Sources: [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes);
+[Google Search Help](https://support.google.com/websearch/answer/17265703?hl=en);
+[Perplexity API changelog](https://docs.perplexity.ai/docs/resources/changelog).
+
+The shape of the market matters as much as the list. OpenAI announced on July 9,
+2026 that it was retiring its standalone **Atlas** browser, which stopped working
+on **August 9, 2026**, "as we bring browser-based agentic capabilities into
+ChatGPT and Codex" ([OpenAI](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)).
+Perplexity kept [Comet free](/news/perplexity-comet-browser-free-worldwide) and
+added a browser tool to its Agent API in December. Nobody is waiting for people
+to switch to an "AI browser"; the agents are moving into the assistants people
+already use.
+
+<Timeline
+  caption="Agentic browsing milestones in 2026"
+  items={[
+    { label: "July 9", body: "OpenAI announces Atlas will be retired; it stops working on August 9." },
+    { label: "August 10", body: "ChatGPT starts finding restaurant reservations with OpenTable, Resy and Yelp." },
+    { label: "November 13", body: "ChatGPT Wallet lets a dot pay for a purchase after the user approves it with Face ID or Touch ID (Pro, US)." },
+    { label: "November 20", body: "Google starts rolling out Connected Apps in AI Mode in the US." },
+    { label: "December 2", body: "Dots reach Plus and can sign in to supported sites with saved logins.", highlight: true },
+    { label: "December 15", body: "Dots can email other people on the user's behalf on Plus, Pro and Business.", highlight: true },
+  ]}
+/>
+
+## How much of your traffic is already agents?
+
+More than most owners assume. Cloudflare found that **60% of requests for web
+pages** on its network in 2026 came from bots. Among AI agents fetching pages
+for people, **Claude overtook ChatGPT in September** and averaged **50% of AI agent
+requests in Q4** ([Cloudflare](https://blog.cloudflare.com/radar-2026-year-in-review/)).
+During Cyber Week, Salesforce reported that **non-human traffic made up nearly
+one-third of brand website visits**, and that 31% of shoppers tried a personal
+agent such as OpenAI's dots
+([Salesforce](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)).
+Not every bot is an agent working for a customer, but a growing share of your
+visitors is software acting for a person.
+
+For a small business that has practical consequences. A dot can now email you to
+ask whether you can host a team dinner, compare your reply with two other
+venues, and report back. OpenAI's own example is asking a dot "to email a few
+local venues to see which ones can host your team dinner." Your inbox, contact
+form and booking page are now read by agents as well as people.
+
+## What does an agent need from your site?
+
+Structure, accuracy and an unblocked path. An agent does not admire your design;
+it reads your page and fails differently from a person. A person who hits a
+broken widget calls you. An agent moves on to the next business.
+
+<Steps
+  items={[
+    { title: "Readable without heavy scripts", body: "Main content in the HTML, not only after heavy JavaScript runs. An agent that cannot find your price may give up." },
+    { title: "Facts in plain text and structured data", body: "Prices, availability, hours, service areas and policies written on the page and matched in your schema markup. Agents cross-check, and contradictions look untrustworthy." },
+    { title: "Forms a program can finish", body: "Clearly labeled fields, no surprise pop-ups on the main path, and confirmation messages in text. Keep bot protection on forms, but test that a real booking still goes through." },
+    { title: "Access for the right bots", body: "Robots.txt and firewall rules that let the search and AI-answer crawlers you want through. A blocked agent is a lost customer you never see." },
+    { title: "Current partner listings", body: "Agents often finish the task on a partner: OpenTable or Yelp for tables, Zocdoc for doctors, Angi or Thumbtack for home services. Keep those profiles accurate." },
+  ]}
+/>
+
+Our free [AI agent readiness checklist](/tools/ai-agent-readiness-checklist) turns
+these into a 15-minute self-test.
+
+## How does this change AEO?
+
+It extends AEO from being *cited* to being *usable for the task*. Getting named in
+an answer is round one. Being the business the agent can actually complete the
+task with is round two, and it has pass/fail rules. A restaurant that is not
+current on its booking platform cannot be found through ChatGPT's reservation
+search, whatever its reviews say. The selection logic is familiar, though: agents
+choose the way answer engines [choose citations](/learn/how-ai-engines-choose-citations),
+on trust, clarity and corroboration, and the handoffs they make to people behave
+like the [high-converting AI referrals](/learn/how-ai-referral-traffic-behaves) we
+already measure. If you have done real AEO work, you are most of the way there;
+the new work is operational, not editorial.
+
+## What are the risks of agentic browsers?
+
+Privacy and security questions are still open. On November 27, 2026, two users
+filed a proposed class action in San Francisco federal court alleging that
+Perplexity's Comet browser collected the addresses of every site they visited
+even after they switched off a privacy toggle. Perplexity did not immediately
+comment ([Reuters via Insurance Journal](https://www.insurancejournal.com/news/national/2026/11/30/893959.htm)).
+The case is an allegation, not a finding, but it shows why agents ask permission
+before signing in or paying. OpenAI's Wallet, for example, makes the user review
+the merchant, items, total and card and approve with Face ID or Touch ID, and it
+warns that "some websites may not support purchases made by agents."
+
+For a business, the practical rule is simple: make the agent's job easy on public
+information, and keep the steps that need trust, payment, identity and
+cancellations, clear for the person who approves them.
+
+## Where should I go next?
+
+Run your own site through the
+[AI agent readiness checklist](/tools/ai-agent-readiness-checklist), then check
+the crawler side with [which AI crawlers to allow](/learn/which-ai-crawlers-to-allow).
+The buying end of this shift has its own guide in
+[agentic commerce](/learn/agentic-commerce), and the year's wider changes for
+local businesses are in
+[AI search in 2026: what actually changed](/news/ai-search-2026-year-in-review-local-business).
