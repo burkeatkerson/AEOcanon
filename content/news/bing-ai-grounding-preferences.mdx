@@ -16,7 +16,7 @@ faqs:
   - q: What is AI grounding in Bing?
     a: "Microsoft defines grounding as using a page's content as input to help inform AI-generated responses in Bing, Copilot and Microsoft 365. It is separate from training a model, and separate from ranking in regular Bing results. Grounding is allowed by default."
   - q: How do I block AI training on Bing but stay in Copilot answers?
-    a: "Add the AI Training preference to robots.txt (User-Agent: __usage__ai-training with Disallow: /) and leave AI Grounding at its default of Allow. Microsoft says these preferences do not change eligibility for regular Bing search results."
+    a: "Add the AI Training preference to robots.txt (User-Agent: __usage_ai-training with Disallow: /) and leave AI Grounding at its default of Allow. Microsoft says these preferences do not change eligibility for regular Bing search results."
   - q: What happens to NoArchive and NoCache in Bing?
     a: "Microsoft will stop reading NoArchive and NoCache as training or grounding preferences after March 1, 2027. Pages that relied on them and have no new setting will default to Allow for grounding. Sites that want to keep restrictions must publish the new page-level setting and, if eligible, record a temporary preference in Bing Webmaster Tools before March 1."
   - q: Should a small business block Bing AI grounding?
@@ -76,9 +76,13 @@ To opt a whole site out of AI training in robots.txt, Microsoft uses a shared
 syntax from an IETF draft:
 
 ```txt
-User-Agent: __usage__ai-training
+User-Agent: __usage_ai-training
 Disallow: /
 ```
+
+Google says it intends to support the same shared training preference in early
+2027 ([Google](https://developers.google.com/crawling/docs/google-extended)),
+so one robots.txt line may soon apply to both search engines.
 
 To set preferences on a single page, use a meta tag or an HTTP header:
 
