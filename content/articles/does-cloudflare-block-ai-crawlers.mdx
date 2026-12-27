@@ -1,67 +1,129 @@
 ---
 title: "Is Cloudflare Blocking AI Crawlers From My Site?"
 slug: does-cloudflare-block-ai-crawlers
-summary: Possibly — Cloudflare can block AI crawlers through its bot-management and one-click AI-bot-blocking features, and as of 2025 it began blocking known AI bots by default for new sites. If your content vanished from AI answers, check your Cloudflare bot settings before assuming the problem is your content.
+summary: "Possibly. Cloudflare's AI crawler settings sit in front of your site and can block AI bots before your robots.txt matters. Since September 15, 2026, its Block option for AI training also blocks Googlebot and Bingbot. Check the Search, Training and Agent settings and your live robots.txt before blaming your content."
 topics:
   - technical-seo
   - answer-engines
 author: burke-atkerson
 published: 2026-06-10
-updated: 2026-06-10
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: Does Cloudflare block AI crawlers?
-    a: It can, and increasingly does. Cloudflare offers a one-click "block AI bots" control and, as of 2025, started blocking known AI crawlers by default for new domains unless the owner opts in. So a site behind Cloudflare may be invisible to AI engines purely because of a network-layer setting, not its content.
-  - q: How do I check if Cloudflare is blocking GPTBot?
-    a: Look in the Cloudflare dashboard under Bots and the AI crawler controls, and check any WAF or firewall rules for AI user-agents. Then confirm with your server logs — if AI bots stop appearing after a Cloudflare change, that's your answer. You can also test by fetching a page as the bot's user-agent.
-  - q: How do I let AI crawlers through Cloudflare?
-    a: In the Cloudflare dashboard, disable the AI-bot-blocking toggle or add explicit allow rules for the user-agents you want, such as GPTBot, ClaudeBot, and PerplexityBot. Then verify in server logs that those bots resume fetching your pages.
+    a: "It can. Cloudflare lets each site choose Allow, Block, or Block on pages with ads for Search, Training and Agent bots, plus Disallow AI Training for training. Since September 15, 2026, new sites start with nothing blocked unless the owner says the site earns money from ads, but older settings, WAF rules and bot management can still block AI crawlers."
+  - q: Can Cloudflare block Googlebot by mistake?
+    a: "Yes. Since September 15, 2026, Cloudflare's Block and Block on pages with ads settings for AI training also apply to mixed-use crawlers such as Googlebot, Bingbot and Applebot, so they cut off ordinary search too. To refuse AI training and keep search, choose Disallow AI Training instead."
+  - q: How do I check if Cloudflare is blocking AI crawlers?
+    a: Look in the Cloudflare dashboard at the AI crawler settings for Search, Training and Agent, and check any WAF or firewall rules for AI user-agents. Then open your live robots.txt to see what Bot Preference Sync added, and confirm with your server logs that the bots you want are still fetching pages.
+  - q: What is Cloudflare's Share site and page insights setting?
+    a: "A setting that sends search and AI services data about your pages, such as their addresses, whether they load, whether they changed, and aggregate traffic, but not their content. New sites have had it on since December 8, 2026, and Cloudflare starts sending it for existing sites on January 15, 2027. You can turn it off under Agent Readiness, then Overview."
   - q: Why did my AI citations suddenly disappear?
-    a: A network-layer block is a common, overlooked cause. If a CDN or security provider like Cloudflare started blocking AI bots — sometimes by default or after a setting change — engines can no longer read your pages even though nothing about your content changed. Check bot settings before rewriting anything.
+    a: A network-layer block is a common, overlooked cause. If a CDN or security provider like Cloudflare started blocking AI bots — sometimes after a setting change or migration — engines can no longer read your pages even though nothing about your content changed. Check bot settings before rewriting anything.
 ---
 
-**Possibly — Cloudflare can block AI crawlers through its bot-management and
-one-click AI-bot-blocking controls, and in 2025 it began blocking known AI bots by
-default for new sites.** If your content vanished from AI answers, check your
-Cloudflare bot settings before assuming the problem is your content.
+**Possibly — Cloudflare sits in front of your site, and its AI crawler settings can
+block bots before your robots.txt ever matters.** Since September 15, 2026, its
+**Block** option for AI training also blocks Googlebot and Bingbot, so a setting
+meant to stop AI training can take you out of ordinary search too. If your content
+vanished from AI answers, check these settings before rewriting anything.
 
 <Callout variant="key" title="Quick answer">
   <p>
-    Yes, it can — and sometimes does <strong>by default</strong>. Cloudflare has a{" "}
-    one-click "block AI bots" control and now blocks known AI crawlers by default
-    for new domains. A site can be invisible to ChatGPT or Perplexity purely from a{" "}
-    <strong>network-layer setting</strong>. Check the Bots dashboard and your{" "}
-    server logs before touching your content.
+    It can, and the rules changed in 2026. Cloudflare now has separate{" "}
+    <strong>Search</strong>, <strong>Training</strong> and <strong>Agent</strong>{" "}
+    settings. To refuse AI training and stay in search, pick{" "}
+    <strong>Disallow AI Training</strong>, not <strong>Block</strong>, which now
+    also stops Googlebot. Then check your live robots.txt and server logs.
   </p>
 </Callout>
 
 <KeyTakeaways
   items={[
-    "Cloudflare can block AI crawlers at the network layer, above your site.",
-    "Since 2025 it blocks known AI bots by default for new domains unless you opt in.",
-    "A CDN/security block is a common, overlooked reason AI citations vanish.",
-    "Verify with server logs — bots disappearing after a config change is the tell.",
-    "Fix it in the dashboard: disable AI-bot blocking or add explicit allow rules.",
+    "Cloudflare blocks at the network layer, before robots.txt or your server see the request.",
+    "Since Sept 15, 2026, 'Block' for training also blocks Googlebot, Bingbot and Applebot, search included.",
+    "'Disallow AI Training' refuses training but keeps the big search crawlers allowed.",
+    "Bot Preference Sync writes your AI settings into robots.txt and is on by default for new sites.",
+    "From Jan 15, 2027, Cloudflare shares page data (not content) with search and AI services unless you turn it off.",
   ]}
 />
 
 ## How would Cloudflare be blocking my pages?
 
 At the network layer, before a request ever reaches your origin. Cloudflare sits in
-front of your server, so its bot-management rules decide which crawlers get through.
-It offers an explicit ["block AI bots" toggle](https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/), and for new domains it [began applying
-AI-bot blocking by default in 2025](https://www.cloudflare.com/press/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large/) — meaning you can be blocking GPTBot without ever
-touching your own [robots.txt](/learn/allow-ai-crawlers-robots-txt). This is why a
-site with perfect content can still be unreadable to engines.
+front of your server, so its bot settings decide which crawlers get through. You can
+be blocking an AI bot without ever touching your own
+[robots.txt](/learn/allow-ai-crawlers-robots-txt). This is why a site with perfect
+content can still be unreadable to engines.
+
+Cloudflare reworked these controls in 2026. Since July 1, sites can set **Search**,
+**Training** and **Agent** bots separately. On September 15 it added **Disallow AI
+Training**, began retiring the old "Block AI Bots" toggle and managed robots.txt,
+and made **Block** apply to mixed-use crawlers
+([Cloudflare](https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/)):
+
+<ComparisonTable
+  rowHeaders
+  caption="Cloudflare's AI crawler settings since September 15, 2026"
+  columns={["Setting", "What it does", "Effect on Google and Bing search"]}
+  rows={[
+    ["Allow", "All crawlers in that category get through, unless another rule blocks them", "None"],
+    ["Disallow AI Training (Training only)", "Publishes a no-training preference in robots.txt and blocks training-only crawlers such as GPTBot and ClaudeBot", "None: Googlebot, Bingbot and Applebot stay allowed for search"],
+    ["Block on pages with ads", "Blocks the category, including mixed-use crawlers, on pages Cloudflare detects serving ads", "Googlebot and Bingbot are blocked on those pages"],
+    ["Block", "Blocks every crawler in the category, including mixed-use crawlers", "Googlebot and Bingbot are blocked, search included"],
+  ]}
+/>
+
+Cloudflare migrated existing settings so their effect didn't change: an old
+Training **Block** became **Disallow AI Training**. The risk is a setting chosen
+*after* September 15, or a new domain onboarded with the ad-supported preset, which
+sets Training to Disallow AI Training and Agent to Block on pages with ads. New
+sites that don't run ads start with everything allowed.
 
 ## How do I check and fix it?
 
-Start in the Cloudflare dashboard under Bots and the AI-crawler controls, and review
-any WAF or firewall rules that match AI user-agents. Then confirm against your
-[server logs](/learn/read-server-logs-ai-crawlers): if AI bots stopped appearing
-after a Cloudflare change, that's the cause. To re-open access, disable the
-AI-bot-blocking toggle or add explicit allow rules for the engines you want, then
-watch the logs for those bots to resume.
+<Checklist
+  title="Cloudflare settings check for AI search"
+  items={[
+    "In the dashboard, open your AI crawler settings and note what Search, Training and Agent are set to.",
+    "If Training says Block or Block on pages with ads and you want to stay in Google and Bing, switch it to Disallow AI Training.",
+    "Leave Search on Allow. Blocking it stops search crawlers, including Googlebot and AI search bots.",
+    "Decide on Agent: Block on pages with ads stops AI agents from using any of your pages that show ads.",
+    "Open yourdomain.com/robots.txt and read the section between the Cloudflare Bot Preference Sync markers.",
+    "Check WAF and firewall rules for AI user-agents you added in the past.",
+    "Confirm in your server logs that Googlebot, Bingbot and OAI-SearchBot are still fetching pages.",
+  ]}
+/>
+
+Then confirm against your [server logs](/learn/read-server-logs-ai-crawlers): if AI
+bots stopped appearing after a Cloudflare change, that's the cause. For the bots to
+allow, see [which AI crawlers to allow](/learn/which-ai-crawlers-to-allow).
+
+## What is Bot Preference Sync?
+
+A feature that writes your Cloudflare AI settings into your robots.txt, so what you
+publish matches what Cloudflare enforces. Cloudflare announced it for all plans in
+August 2026, turns it on by default for new sites, and adds its rules at the top of
+any robots.txt you already have
+([Cloudflare](https://blog.cloudflare.com/bot-preference-sync/)). So your robots.txt
+can change without you editing it. If you need a custom policy, for example to give
+one company an exception, you can turn the sync off and maintain the file yourself.
+
+## What changes on January 15, 2027?
+
+Cloudflare starts sharing data about your pages with search and AI services. A new
+setting, **Share site and page insights**, sends page addresses, whether pages load,
+whether they changed, and aggregate interest by country. It doesn't send page
+content or anything about individual visitors, and it doesn't override your crawler
+rules. New sites have had it on since December 8, 2026; existing sites on every
+plan join on January 15, 2027. To opt out, turn it off under **Agent Readiness →
+Overview** in the dashboard ([Cloudflare](https://blog.cloudflare.com/ai-discovery/)).
+
+For most small businesses, leaving it on is reasonable. Cloudflare says the aim is
+to help search and AI services find more of your pages, and in its pilot OpenAI
+indexed hundreds of millions of pages it hadn't seen before. Cloudflare shares the
+data only with services that follow its bot principles, but its post doesn't name
+them, so turn it off if that matters to you.
 
 ## Why this matters more than people think
 
@@ -71,6 +133,13 @@ nothing](/learn/check-ai-crawlers-can-read-site). Teams often spend weeks rewrit
 content to chase lost AI citations when the real cause was a CDN setting. Rule out
 the [Access](/pillars/access) layer — robots.txt, rendering, *and* your CDN —
 first.
+
+## Where should I go next?
+
+Decide what to block with [should I block AI crawlers](/learn/should-i-block-ai-crawlers),
+read the background in [Cloudflare's pay-per-crawl push](/news/cloudflare-pay-per-crawl),
+and make sure agents can use your booking and contact pages with the
+[AI agent readiness checklist](/tools/ai-agent-readiness-checklist).
 
 <RelatedQuestions
   items={[

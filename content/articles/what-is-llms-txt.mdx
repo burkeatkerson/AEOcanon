@@ -7,7 +7,7 @@ topics:
   - aeo-fundamentals
 author: burke-atkerson
 published: 2026-07-21
-updated: 2026-07-21
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: What is llms.txt?
@@ -17,7 +17,7 @@ faqs:
   - q: What is the difference between llms.txt and llms-full.txt?
     a: "llms.txt is an index — a short markdown file of links and descriptions pointing at your important pages. llms-full.txt is the companion convention that inlines the full text of that documentation into a single markdown file, so a model can ingest everything in one fetch instead of following every link. Index sites publish llms.txt; documentation sites often publish both."
   - q: Is llms.txt worth creating?
-    a: "It is worth about ten minutes and no more. No major AI engine has confirmed reading it, and server-log evidence shows crawlers essentially ignore it — see our companion piece on whether llms.txt actually works. Publishing one is cheap, harmless, and occasionally useful for tools and humans who fetch it deliberately, but it is not a citation lever and should never displace answer-first content, evidence, and authority."
+    a: "It is worth about ten minutes and no more. Google's own guide says Google Search doesn't use llms.txt, including for AI Overviews and AI Mode, and Ahrefs found 97% of about 38,000 llms.txt files received no requests in a month. Publishing one is cheap, harmless, and occasionally useful for tools and humans who fetch it deliberately, but it is not a citation lever and should never displace answer-first content, evidence, and authority."
 ---
 
 **llms.txt is a proposed standard file — written in markdown, served at your
@@ -38,7 +38,7 @@ this moves your visibility — read the companion piece,
     "It was proposed in September 2024 by Jeremy Howard of Answer.AI and published at llmstxt.org.",
     "robots.txt governs permission, sitemap.xml governs enumeration, llms.txt governs curation — three different jobs.",
     "llms-full.txt is the companion file that inlines the whole documentation body instead of linking to it.",
-    "No major engine has confirmed reading it — treat it as cheap infrastructure, not an optimization tactic.",
+    "Google says Google Search doesn't use it, and 97% of files in Ahrefs' study were never requested — treat it as cheap infrastructure, not an optimization tactic.",
   ]}
 />
 
@@ -276,10 +276,15 @@ changes nothing about your visibility. Access first, always.
 
 ## Who actually honors llms.txt today?
 
-No major AI answer engine has confirmed that it reads llms.txt, and server-log
-evidence indicates crawlers essentially ignore it. That is the short answer, and
-the long one — with the log data and Google's public comparison of llms.txt to the
-long-dead keywords meta tag — belongs to
+No major AI answer engine has confirmed that it reads llms.txt, and Google has now
+said the opposite in its documentation: you don't need "AI text files" to appear
+in Google Search, including its generative AI features, "as Google Search itself
+doesn't use them"
+([Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)).
+Server logs agree: Ahrefs found 97% of about 38,000 llms.txt files received zero
+requests in May 2026 ([Ahrefs](https://ahrefs.com/blog/llmstxt-study/)). That is
+the short answer, and the long one — with the log data and Google's public
+comparison of llms.txt to the long-dead keywords meta tag — belongs to
 [does llms.txt actually work?](/learn/does-llms-txt-work). If you are deciding
 whether to invest, read that piece before this section persuades you of anything.
 
@@ -312,3 +317,9 @@ So: generate one, ship it, forget it. Then go do the work in
 [what is AEO](/learn/what-is-aeo). And if you are auditing your stack for other
 plausible-sounding tactics that do not hold up, start with
 [AI search optimization myths, debunked](/learn/aeo-myths).
+
+## Where should I go next?
+
+Read the evidence in [does llms.txt actually work?](/learn/does-llms-txt-work), then
+spend the time on what Google says counts, in
+[how to show up in Google AI Overviews](/learn/show-up-in-google-ai-overviews).

@@ -6,7 +6,7 @@ topics:
   - technical-seo
 author: burke-atkerson
 published: 2026-05-31
-updated: 2026-06-09
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: Which AI crawlers should I allow for citations?
@@ -16,7 +16,9 @@ faqs:
   - q: Should I allow training crawlers like GPTBot and ClaudeBot?
     a: That's an opt-in decision, not a citation requirement. Blocking GPTBot or ClaudeBot opts your content out of model training but does not, by itself, stop you from being cited by the corresponding search and user-fetch bots. Allow them if you're comfortable contributing to training and want maximum long-term presence; block them if you want to opt out of training.
   - q: What is Google-Extended?
-    a: Google-Extended is a robots.txt token, not a separate crawler. It controls whether Google may use content it has already crawled (via Googlebot) for Gemini AI training and for grounding AI answers. Allowing it opts your content into Google's generative AI uses; it doesn't change normal Google Search crawling, which Googlebot handles.
+    a: "Google-Extended is a robots.txt token, not a separate crawler. It controls whether Google may use content Googlebot has crawled to train its foundation models and to ground Gemini and other generative AI products outside Search. It doesn't affect Google Search, and it doesn't control AI Overviews or AI Mode; Google's Search generative AI control in Search Console does that."
+  - q: How do I keep my site out of AI Overviews and AI Mode?
+    a: "Use the Search generative AI control under Settings in Search Console, open to all sites since August 31, 2026. Setting it to Exclude removes your links and content from AI Overviews, AI Mode and generative AI features in Discover. Google says it isn't a ranking signal for the rest of Search. Few sites have used it, and most should leave it on Include."
 ---
 
 **Not all AI crawlers do the same job: search and user-fetch bots drive citations
@@ -29,7 +31,8 @@ everywhere without making decisions you didn't intend.
     <strong>Allow the citation-driving bots:</strong> OAI-SearchBot, ChatGPT-User,
     Claude-SearchBot, PerplexityBot, and Bingbot. <strong>Decide deliberately</strong>{" "}
     on the training crawlers (GPTBot, ClaudeBot) and Google-Extended — these govern
-    model-training and generative use, not whether you can be cited.
+    model training (and, for Google-Extended, grounding in the Gemini app), not
+    whether search-based AI answers can cite you.
   </p>
 </Callout>
 
@@ -37,7 +40,8 @@ everywhere without making decisions you didn't intend.
   items={[
     "Search/index + user-fetch bots drive citations: OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot, Bingbot.",
     "Training crawlers (GPTBot, ClaudeBot) govern model-training inclusion — a separate, values-based choice.",
-    "Google-Extended is a robots.txt token controlling Gemini training/grounding, not a crawler.",
+    "Google-Extended is a robots.txt token for Gemini training and non-Search grounding; it doesn't control AI Overviews or AI Mode.",
+    "AI Overviews and AI Mode have their own opt-out in Search Console (since Aug 31, 2026), with no ranking penalty.",
     "Blocking a training crawler does not, by itself, stop the matching search bot from citing you.",
     "When in doubt, allow the citation bots; decide training opt-in on your own terms.",
   ]}
@@ -61,7 +65,7 @@ operator, job, and whether allowing it affects your citation eligibility.
     ["ClaudeBot", "Anthropic", "Model training", "Optional (training opt-in)"],
     ["Claude-SearchBot", "Anthropic", "Search indexing for Claude", "Yes"],
     ["PerplexityBot", "Perplexity", "Search index", "Yes"],
-    ["Google-Extended", "Google", "Gemini training & grounding token", "Optional (generative opt-in)"],
+    ["Google-Extended", "Google", "Token for training and non-Search grounding (Gemini app etc.)", "Optional; doesn't affect AI Overviews"],
     ["Bingbot", "Microsoft", "Bing index (feeds Copilot/AI answers)", "Yes"],
   ]}
 />
@@ -90,9 +94,28 @@ about whether you want to contribute to model training, not about visibility:
   search bots.
 
 `Google-Extended` works similarly: it's a [robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro) token (not a crawler) that
-controls whether Google uses already-crawled content for Gemini training and for
-grounding AI answers. Allowing it opts you into Google's generative uses; it
-doesn't change normal Google Search crawling, which Googlebot handles.
+controls whether Google uses content Googlebot has crawled for training its
+foundation models and for grounding generative AI products "aside from Search",
+such as the Gemini app
+([Google](https://developers.google.com/crawling/docs/google-extended)). It
+doesn't change Google Search crawling or rankings, and it does **not** decide
+whether you appear in AI Overviews or AI Mode. Google says it intends to support
+the shared `__usage_ai-training` robots.txt preference in early 2027.
+
+### What controls Google's AI Overviews and AI Mode?
+
+A setting in Search Console, not robots.txt. Since August 31, 2026, every site can
+set the **Search generative AI control** (Settings → Search generative AI) to
+Include, the default, or Exclude. Exclude removes your links and content from AI
+Overviews, AI Mode and generative AI features in Discover within a few days. Google
+says the control isn't a ranking or inclusion signal for the rest of Search, and
+it doesn't cover training, which stays with Google-Extended
+([Search Console Help](https://support.google.com/webmasters/answer/16908024?hl=en);
+[Google's controls overview](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)).
+For a business that wants to be found, leave it on Include: a Washington
+University in St. Louis study found that a week after the control opened, more
+than 99.5% of 14,871 sites that block AI crawlers were still being cited in AI
+Overviews ([arXiv](https://arxiv.org/abs/2611.37645)).
 
 <DecisionBlock
   title="Allow, or decide deliberately?"
@@ -104,7 +127,7 @@ doesn't change normal Google Search crawling, which Googlebot handles.
     ] },
     { label: "decide deliberately", when: [
       "GPTBot & ClaudeBot — only if you want to contribute to model training.",
-      "Google-Extended — only if you want content used for Gemini training/grounding.",
+      "Google-Extended — only if you want content used for Gemini training and non-Search grounding.",
       "You have legal, licensing, or brand reasons to opt out of training.",
     ] },
   ]}
@@ -149,6 +172,18 @@ User-agent strings change as vendors add crawlers, so re-check the official docs
 periodically — keeping this list current is the [adaptability](/pillars/adaptability)
 pillar applied to crawl management.
 
+<Callout variant="warning" title="Your CDN can override this file">
+  <p>
+    On Cloudflare, the AI training <strong>Block</strong> setting has also blocked
+    Googlebot, Bingbot and Applebot since September 15, 2026, search included. If
+    you want the robots.txt above, choose <strong>Disallow AI Training</strong>,
+    which publishes a no-training preference and keeps those crawlers in search{" "}
+    (<a href="https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/">Cloudflare</a>).
+    Cloudflare's Bot Preference Sync can also write AI rules into your robots.txt
+    for you, so check the live file after changing a setting.
+  </p>
+</Callout>
+
 ## Where this fits in the Canon
 
 Choosing which crawlers to allow is the permission half of the [access](/pillars/access)
@@ -157,3 +192,11 @@ and then confirm the bots can actually read your rendered HTML in [how to check 
 AI crawlers can read your site](/learn/check-ai-crawlers-can-read-site).
 
 Microsoft is separating AI training from AI answers in Bing: from February 1, 2027 you can opt out of training while staying eligible for Copilot citations. See [Bing's new AI training and grounding controls](/news/bing-ai-grounding-preferences).
+
+## Where should I go next?
+
+Weigh the trade-offs engine by engine in
+[should I block AI crawlers](/learn/should-i-block-ai-crawlers), check your CDN with
+[is Cloudflare blocking AI crawlers](/learn/does-cloudflare-block-ai-crawlers), and
+make sure the AI agents that now visit your site can use it with the
+[AI agent readiness checklist](/tools/ai-agent-readiness-checklist).

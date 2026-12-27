@@ -1,13 +1,21 @@
 ---
 title: "Cloudflare Wants AI to Pay for Content: 'Pay Per Crawl' Becomes 'Pay Per Answer'"
 slug: cloudflare-pay-per-crawl
-summary: Cloudflare's Pay Per Crawl marketplace is evolving toward Pay Per Answer, charging AI companies when publisher content appears in an answer. For most businesses the real risk is accidentally blocking the AI crawlers you want, so audit your robots and CDN settings now.
+summary: "In July 2026 Cloudflare proposed moving from Pay Per Crawl toward Pay Per Answer. Its September 15 deadline ended with Google, Microsoft and Apple named 'Accountable' and a new Disallow AI Training setting. For most businesses the real risk is still accidentally blocking crawlers you want, including Googlebot."
 category: industry-moves
 prediction: false
 author: burke-atkerson
 published: 2026-07-11
-updated: 2026-07-11
+updated: 2026-12-26
 sources:
+  - label: "Cloudflare — Have it both ways: stay discoverable in search while disallowing AI training (Sep 15, 2026)"
+    url: https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/
+  - label: "Cloudflare — Introducing Bot Preference Sync (Aug 21, 2026)"
+    url: https://blog.cloudflare.com/bot-preference-sync/
+  - label: "Cloudflare — Pay Per Use: when AI uses your work, you should get paid (Sep 30, 2026)"
+    url: https://blog.cloudflare.com/pay-per-use/
+  - label: "Cloudflare — Making sites using Cloudflare easier to find (Dec 8, 2026)"
+    url: https://blog.cloudflare.com/ai-discovery/
   - label: "TechCrunch — Cloudflare pushes AI companies to pay for publishers' content"
     url: https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/
   - label: "Cloudflare — Introducing pay per crawl"
@@ -16,7 +24,9 @@ faqs:
   - q: What is Cloudflare's Pay Per Crawl, and how is it changing?
     a: Pay Per Crawl is a marketplace that lets sites charge AI bots to scrape their content. On July 1, 2026 Cloudflare proposed evolving it into Pay Per Use, or Pay Per Answer, which would pay publishers when their content actually appears inside an AI answer rather than only when it is fetched.
   - q: Could this block the AI crawlers I actually want?
-    a: Yes, if you are not careful. From September 15, 2026 Cloudflare's default settings will block mixed-use crawlers on any pages hosting ads, so you should audit your robots rules and CDN settings to make sure the crawlers that cite you are still allowed.
+    a: "Yes, if you pick the wrong setting. Since September 15, 2026, Cloudflare's Block and Block on pages with ads options for AI training also block mixed-use crawlers such as Googlebot, Bingbot and Applebot. To refuse training and stay in search, use Disallow AI Training. Cloudflare migrated existing settings so their effect didn't change."
+  - q: What happened on September 15, 2026?
+    a: "Cloudflare named Apple, Google and Microsoft 'Accountable' operators of mixed-use crawlers, added a Disallow AI Training setting that keeps their search crawlers allowed, made Block apply to mixed-use crawlers, and began retiring its one-click Block AI Bots toggle and managed robots.txt in favor of Bot Preference Sync."
 ---
 
 **Cloudflare wants AI companies to pay for the content they read — and it is
@@ -38,9 +48,10 @@ urgent takeaway is defensive: don't accidentally block the AI crawlers you
 <KeyTakeaways
   items={[
     "Cloudflare proposed Pay Per Answer on July 1, 2026, paying publishers when content appears in an AI answer.",
-    "AI companies have until Sept 15, 2026 to separate search crawlers from AI-training and agent crawlers.",
-    "From Sept 15, default settings block mixed-use crawlers on any pages hosting ads.",
-    "The practical move for most sites is to audit robots and CDN rules so wanted crawlers get through.",
+    "Cloudflare gave AI companies until Sept 15, 2026 to separate search crawlers from training and agent crawlers.",
+    "On Sept 15 it named Google, Microsoft and Apple 'Accountable' and added a Disallow AI Training setting that keeps their search crawlers in.",
+    "Since then, Cloudflare's 'Block' setting for training also blocks Googlebot and Bingbot, search included.",
+    "From Jan 15, 2027, Cloudflare shares page data (not content) with search and AI services by default.",
   ]}
 />
 
@@ -48,12 +59,51 @@ urgent takeaway is defensive: don't accidentally block the AI crawlers you
 
 A shift in what gets charged. Pay Per Crawl let sites charge AI bots to scrape
 content; the new Pay Per Answer model would tie payment to the moment content
-shows up inside an AI answer. Alongside it, Cloudflare is giving AI companies
-until September 15, 2026 to separate their search crawlers from their
-AI-training and agent crawlers — or be blocked by default on many publisher
-sites. After that date, default settings block "mixed-use" crawlers on any pages
-that host ads. Cloudflare has also accused [Perplexity](/glossary/perplexity) of
-dodging scraping blocks, a sign of how contested crawler access has become.
+shows up inside an AI answer. Alongside it, Cloudflare gave AI companies until
+September 15, 2026 to separate their search crawlers from their AI-training and
+agent crawlers, warning that "mixed-use" crawlers would otherwise be blocked by
+default on many publisher sites. Cloudflare has also accused
+[Perplexity](/glossary/perplexity) of dodging scraping blocks, a sign of how
+contested crawler access has become.
+
+## What happened at the September 15 deadline?
+
+Cloudflare didn't block Google. Instead, it created an **Accountable** label for
+operators of mixed-use crawlers that let site owners opt out of training and of AI
+summaries, show URL-level data, and promise that opting out won't hurt search. It
+said Apple, Google and Microsoft qualify, some on the strength of commitments still
+being delivered. It then added a **Disallow AI Training** setting that publishes a
+no-training preference in robots.txt, blocks training-only crawlers such as GPTBot
+and ClaudeBot, and keeps Googlebot, Bingbot and Applebot crawling for search
+([Cloudflare](https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/)).
+
+The same change raised a new risk. Cloudflare's **Block** and **Block on pages with
+ads** settings now apply to mixed-use crawlers, so choosing Block for training now
+removes you from Google and Bing search too. Existing settings were migrated so
+their effect didn't change, and new sites that earn money from ads get a preset of
+Disallow AI Training rather than Block.
+
+<Timeline
+  caption="Cloudflare's AI crawler changes in 2026"
+  items={[
+    { label: "July 1", body: "Separate Search, Training and Agent settings; Pay Per Answer proposed; Sept 15 deadline set for mixed-use crawlers." },
+    { label: "August 21", body: "Bot Preference Sync announced for all plans: Cloudflare writes your AI settings into robots.txt, on by default for new sites." },
+    { label: "September 15", body: "Apple, Google and Microsoft named Accountable; Disallow AI Training added; Block now covers mixed-use crawlers.", highlight: true },
+    { label: "September 30", body: "Pay Per Use enters beta: AI buyers offer a price per use of content, and publishers choose whether to accept." },
+    { label: "December 8", body: "Share site and page insights turned on for new sites: page addresses, status, change signals and traffic aggregates, not content." },
+    { label: "January 15, 2027", body: "Page insights start for existing sites on every plan unless the owner turns the setting off." },
+  ]}
+/>
+
+Sources: [Cloudflare, Sept 15](https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/);
+[Cloudflare, Aug 21](https://blog.cloudflare.com/bot-preference-sync/);
+[Cloudflare, Dec 8](https://blog.cloudflare.com/ai-discovery/).
+The payment model itself moved too: on September 30, Cloudflare put **Pay Per
+Use** into beta. A buyer offers a price for a specific use of your content, you
+choose whether to accept, and Cloudflare bills the buyer and pays you
+([Cloudflare](https://blog.cloudflare.com/pay-per-use/)). It is aimed at
+publishers with content AI companies want to license, not at most small
+businesses.
 
 ## What does this mean for AEO?
 
@@ -66,10 +116,12 @@ distinguish them from crawlers you would rather refuse.
 
 ## What should you do about it?
 
-Audit before the September deadline. Confirm which bots your CDN and robots rules
-currently allow, and make sure the citation-driving crawlers are on the allow
-list even as defaults tighten. This is a settings problem more than a strategy
-problem — but a settings mistake here is expensive.
+Check three settings if you're on Cloudflare. First, make sure AI training is set
+to Allow or Disallow AI Training, never Block, unless you mean to leave Google and
+Bing. Second, open your live robots.txt and read what Bot Preference Sync wrote.
+Third, decide before January 15, 2027 whether to keep Share site and page insights
+on (it's under Agent Readiness → Overview). This is a settings problem more than a
+strategy problem — but a settings mistake here is expensive.
 
 Start with [which AI crawlers to allow](/learn/which-ai-crawlers-to-allow) and
 [how to set them in robots.txt](/learn/allow-ai-crawlers-robots-txt), and if you

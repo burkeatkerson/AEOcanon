@@ -1,36 +1,38 @@
 ---
 title: "Will Blocking GPTBot Hurt My SEO?"
 slug: will-blocking-gptbot-hurt-seo
-summary: No — blocking GPTBot has zero effect on your Google rankings because GPTBot and Googlebot are completely separate crawlers. It only stops OpenAI from reading your pages, which costs you ChatGPT citations and the high-intent traffic they bring, with no offsetting SEO upside.
+summary: "No. GPTBot and Googlebot are separate crawlers, so blocking GPTBot leaves your Google rankings unchanged. GPTBot is OpenAI's training crawler, so a block keeps your pages out of future OpenAI models. ChatGPT search uses a different bot, OAI-SearchBot, so leave that one allowed."
 topics:
   - technical-seo
   - answer-engines
 author: burke-atkerson
 published: 2026-06-10
-updated: 2026-06-10
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: Does blocking GPTBot affect Google rankings?
     a: No. GPTBot is OpenAI's crawler and Googlebot is Google's; they are independent, so disallowing one in robots.txt has no effect on the other. Your Google rankings, indexing, and organic clicks are unchanged whether GPTBot is allowed or blocked.
   - q: What does blocking GPTBot actually do?
-    a: It stops OpenAI's crawler from fetching your pages, so your content can't be read or cited in ChatGPT answers that draw on the live web. The only thing you lose is AI visibility on that engine — there is no traditional-search consequence either way.
+    a: "It tells OpenAI not to use your content to train its foundation models. OpenAI documents GPTBot as its training crawler and OAI-SearchBot as the crawler that surfaces sites in ChatGPT search, and says each setting is independent. So blocking GPTBot alone doesn't remove you from ChatGPT search answers; blocking OAI-SearchBot does."
   - q: Is there any SEO benefit to blocking AI crawlers?
-    a: None. Some people assume blocking bots saves crawl budget or protects content, but Googlebot doesn't share a budget with GPTBot, and the lost AI citations are a pure cost. Blocking buys you no ranking advantage to offset that loss.
-  - q: Should I block GPTBot to save server resources?
-    a: Rarely worth it. AI crawler traffic is usually a small fraction of total requests, and if load is a genuine problem, rate-limiting or caching is a better fix than a full block that also erases your ChatGPT citations.
+    a: None. Some people assume blocking bots saves crawl budget or protects content, but Googlebot doesn't share a budget with GPTBot. Blocking buys you no ranking advantage. Blocking a search bot such as OAI-SearchBot also costs you AI citations, which is a pure loss.
+  - q: Does blocking Google-Extended keep me out of AI Overviews?
+    a: "No. Google says Google-Extended limits training and grounding in Gemini and other products outside Search, and isn't a Search ranking signal. To keep your content out of AI Overviews and AI Mode, Google points to the Search generative AI control in Search Console, available to every site since August 31, 2026."
 ---
 
 **No — blocking GPTBot has zero effect on your Google rankings, because GPTBot and
-Googlebot are completely separate crawlers.** Blocking it only stops OpenAI from
-reading your pages, costing you ChatGPT citations and the high-intent traffic behind
-them, with no SEO upside in return.
+Googlebot are completely separate crawlers.** GPTBot is OpenAI's training crawler,
+so a block keeps your pages out of future OpenAI models. It isn't the bot that
+puts you in ChatGPT search answers; that's OAI-SearchBot, and you should leave it
+allowed.
 
 <Callout variant="key" title="Quick answer">
   <p>
     GPTBot and Googlebot are <strong>different crawlers</strong>, so blocking one
-    does nothing to the other. Your rankings stay exactly the same — but you{" "}
-    <strong>lose ChatGPT citations</strong> and the visitors they send. There is no
-    SEO benefit to trade for that loss, so a block is almost always a net negative.
+    does nothing to the other. Blocking GPTBot opts you out of{" "}
+    <strong>OpenAI model training</strong>. Your ChatGPT search citations depend on{" "}
+    <strong>OAI-SearchBot</strong>, which OpenAI controls separately. Block GPTBot
+    if you object to training; keep OAI-SearchBot allowed if you want to be cited.
   </p>
 </Callout>
 
@@ -38,9 +40,9 @@ them, with no SEO upside in return.
   items={[
     "GPTBot (OpenAI) and Googlebot (Google) are independent — blocking one doesn't touch the other.",
     "Google rankings, indexing, and clicks are unchanged whether GPTBot is allowed or not.",
-    "There is no crawl-budget or ranking benefit to blocking AI crawlers.",
-    "The only effect of blocking is losing citations in that engine's answers.",
-    "If server load is the worry, rate-limit or cache instead of blocking.",
+    "GPTBot is for training; OAI-SearchBot is for ChatGPT search. OpenAI treats them as independent settings.",
+    "Blocking OAI-SearchBot, not GPTBot, is what removes you from ChatGPT search answers.",
+    "Google-Extended doesn't control AI Overviews; Search Console's generative AI control does.",
   ]}
 />
 
@@ -53,27 +55,65 @@ one user-agent in [robots.txt](/learn/allow-ai-crawlers-robots-txt) [applies onl
 the others. So your ranking signals, index status, and organic clicks don't move at
 all when you block GPTBot. The two systems simply don't share plumbing.
 
-## So what does blocking actually cost me?
+## So what does blocking GPTBot actually cost me?
 
-It costs the citation and the visitor. With GPTBot blocked, OpenAI can't read your
-pages, so you can't be the named source in ChatGPT's web-grounded answers. That
-matters because [AI referral visitors convert better than ordinary search
-clicks](/learn/how-ai-referral-traffic-behaves) — the engine pre-qualifies them. You
-give that up for nothing.
+Less than most people think. OpenAI runs separate bots for separate jobs. It says
+GPTBot crawls content "that may be used in training" its foundation models, while
+OAI-SearchBot is "used to surface websites in search results in ChatGPT's search
+features", and that "each setting is independent"
+([OpenAI](https://developers.openai.com/api/docs/bots)).
+
+<ComparisonTable
+  rowHeaders
+  caption="What each OpenAI bot does, and what blocking it costs"
+  columns={["Bot", "What it does", "If you block it"]}
+  rows={[
+    ["GPTBot", "Crawls content that may be used to train OpenAI's foundation models", "Your content shouldn't be used in future training; ChatGPT search is unaffected"],
+    ["OAI-SearchBot", "Surfaces websites in ChatGPT search answers", "You won't be shown in ChatGPT search answers, apart from navigational links"],
+    ["ChatGPT-User", "Visits a page when a ChatGPT user's request triggers it", "OpenAI says robots.txt rules may not apply, because a user started the visit"],
+  ]}
+/>
+
+The bot that brings visitors is OAI-SearchBot. Those visitors matter because
+[AI referral visitors convert better than ordinary search
+clicks](/learn/how-ai-referral-traffic-behaves) — the engine pre-qualifies them. If
+you want ChatGPT to cite you, check that your robots.txt and your CDN allow
+OAI-SearchBot, whatever you decide about GPTBot.
 
 ## Are there real reasons to block it anyway?
 
-A few, and they're about content rights, not SEO. Publishers protecting paywalled
-work or brands that don't want their text in training data sometimes block GPTBot
-deliberately — accepting the lost citations as the price. If your concern is just
-server load, [rate-limiting or caching](/pillars/access) is a far better tool than a
-block that also erases your AI presence. For the broader decision, see
-[whether you should block AI crawlers at all](/learn/should-i-block-ai-crawlers).
+Yes, and they're about content rights, not SEO. Publishers protecting paywalled
+work, or brands that don't want their text in training data, block GPTBot
+deliberately. Since GPTBot handles training and not search, that choice no longer
+means giving up ChatGPT citations. If your concern is just server load,
+[rate-limiting or caching](/pillars/access) is a better tool than a block.
+
+## What about Google's AI Overviews?
+
+Google works the same way, with one extra control. Blocking the Google-Extended
+token limits training and grounding in Gemini and other products "aside from
+Search", and Google says it isn't a ranking signal
+([Google](https://developers.google.com/crawling/docs/google-extended)). It does
+not take you out of AI Overviews or AI Mode. For that, Google added a Search
+generative AI control in Search Console, open to every site since August 31, 2026.
+It isn't a ranking signal for the rest of Search either
+([Search Console Help](https://support.google.com/webmasters/answer/16908024?hl=en)).
+
+If you use Cloudflare, check its AI training setting. Since September 15, 2026, its
+**Block** option for training also blocks Googlebot and Bingbot, which does hurt
+SEO; **Disallow AI Training** is the option that keeps search
+([Cloudflare](https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/)).
+
+## Where should I go next?
+
+Decide engine by engine with
+[whether you should block AI crawlers at all](/learn/should-i-block-ai-crawlers),
+then set the rules with [which AI crawlers to allow](/learn/which-ai-crawlers-to-allow).
 
 <RelatedQuestions
   items={[
-    { q: "Should I block AI crawlers like GPTBot?", a: "Usually no — blocking removes you from AI answers and gains nothing for SEO.", href: "/learn/should-i-block-ai-crawlers" },
-    { q: "Which AI crawlers should I allow?", a: "Allow the major answer-engine bots unless you have a specific content-rights reason not to.", href: "/learn/which-ai-crawlers-to-allow" },
+    { q: "Should I block AI crawlers like GPTBot?", a: "Usually no for search bots. Blocking training crawlers like GPTBot is a content-rights choice that leaves your citations intact.", href: "/learn/should-i-block-ai-crawlers" },
+    { q: "Which AI crawlers should I allow?", a: "Allow the search and user-fetch bots; decide on the training crawlers separately.", href: "/learn/which-ai-crawlers-to-allow" },
     { q: "How are AI crawlers different from Googlebot?", a: "They're separate user-agents with different owners, behavior, and JavaScript support.", href: "/learn/ai-crawlers-vs-googlebot" },
   ]}
 />

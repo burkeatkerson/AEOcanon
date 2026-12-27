@@ -6,8 +6,12 @@ category: research-data
 prediction: false
 author: burke-atkerson
 published: 2026-04-15
-updated: 2026-04-15
+updated: 2026-12-26
 sources:
+  - label: "Google Search Central — Optimizing for generative AI features on Google Search"
+    url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+  - label: "Ahrefs — We analyzed 137K sites: 97% of llms.txt files never get read (Jun 15, 2026)"
+    url: https://ahrefs.com/blog/llmstxt-study/
   - label: "SE Ranking study (300k domains) via Limy — llms.txt in 2026"
     url: https://limy.ai/blog/llms.txt-in-2026-the-full-guide
   - label: "Yotpo — What is llms.txt?"
@@ -15,6 +19,8 @@ sources:
 faqs:
   - q: Do AI search engines use llms.txt in 2026?
     a: Overwhelmingly no. GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, and Google-Extended almost never fetch /llms.txt — they crawl your HTML directly. As a way to raise AI search visibility, llms.txt is not a working lever today.
+  - q: What does Google say about llms.txt?
+    a: "Google's guide to its generative AI features lists llms.txt as a misconception. It says you don't need AI text files or special markup to appear in Google Search, including AI Overviews and AI Mode, because Google Search itself doesn't use them."
   - q: Is it still worth adding an llms.txt file?
     a: Yes, as cheap infrastructure for the agentic layer. IDE and coding agents like Cursor, Windsurf, Claude Code, GitHub Copilot, Cline, and Aider routinely fetch it, making llms.txt the first widely-adopted business-to-agent standard. Just do not expect it to earn citations.
 ---
@@ -70,3 +76,31 @@ Keep llms.txt if you want the developer-agent benefit — it is cheap to maintai
 via your [access](/pillars/access) setup — but do not expect it to raise AI
 visibility. Put the effort where citations are actually decided:
 [how AI engines choose citations](/learn/how-ai-engines-choose-citations).
+
+## What changed since April? (Update, December 2026)
+
+Two things settled the question for search. First, Google put it in writing. Its
+[guide to optimizing for generative AI
+features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+lists llms.txt among the misconceptions: you don't need machine-readable files,
+"AI text files", markup or Markdown to appear in Google Search, including AI
+Overviews and AI Mode, because Google Search itself doesn't use them.
+
+Second, a much larger log study confirmed the pattern. Ahrefs analyzed 137,210
+domains using its web analytics in May 2026:
+
+<StatGrid>
+  <Stat value="28%" label="of 137K domains published an llms.txt file (upper bound; technical audience)" color="var(--muted)" />
+  <Stat value="97%" label="of ~38,000 valid files got zero requests in May 2026" color="var(--accent)" />
+</StatGrid>
+
+Named AI tools made only 19.5% of the fetches that did happen, led by GPTBot and
+the coding tool Claude-Code, ahead of every AI search and assistant bot
+([Ahrefs](https://ahrefs.com/blog/llmstxt-study/)). That fits the agentic-layer
+reading above. Adoption figures vary widely by sample, from SE Ranking's 10% of
+300,000 domains to Ahrefs' 28% of its own, more technical, customers. Usage by AI
+search is near zero in both.
+
+If an agency is selling llms.txt setup as an AI search tactic, Google's guide is
+the answer. See [does llms.txt actually work?](/learn/does-llms-txt-work) for the
+full verdict.

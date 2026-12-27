@@ -1,19 +1,21 @@
 ---
 title: "Should I Block AI Crawlers Like GPTBot?"
 slug: should-i-block-ai-crawlers
-summary: For almost every site that wants visibility, no — blocking AI crawlers removes you from the AI answers your customers now ask, which is the opposite of what AEO is for. Block only specific bots for a deliberate reason like protecting paid or proprietary content, never as a default.
+summary: "For almost every site that wants visibility, no. Block AI search bots and you drop out of the AI answers your customers use. To refuse training only, block the training crawlers (GPTBot, Google-Extended) and keep the search bots. Google now has a separate opt-out for AI Overviews that doesn't affect rankings."
 topics:
   - technical-seo
   - answer-engines
 author: burke-atkerson
 published: 2026-06-10
-updated: 2026-06-10
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: Should I block AI crawlers from my website?
-    a: For almost any site that wants to be found, no. Blocking crawlers like GPTBot, ClaudeBot, and PerplexityBot removes your content from the AI answers people increasingly use instead of search, so you lose citations and referral traffic. Block selectively only when you have a concrete reason, such as keeping paid or proprietary content out of training data.
+    a: For almost any site that wants to be found, no. Blocking the AI search bots, such as OAI-SearchBot, Claude-SearchBot and PerplexityBot, removes your content from the AI answers people increasingly use instead of search, so you lose citations and referral traffic. If your concern is model training, block only the training crawlers (GPTBot, ClaudeBot, Google-Extended) and keep the search bots.
   - q: What happens if I block GPTBot?
-    a: You opt out of being read and cited by that engine. Blocking GPTBot in robots.txt tells OpenAI's crawler not to fetch your pages, so they can't be surfaced or quoted in ChatGPT answers that pull from the live web. It does not affect Google rankings, but it does shrink your AI citation surface.
+    a: "You opt out of OpenAI model training, not ChatGPT search. OpenAI says GPTBot crawls content that may be used to train its models, while OAI-SearchBot is the crawler that surfaces sites in ChatGPT search answers. Each setting is independent, so you can block GPTBot and still be cited in ChatGPT if OAI-SearchBot is allowed. Neither affects Google rankings."
+  - q: Can I keep my site out of Google's AI Overviews without hurting my rankings?
+    a: "Yes, since August 31, 2026. Search Console's Search generative AI control lets any site exclude its links and content from AI Overviews, AI Mode and generative AI features in Discover. Google says it isn't a ranking signal for the rest of Search. It doesn't cover training; Google-Extended in robots.txt does that. Very few sites have used it."
   - q: Is blocking AI crawlers good for SEO?
     a: No, and the two are separate. Blocking AI crawlers does nothing for traditional SEO because Googlebot is a different crawler, and it actively hurts AEO by making you invisible to answer engines. There is no SEO benefit to trade for the lost AI visibility.
   - q: When does blocking an AI crawler make sense?
@@ -27,18 +29,22 @@ never as a reflex.
 
 <Callout variant="key" title="Quick answer">
   <p>
-    If you want to be found, <strong>let them in</strong>. Crawlers like GPTBot,
-    ClaudeBot, and PerplexityBot are how answer engines read and cite you — block
-    them and you disappear from AI answers while gaining <strong>nothing</strong>{" "}
-    for Google. Reserve blocking for a concrete reason, such as protecting paid or
-    proprietary content from a single engine.
+    If you want to be found, <strong>let the search bots in</strong>. Bots like
+    OAI-SearchBot, Claude-SearchBot and PerplexityBot are how answer engines find
+    and cite you. Block them and you disappear from AI answers while gaining{" "}
+    <strong>nothing</strong> for Google. If you object to model training, block
+    the <strong>training</strong> crawlers (GPTBot, ClaudeBot, Google-Extended)
+    instead: that keeps your citations.
   </p>
 </Callout>
 
 <KeyTakeaways
   items={[
-    "Blocking AI crawlers makes you invisible in AI answers — that's the opposite of AEO.",
-    "It gives zero SEO benefit: Googlebot is a separate crawler.",
+    "Blocking AI search bots makes you invisible in AI answers — that's the opposite of AEO.",
+    "Training and search are separate: block GPTBot or Google-Extended to refuse training and keep your citations.",
+    "Google's Search Console control (since Aug 31, 2026) can remove you from AI Overviews and AI Mode without a ranking penalty, but almost no one uses it.",
+    "On Cloudflare, the Training 'Block' setting now also blocks Googlebot and Bingbot; use 'Disallow AI Training' instead.",
+    "Blocking GPTBot gives zero SEO benefit: Googlebot is a separate crawler.",
     "Block selectively only to protect paid or proprietary content.",
     "AI-citation traffic is small but high-intent; opting out forfeits it entirely.",
     "Decide per bot in robots.txt, not with a blanket block.",
@@ -50,9 +56,11 @@ never as a reflex.
 No — it helps nothing. AI crawlers like [GPTBot](https://developers.openai.com/api/docs/bots)
 and [the other answer-engine
 bots](/learn/which-ai-crawlers-to-allow) are entirely separate from Googlebot, so
-blocking them changes neither your rankings nor your Google traffic. The only thing
-a block does is stop that engine from reading your pages, which removes you from its
-answers. You pay a real cost (lost AI visibility) for a benefit that doesn't exist.
+blocking them changes neither your rankings nor your Google traffic. Blocking a
+search bot (such as OAI-SearchBot) removes you from that engine's answers; blocking
+a training crawler (such as GPTBot) only keeps your pages out of future models. With
+a search-bot block you pay a real cost (lost AI visibility) for an SEO benefit that
+doesn't exist.
 
 ## When is it reasonable to block a bot?
 
@@ -82,12 +90,72 @@ Let the crawlers in and compete on the quality of what they read. Confirm your
 and then earn the citation with answer-first, evidenced content. Openness is the
 precondition; everything else in the [Access pillar](/pillars/access) builds on it.
 
-Microsoft is separating AI training from AI answers in Bing: from February 1, 2027 you can opt out of training while staying eligible for Copilot citations. See [Bing's new AI training and grounding controls](/news/bing-ai-grounding-preferences).
+## Can I opt out of AI training but stay in AI answers?
+
+Yes, and in late 2026 every major engine made that easier. The trick is to block
+the crawler or setting that handles **training** while leaving the one that
+handles **search** alone.
+
+<ComparisonTable
+  rowHeaders
+  caption="How to refuse training while staying citable (December 2026)"
+  columns={["Engine", "Refuse training with", "Keep citations by allowing", "Leave AI answers entirely with"]}
+  rows={[
+    ["OpenAI (ChatGPT)", "Disallow GPTBot", "OAI-SearchBot", "Disallow OAI-SearchBot"],
+    ["Google (Gemini, AI Overviews, AI Mode)", "Disallow Google-Extended (also stops grounding in Gemini and other non-Search products)", "Googlebot, with the Search Console control left on Include", "Search Console's Search generative AI control set to Exclude"],
+    ["Microsoft (Bing, Copilot)", "The AI Training preference in robots.txt (honored from Feb 1, 2027)", "Bingbot, with AI Grounding left at its default of Allow", "The page-level AI Grounding setting"],
+  ]}
+/>
+
+Sources: [OpenAI crawlers](https://developers.openai.com/api/docs/bots);
+[Google's generative AI controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls);
+[Bing's grounding controls](/news/bing-ai-grounding-preferences).
+
+## What does Google's AI Overviews opt-out change?
+
+It removes the old trade-off. Until 2026, the only ways to keep content out of AI
+Overviews were blocking Googlebot, `noindex` or `nosnippet`, and each of those cost
+you ordinary search traffic too. Since August 31, 2026, any site can use the
+**Search generative AI control** under Settings in Search Console to exclude its
+links and content from AI Overviews, AI Mode and generative AI features in
+Discover. Google says the control isn't a ranking or inclusion signal for the rest
+of Search, and that changes generally take a few days
+([Search Console Help](https://support.google.com/webmasters/answer/16908024?hl=en)).
+Google-Extended does **not** do this: it governs training and grounding in
+products "aside from Search"
+([Google](https://developers.google.com/crawling/docs/google-extended)).
+
+Almost nobody has left. A Washington University in St. Louis study found that a
+week after the control opened, more than 99.5% of 14,871 sites that block AI
+crawlers were still being cited in AI Overviews. Through mid-November, the share of
+top-ranking sites never cited had not risen
+([Liu, arXiv](https://arxiv.org/abs/2611.37645)). Even sites that object to AI
+training mostly decided that being cited is worth more than leaving.
+
+<Callout variant="warning" title="On Cloudflare? Check one setting">
+  <p>
+    Since September 15, 2026, Cloudflare's <strong>Block</strong> setting for AI
+    training also blocks mixed-use crawlers such as Googlebot, Bingbot and
+    Applebot, so it removes you from ordinary search too. To refuse training and
+    stay in search, choose <strong>Disallow AI Training</strong> instead{" "}
+    (<a href="https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/">Cloudflare</a>).
+    See{" "}
+    <a href="/learn/does-cloudflare-block-ai-crawlers">is Cloudflare blocking AI crawlers</a>.
+  </p>
+</Callout>
+
+## Where should I go next?
+
+Pick your bots with [which AI crawlers to allow](/learn/which-ai-crawlers-to-allow),
+read what Bing changed in
+[Bing's AI training and grounding controls](/news/bing-ai-grounding-preferences),
+and make sure the agents now visiting your site can use it with the
+[AI agent readiness checklist](/tools/ai-agent-readiness-checklist).
 
 <RelatedQuestions
   items={[
-    { q: "Which AI crawlers should I allow?", a: "Allow the major answer-engine bots — GPTBot, ClaudeBot, PerplexityBot, Google-Extended — unless you have a specific reason not to.", href: "/learn/which-ai-crawlers-to-allow" },
+    { q: "Which AI crawlers should I allow?", a: "Allow the search and user-fetch bots — OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot, Bingbot. Training crawlers are a separate choice.", href: "/learn/which-ai-crawlers-to-allow" },
     { q: "How do I allow AI crawlers in robots.txt?", a: "Add explicit Allow rules (or simply don't disallow) for each AI user-agent in your robots.txt file.", href: "/learn/allow-ai-crawlers-robots-txt" },
-    { q: "Will blocking GPTBot hurt my SEO?", a: "No — Googlebot is separate, so there's no SEO effect, but you do lose ChatGPT citations.", href: "/learn/will-blocking-gptbot-hurt-seo" },
+    { q: "Will blocking GPTBot hurt my SEO?", a: "No — Googlebot is separate, so there's no SEO effect. GPTBot is OpenAI's training crawler; ChatGPT search uses OAI-SearchBot.", href: "/learn/will-blocking-gptbot-hurt-seo" },
   ]}
 />
