@@ -21,27 +21,27 @@ const LEVEL_COLORS = ["var(--c3)", "var(--c4)", "var(--c5)", "var(--c6)"];
 const SCHOOL_TOOLS = [
   {
     icn: "◎",
-    t: "AI Visibility Audit",
-    d: "How the five major engines describe and recommend you today, scored 0–100.",
-    href: "/audit",
+    t: "AEO audit checklist",
+    d: "Tick off 24 checks on your website and reputation, and get a score for each area.",
+    href: "/tools/aeo-audit-checklist",
   },
   {
     icn: "⌗",
-    t: "Schema Generator",
-    d: "Copy-paste LocalBusiness & Service structured data tuned for answer engines.",
-    href: "/tools",
+    t: "robots.txt generator",
+    d: "Choose which AI crawlers can read your site, then copy or download the file.",
+    href: "/tools/robots-txt-generator-ai-crawlers",
   },
   {
     icn: "▤",
-    t: "Content Scorer",
-    d: "Paste a page; get an extractability score and sentence-level rewrite hints.",
-    href: "/tools",
+    t: "Passage scorer",
+    d: "Paste a paragraph and score it on nine things that make text easy for AI to quote.",
+    href: "/tools/citable-passage-checklist",
   },
   {
     icn: "◫",
-    t: "Competitive Analyzer",
-    d: "See which competitors the engines name in your category — and why.",
-    href: "/tools",
+    t: "Prompt set builder",
+    d: "List the customer questions you want to track, then export them as a file.",
+    href: "/tools/aeo-prompt-set-template",
   },
 ];
 
@@ -105,8 +105,12 @@ export default function LearnPage() {
               Start {courses[0].title} — Free
             </Button>
           ) : null}
-          <Button href="/audit" variant="ghost" size="lg">
-            Not sure where to start? Run the analyzer
+          <Button
+            href="/tools/8-pillar-self-assessment"
+            variant="ghost"
+            size="lg"
+          >
+            Not sure where to start? Rate your site
           </Button>
           <Button href="/news" variant="ghost" size="lg">
             AEO news &amp; updates →
@@ -156,8 +160,8 @@ export default function LearnPage() {
       <section className="mt-14">
         <SectionHead title="Interactive tools" href="/tools" cta="All tools" />
         <p className="text-ink-2 mb-6 max-w-[60ch] text-[15px] leading-relaxed">
-          Every tool lives inside a lesson — you don&rsquo;t read about
-          auditing, you audit. Each is also runnable standalone.
+          Put what you learn to work on your own site. They’re free, there’s
+          nothing to sign up for, and what you type isn’t saved.
         </p>
         <div className="grid gap-4 sm:grid-cols-2">
           {SCHOOL_TOOLS.map((tool) => (

@@ -50,8 +50,8 @@ export default function CanonPage() {
           <Button href="/whitepaper" variant="ghost" size="lg">
             Read the research whitepaper
           </Button>
-          <Button href="/audit" variant="ghost" size="lg">
-            Run the visibility audit
+          <Button href="/tools/aeo-audit-checklist" variant="ghost" size="lg">
+            Run the audit checklist
           </Button>
         </div>
 
@@ -138,7 +138,9 @@ export default function CanonPage() {
               wasted. The first pillar where you break is the place to work.
             </p>
           </div>
-          <Button href="/audit">Find where you break →</Button>
+          <Button href="/tools/8-pillar-self-assessment">
+            Find where you break →
+          </Button>
         </div>
       </section>
 
