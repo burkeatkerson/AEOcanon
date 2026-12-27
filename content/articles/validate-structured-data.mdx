@@ -7,7 +7,7 @@ topics:
   - technical-seo
 author: burke-atkerson
 published: 2026-06-25
-updated: 2026-06-25
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: Where do I validate structured data?
@@ -44,7 +44,7 @@ The second layer is semantic: the `@type` must be a recognized type, properties 
 
 <Steps items={[
   {title: "Check conformance with the Schema Markup Validator", body: "Paste your URL or code into validator.schema.org. This confirms the JSON-LD parses and uses valid schema.org types and properties. Resolve every error before moving on, because errors often mean the block is being discarded entirely."},
-  {title: "Check feature eligibility with the Rich Results Test", body: "Run the same page through Google's Rich Results Test. This tells you whether the markup qualifies for specific rich result types, such as FAQ or Article, and flags missing required properties for those features."},
+  {title: "Check feature eligibility with the Rich Results Test", body: "Run the same page through Google's Rich Results Test. This tells you whether the markup qualifies for specific rich result types, such as Article or Breadcrumb, and flags missing required properties for those features. FAQ markup no longer qualifies for a rich result: Google stopped showing FAQ rich results on May 7, 2026."},
   {title: "Compare markup to the visible page", body: "Read your markup side by side with the rendered page. Every value, name, rating, date, and FAQ answer in the schema must correspond to something a visitor can see."},
   {title: "Verify entity linkage", body: "Confirm your @id values connect related blocks, that sameAs URLs point to live, correct profiles, and that your Organization or Person entity is consistent across pages."},
   {title: "Re-validate after content changes", body: "Treat validation as part of publishing. Whenever the visible content changes, re-check that the markup still matches it."}

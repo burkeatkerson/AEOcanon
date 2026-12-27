@@ -1,33 +1,36 @@
 ---
 title: "FAQPage vs HowTo Schema — When to Use Each"
 slug: faqpage-vs-howto-schema
-summary: Use FAQPage schema for question-and-answer content and HowTo for ordered, step-by-step tasks. Google deprecated HowTo rich results and limited FAQ rich results to government and health sites in 2023 — but the markup still gives AI parsers clean, structured data.
+summary: Use FAQPage schema for question-and-answer content and HowTo for ordered, step-by-step tasks. Google retired HowTo rich results in 2023 and stopped showing FAQ rich results in May 2026, so the markup now earns no Google snippet — use it only to describe content shape accurately.
 topics:
   - structured-data
 author: burke-atkerson
 published: 2026-07-02
-updated: 2026-07-02
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: When should I use FAQPage vs HowTo schema?
     a: Use FAQPage for discrete question-and-answer pairs and HowTo for a single ordered procedure with sequential steps. Match the markup to the content's actual shape — questions map to FAQPage, tasks map to HowTo.
   - q: Do FAQPage and HowTo still get rich results?
-    a: Mostly no. In 2023 Google deprecated HowTo rich results and limited FAQ rich results to authoritative government and health sites. Most sites no longer see those snippets, though the structured markup still helps AI parsers read your content.
+    a: No. Google deprecated HowTo rich results in 2023, and FAQ rich results stopped appearing in Google Search on May 7, 2026; Google removed the FAQ rich result documentation on June 15, 2026. The markup is still valid schema.org, but it no longer earns a visible snippet in Google.
+  - q: Does FAQPage or HowTo markup help with AI Overviews?
+    a: Not directly, according to Google. Its AI optimization guide says structured data isn't required for generative AI search and there is no special schema.org markup to add. Clear question-and-answer or step-by-step writing on the page matters more than the markup.
   - q: Should I add fake FAQs just to use the schema?
     a: No. Inventing questions users never ask produces thin, low-value content and can look manipulative. Only mark up genuine Q&A that reflects what people actually want to know.
 ---
 
 **Use [FAQPage](/glossary/faqpage-schema) schema for question-and-answer content and HowTo
-schema for ordered, step-by-step tasks.** Since 2023 most sites no longer earn rich
-results from either — but the markup still hands AI parsers clean, structured Q&A and step data.
+schema for ordered, step-by-step tasks.** Neither earns a rich result in Google any
+more — HowTo lost them in 2023 and FAQ rich results disappeared in May 2026 — so use
+the markup to describe your content accurately, not to chase a snippet.
 
 <Callout variant="key" title="Quick answer">
   <p>
     <strong>FAQPage</strong> = discrete question/answer pairs. <strong>HowTo</strong> =
     one ordered procedure with steps. Google <strong>deprecated HowTo rich results</strong>
-    and <strong>restricted FAQ rich results</strong> to government and health sites in 2023,
-    so most pages won't get those snippets — yet the markup still gives AI a
-    <strong> structured version</strong> of your content. Never invent fake FAQs for markup.
+    in 2023 and <strong>stopped showing FAQ rich results</strong> on May 7, 2026, so no
+    page gets those snippets now. Google also says structured data isn't required for
+    its AI features. Mark up genuine content if you use it — never invent fake FAQs.
   </p>
 </Callout>
 
@@ -35,24 +38,43 @@ results from either — but the markup still hands AI parsers clean, structured 
   items={[
     "FAQPage for question/answer content; HowTo for ordered task steps.",
     "Google deprecated HowTo rich results in 2023.",
-    "FAQ rich results are limited to authoritative government and health sites.",
-    "Markup still gives AI parsers clean, structured data — so don't fake FAQs.",
+    "FAQ rich results stopped appearing in Google Search on May 7, 2026.",
+    "Google says structured data isn't required for its AI features — the visible Q&A and steps matter more.",
   ]}
 />
 
-## What changed in 2023?
+<Callout variant="warning" title="Correction, December 2026">
+  <p>
+    When we published this page in July 2026, it said FAQ rich results were limited to
+    government and health sites. That was out of date: Google had already stopped showing
+    FAQ rich results for all sites in May 2026. We've corrected the page.
+  </p>
+</Callout>
 
-Google narrowed both. It deprecated HowTo rich results entirely and restricted FAQ rich
-results to well-known, authoritative government and health websites. For most sites, that
-means the visible snippet is gone — but the underlying [structured
-data](/glossary/schema-markup) still describes your content to any parser reading the page.
+## What changed, and when?
+
+Google narrowed both features, then removed FAQ rich results entirely. In 2023 it
+deprecated HowTo rich results and restricted FAQ rich results to well-known,
+authoritative government and health websites. Then, on May 8, 2026, it added a
+deprecation notice saying the FAQ rich result would no longer appear in Google Search
+starting May 7, 2026, and on June 15, 2026 it removed the FAQ rich result documentation
+because the feature "is no longer shown in Google Search results"
+([Google Search Central](https://developers.google.com/search/updates)).
+
+The underlying [structured data](/glossary/schema-markup) is still valid schema.org, so
+it still describes your content to any parser that reads it. But Google's own
+[AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+says structured data isn't required for generative AI search and there is no special
+schema.org markup to add — so don't expect either type to earn AI Overview citations
+on its own.
 
 ## When do I use FAQPage?
 
 When the content is genuine question-and-answer pairs. Support pages, "common questions"
 sections, and objection-handling blocks all fit FAQPage — each `Question` node holds one
 real question and its `acceptedAnswer`. The rule: mark up questions people actually ask,
-not padding.
+not padding. The visible questions and answers on the page do the real work for readers
+and AI engines alike.
 
 ## When do I use HowTo?
 
@@ -61,8 +83,8 @@ sequential steps — "how to reset a router," "how to change a tire." If the con
 step-by-step task, it isn't HowTo.
 
 <VersusSplit
-  left={{ title: "FAQPage", items: ["Discrete question/answer pairs", "Support, common-questions, objections", "No fixed order between items", "FAQ rich results now limited to gov/health", "Still gives AI clean Q&A structure"] }}
-  right={{ title: "HowTo", items: ["One ordered, sequential procedure", "Tutorials and step-by-step tasks", "Order is meaningful", "Rich results deprecated in 2023", "Still gives AI clean step structure"] }}
+  left={{ title: "FAQPage", items: ["Discrete question/answer pairs", "Support, common-questions, objections", "No fixed order between items", "FAQ rich results gone since May 2026", "Describes Q&A structure; not required for Google's AI features"] }}
+  right={{ title: "HowTo", items: ["One ordered, sequential procedure", "Tutorials and step-by-step tasks", "Order is meaningful", "Rich results deprecated in 2023", "Describes step structure; not required for Google's AI features"] }}
   caption="Pick by content shape — questions map to FAQPage, ordered tasks map to HowTo."
 />
 

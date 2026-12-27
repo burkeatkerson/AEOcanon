@@ -7,7 +7,7 @@ topics:
   - aeo-fundamentals
 author: burke-atkerson
 published: 2026-01-30
-updated: 2026-02-23
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: Does schema markup help you get cited by AI?
@@ -15,7 +15,7 @@ faqs:
   - q: Why doesn't schema help AI citations?
     a: Because answer engines primarily read the visible, rendered text of a page, not the structured-data blocks in the head. searchVIU and others have found AI crawlers parse the human-readable HTML — the same passages a reader sees — so the answer-first prose, not the JSON-LD, is what gets extracted and cited.
   - q: Should I remove schema markup then?
-    a: No. Schema still earns rich results in traditional search, helps engines and the Knowledge Graph understand your entities, and powers features like FAQ and HowTo eligibility. Keep it as low-cost infrastructure — just don't expect it to raise your AI citation rate.
+    a: No. Schema still earns rich results in traditional search, helps engines and the Knowledge Graph understand your entities, and powers listings such as review stars and breadcrumbs (Google retired HowTo rich results in 2023 and FAQ rich results in May 2026). Keep it as low-cost infrastructure — just don't expect it to raise your AI citation rate.
   - q: What actually helps with AI citations instead?
     a: Answer-first, self-contained passages; inline evidence (statistics, quotations, named sources); genuine off-site authority; and freshness. Those are the levers controlled testing supports — not markup.
 ---
@@ -39,7 +39,7 @@ Overviews. Schema remains useful infrastructure — but not as a citation lever.
     "Controlled testing shows no AI-citation lift from adding schema markup.",
     "Ahrefs' 1,885-page difference-in-differences study: AI Mode +2.4%, ChatGPT +2.2% (noise), AI Overviews −4.6% (significant).",
     "Engines read visible, rendered HTML — not the JSON-LD in the head (searchVIU).",
-    "Schema is still valid for rich results, entity understanding, and FAQ/HowTo eligibility.",
+    "Schema is still valid for rich results and entity understanding, though Google no longer shows FAQ or HowTo rich results.",
     "The real citation levers are answer-first writing, inline evidence, authority, and freshness.",
   ]}
 />
@@ -103,7 +103,7 @@ the things it actually does.
   items={[
     {
       title: "Rich results in traditional search",
-      body: "Schema powers rich snippets, review stars, FAQ accordions, breadcrumbs, and other enhanced listings in classic search results.",
+      body: "Schema powers rich snippets such as review stars, breadcrumbs, and other enhanced listings in classic search results. FAQ and HowTo rich results are gone: Google retired HowTo in 2023 and stopped showing FAQ rich results on May 7, 2026.",
     },
     {
       title: "Entity understanding & the Knowledge Graph",

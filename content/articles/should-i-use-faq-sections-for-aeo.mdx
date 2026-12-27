@@ -7,13 +7,13 @@ topics:
   - structured-data
 author: burke-atkerson
 published: 2026-06-10
-updated: 2026-06-10
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: Should I add FAQ sections for AEO?
     a: Yes, when the questions are real. A FAQ pairs a question with a short, self-contained answer, which is exactly the answer-first passage engines like to lift, and it maps directly to the conversational questions people ask AI. The value is in answering genuine questions concisely, not padding the page with invented ones.
   - q: Does FAQ schema help AI citation?
-    a: It helps engines parse your Q&A pairs and can produce rich results, but the content matters more than the markup. FAQPage schema labels the structure clearly, yet a buried or generic answer won't be cited just because it's marked up. Use the schema on real, well-answered FAQs, not as a trick.
+    a: It can help parsers read your Q&A pairs, but it no longer produces rich results in Google (FAQ rich results stopped appearing on May 7, 2026), and Google says structured data isn't required for its AI features. The content matters more than the markup. FAQPage schema labels the structure clearly, yet a buried or generic answer won't be cited just because it's marked up. Use the schema on real, well-answered FAQs, not as a trick.
   - q: What makes a good AEO FAQ?
     a: Real questions, short self-contained answers, and no duplication. Each answer should lead with the answer, stand on its own without the others, and address a question people actually ask. Avoid keyword-stuffed fake questions and answers that just repeat your main content in slightly different words.
   - q: Can FAQ sections hurt my site?
@@ -62,8 +62,8 @@ schema](/learn/does-schema-help-ai-citations) — defined at
 [schema.org/FAQPage](https://schema.org/FAQPage) and documented in [Google's
 structured data
 guide](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) —
-labels your Q&A structure so engines parse it cleanly and can show rich results, yet
-markup never rescues a buried or generic answer. Mark up FAQs that are genuinely well answered — the schema clarifies
+labels your Q&A structure so parsers can read it cleanly, yet Google stopped showing FAQ
+rich results on May 7, 2026, and markup never rescues a buried or generic answer. Mark up FAQs that are genuinely well answered — the schema clarifies
 good content; it can't manufacture citability for weak content.
 
 ## How do I keep FAQs from hurting me?
