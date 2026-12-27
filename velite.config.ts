@@ -51,6 +51,8 @@ const articles = defineCollection({
       title: s.string().max(120),
       slug: s.slug("articles"),
       summary: s.string().min(20).max(320),
+      // Optional hand-written meta description; falls back to a trimmed summary.
+      description: s.string().max(160).optional(),
       body: s.mdx(),
       topics: s.array(s.enum(TOPIC_SLUGS)).min(1),
       verticals: s.array(s.enum(VERTICAL_SLUGS)).default([]),
@@ -101,6 +103,8 @@ const verticals = defineCollection({
       title: s.string().max(120),
       slug: s.slug("verticals"),
       summary: s.string().min(20).max(320),
+      // Optional hand-written meta description; falls back to a trimmed summary.
+      description: s.string().max(160).optional(),
       body: s.mdx(),
       industryTag: s.enum(VERTICAL_SLUGS),
       published: s.isodate().optional(),
@@ -123,6 +127,8 @@ const playbooks = defineCollection({
       title: s.string().max(120),
       slug: s.slug("playbooks"),
       summary: s.string().min(20).max(320),
+      // Optional hand-written meta description; falls back to a trimmed summary.
+      description: s.string().max(160).optional(),
       body: s.mdx(),
       // The platform/surface this playbook covers (e.g. "Reddit"). Optional so
       // synthesis playbooks (branded mentions, the audit) can omit it.
@@ -150,6 +156,8 @@ const tools = defineCollection({
       title: s.string().max(120),
       slug: s.slug("tools"),
       summary: s.string().min(20).max(320),
+      // Optional hand-written meta description; falls back to a trimmed summary.
+      description: s.string().max(160).optional(),
       body: s.mdx(),
       type: s.enum(["review", "roundup", "comparison", "guide"]),
       // Review-specific fields (optional; power the shared review template):
@@ -186,6 +194,8 @@ const pillars = defineCollection({
       title: s.string().max(120),
       slug: s.slug("pillars"),
       summary: s.string().min(20).max(320),
+      // Optional hand-written meta description; falls back to a trimmed summary.
+      description: s.string().max(160).optional(),
       body: s.mdx(),
       author: s.string(), // author slug; existence enforced in prepare()
       published: s.isodate(),
@@ -244,6 +254,8 @@ const news = defineCollection({
       title: s.string().max(120),
       slug: s.slug("news"),
       summary: s.string().min(20).max(320),
+      // Optional hand-written meta description; falls back to a trimmed summary.
+      description: s.string().max(160).optional(),
       body: s.mdx(),
       category: s.enum(NEWS_CATEGORIES),
       // True for forward-looking prediction pieces (badged in the UI).

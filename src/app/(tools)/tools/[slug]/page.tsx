@@ -34,7 +34,7 @@ export async function generateMetadata({
   const author = getAuthor(doc.author);
   return buildMetadata({
     title: doc.title,
-    description: doc.summary,
+    description: doc.description ?? doc.summary,
     path: doc.url,
     type: "article",
     publishedTime: doc.published,

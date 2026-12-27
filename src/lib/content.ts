@@ -105,13 +105,42 @@ export function getArticlesByAuthor(authorSlug: string): Article[] {
   return getAllArticles().filter((a) => a.author === authorSlug);
 }
 
+const TITLE_STOPWORDS = new Set(
+  "the and for with your you how what are does can get from why when which should that this need into than more most best guide about its it's ai aeo search".split(
+    " ",
+  ),
+);
+
+function titleWords(title: string): Set<string> {
+  return new Set(
+    title
+      .toLowerCase()
+      .replace(/[^a-z0-9 ]+/g, " ")
+      .split(/\s+/)
+      .filter((w) => w.length > 2 && !TITLE_STOPWORDS.has(w)),
+  );
+}
+
+/** Stable per-pair hash, so ties spread across the library instead of always
+ * favoring the newest articles. */
+function pairHash(a: string, b: string): number {
+  let h = 2166136261;
+  const s = `${a}|${b}`;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
 /**
- * Articles related by shared topics/verticals, scored by overlap. Used for the
- * topic-cluster internal-linking model on article pages.
+ * Articles related by shared topics, verticals and title words, scored by
+ * overlap. Used for the topic-cluster internal-linking model on article pages.
  */
 export function getRelatedArticles(article: Article, limit = 3): Article[] {
   const topics = new Set(article.topics);
   const verticals = new Set(article.verticals);
+  const words = titleWords(article.title);
 
   return getAllArticles()
     .filter((a) => a.slug !== article.slug)
@@ -120,10 +149,16 @@ export function getRelatedArticles(article: Article, limit = 3): Article[] {
       const verticalOverlap = a.verticals.filter((v) =>
         verticals.has(v),
       ).length;
-      return { article: a, score: topicOverlap * 2 + verticalOverlap };
+      let wordOverlap = 0;
+      for (const w of titleWords(a.title)) if (words.has(w)) wordOverlap++;
+      return {
+        article: a,
+        score: topicOverlap * 2 + verticalOverlap * 2 + wordOverlap * 1.5,
+        tie: pairHash(article.slug, a.slug),
+      };
     })
     .filter((entry) => entry.score > 0)
-    .sort((a, b) => b.score - a.score)
+    .sort((a, b) => b.score - a.score || a.tie - b.tie)
     .slice(0, limit)
     .map((entry) => entry.article);
 }

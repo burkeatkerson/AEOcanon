@@ -7,6 +7,43 @@ import { absoluteUrl, ogImageUrl, OG_IMAGE_SIZE, siteConfig } from "@/lib/site";
  * consistent and the canonical URL is always set (and always absolute, recomputed
  * from NEXT_PUBLIC_SITE_URL at request time rather than baked at content build).
  */
+const SUFFIX = ` — ${siteConfig.name}`;
+const MAX_TITLE = 60;
+const MAX_DESCRIPTION = 160;
+
+/**
+ * Meta descriptions over ~160 characters get cut off in results. Prefer whole
+ * sentences that fit; otherwise end at a clause or word boundary with an ellipsis.
+ * An explicit frontmatter `description` should be preferred over this.
+ */
+export function metaDescription(input: string, max = MAX_DESCRIPTION): string {
+  const text = input.replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
+  if (text.length <= max) return text;
+  let sentenceEnd = -1;
+  for (const m of text.matchAll(/[.!?](?=\s|$)/g)) {
+    if (m.index + 1 <= max) sentenceEnd = m.index + 1;
+  }
+  if (sentenceEnd >= 90) return text.slice(0, sentenceEnd);
+  const cut = text.slice(0, max - 1);
+  const clause = Math.max(
+    cut.lastIndexOf(" — "),
+    cut.lastIndexOf("; "),
+    cut.lastIndexOf(", "),
+    cut.lastIndexOf(": "),
+  );
+  const end = clause >= 100 ? clause : cut.lastIndexOf(" ");
+  return text.slice(0, end).replace(/[,;:\s—-]+$/, "") + "…";
+}
+
+/**
+ * Titles get the " — AEO Canon" suffix from the root layout's template unless
+ * that pushes them past ~60 characters, where results would truncate them.
+ * Google shows the site name separately, so long titles drop the suffix.
+ */
+function titleWithSuffix(title: string): Metadata["title"] {
+  return title.length + SUFFIX.length > MAX_TITLE ? { absolute: title } : title;
+}
+
 export function buildMetadata({
   title,
   description,
@@ -31,6 +68,7 @@ export function buildMetadata({
   images?: string[];
 }): Metadata {
   const url = absoluteUrl(path);
+  description = metaDescription(description);
   // Prefer an explicit image (e.g. an article cover); otherwise fall back to the
   // dynamically generated branded card so EVERY page has a large social image.
   const ogImages = images?.length
@@ -45,7 +83,7 @@ export function buildMetadata({
       ];
 
   return {
-    title,
+    title: titleWithSuffix(title),
     description,
     alternates: { canonical: url },
     openGraph: {

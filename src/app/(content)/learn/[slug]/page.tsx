@@ -41,7 +41,7 @@ export async function generateMetadata({
   const primaryTopic = article.topics[0];
   return buildMetadata({
     title: article.title,
-    description: article.summary,
+    description: article.description ?? article.summary,
     path: article.url,
     type: "article",
     // Eyebrow must match structured-data's articleImage() so the og:image and

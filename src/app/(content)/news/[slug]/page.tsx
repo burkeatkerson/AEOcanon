@@ -31,7 +31,7 @@ export async function generateMetadata({
   const author = getAuthor(post.author);
   return buildMetadata({
     title: post.title,
-    description: post.summary,
+    description: post.description ?? post.summary,
     path: post.url,
     eyebrow: post.prediction ? "Prediction" : newsCategoryLabel(post.category),
     type: "article",

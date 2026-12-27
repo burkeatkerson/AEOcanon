@@ -32,7 +32,7 @@ export async function generateMetadata({
   if (!vertical) return {};
   return buildMetadata({
     title: vertical.title,
-    description: vertical.summary,
+    description: vertical.description ?? vertical.summary,
     path: vertical.url,
   });
 }
