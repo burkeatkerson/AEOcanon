@@ -4,239 +4,355 @@ import { Container } from "@/components/layout/container";
 import { Button } from "@/components/ui/button";
 import { Kicker } from "@/components/ui/eyebrow";
 import { BookCallButton } from "@/components/contact/book-call-button";
+import { JsonLd } from "@/components/seo/json-ld";
+import { getTool, getToolsByType } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
+import { breadcrumbNode, graph } from "@/lib/structured-data";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Tools — Free AI visibility toolkit (Coming soon)",
+  title: "Free AEO Tools, Checklists and Templates",
   description:
-    "A free toolkit to diagnose, build, and track your AI search visibility — launching soon. Want a read on where AI puts you now? Book a free call.",
+    "Free tools to check your website, fix what AI can’t read, and track who it recommends. No signup needed. Plus reviews of paid AI visibility tools.",
   path: "/tools",
 });
 
-const READOUT = [
+type Kind = "Tool" | "Checklist" | "Guide";
+
+interface ReadyItem {
+  slug: string;
+  t: string;
+  d: string;
+  kind: Kind;
+  cta: string;
+}
+
+/** Finished tools and guides, grouped by the job a visitor came to do. */
+const JOBS: {
+  id: string;
+  title: string;
+  d: string;
+  color: string;
+  items: ReadyItem[];
+}[] = [
   {
-    eng: "ChatGPT",
-    st: "Partial",
-    cls: "text-warn bg-[color-mix(in_oklab,var(--warn)_16%,transparent)]",
+    id: "check",
+    title: "Check your site",
+    d: "Start here to find out what’s holding you back.",
+    color: "var(--c5)",
+    items: [
+      {
+        slug: "aeo-audit-checklist",
+        t: "AEO audit checklist",
+        d: "Tick off 24 checks on your website and reputation. You get a score for each area, so you know what to fix first.",
+        kind: "Tool",
+        cta: "Run the checklist",
+      },
+      {
+        slug: "8-pillar-self-assessment",
+        t: "Two-minute self-assessment",
+        d: "Short on time? Rate yourself in eight areas and find out which one to work on first.",
+        kind: "Tool",
+        cta: "Rate your business",
+      },
+      {
+        slug: "ai-agent-readiness-checklist",
+        t: "AI agent readiness checklist",
+        d: "Check whether AI assistants can find, read and use your website, with a 15-minute self-test.",
+        kind: "Checklist",
+        cta: "See if you’re ready",
+      },
+    ],
   },
   {
-    eng: "Perplexity",
-    st: "Absent",
-    cls: "text-bad bg-[color-mix(in_oklab,var(--bad)_13%,transparent)]",
+    id: "fix",
+    title: "Fix what’s missing",
+    d: "Make your pages easier for AI to read and quote.",
+    color: "var(--c2)",
+    items: [
+      {
+        slug: "robots-txt-generator-ai-crawlers",
+        t: "robots.txt generator",
+        d: "Choose which AI crawlers can read your site, then copy or download the finished file.",
+        kind: "Tool",
+        cta: "Build your file",
+      },
+      {
+        slug: "citable-passage-checklist",
+        t: "Passage scorer",
+        d: "Paste a paragraph from your site and score it on nine things that make text easy for AI to quote.",
+        kind: "Tool",
+        cta: "Score a paragraph",
+      },
+      {
+        slug: "aeo-content-brief-template",
+        t: "Content brief builder",
+        d: "Plan a page around one customer question, then export the brief for whoever is writing it.",
+        kind: "Tool",
+        cta: "Build a brief",
+      },
+    ],
   },
   {
-    eng: "Google AI Overviews",
-    st: "Absent",
-    cls: "text-bad bg-[color-mix(in_oklab,var(--bad)_13%,transparent)]",
-  },
-  {
-    eng: "Gemini",
-    st: "Partial",
-    cls: "text-warn bg-[color-mix(in_oklab,var(--warn)_16%,transparent)]",
-  },
-  {
-    eng: "Claude",
-    st: "Named",
-    cls: "text-ok bg-[color-mix(in_oklab,var(--ok)_14%,transparent)]",
+    id: "track",
+    title: "Track your progress",
+    d: "See who AI recommends, and whether that’s changing.",
+    color: "var(--c3)",
+    items: [
+      {
+        slug: "measure-aeo",
+        t: "Measure your AI visibility",
+        d: "How to check who AI names when customers ask, by hand and for free.",
+        kind: "Guide",
+        cta: "Read the guide",
+      },
+      {
+        slug: "build-an-ai-prompt-set",
+        t: "Choose what to track",
+        d: "Pick the 15 to 30 customer questions worth checking every time. Includes a spreadsheet to download.",
+        kind: "Guide",
+        cta: "Read the guide",
+      },
+      {
+        slug: "aeo-prompt-set-template",
+        t: "Prompt set builder",
+        d: "Enter your questions, tag them, and export a file you can log results in or load into a tracker.",
+        kind: "Tool",
+        cta: "Build your list",
+      },
+    ],
   },
 ];
 
-const TOOLS = [
+/** Not built yet. Move an item up into JOBS once it has a working page. */
+const IN_THE_WORKS = [
   {
     t: "AEO Analyzer",
-    d: "Your AI-visibility score and how five engines describe you. The place to start.",
-    c: "var(--c5)",
+    d: "Enter your site and see how AI describes you, with a score.",
   },
   {
     t: "8-Pillar Scorecard",
-    d: "Answer eight quick questions; get an instant grade and a playbook matched to your biggest gap.",
-    c: "var(--c2)",
+    d: "A graded version of the self-assessment, with a matched plan.",
   },
-  {
-    t: "Schema Generator",
-    d: "Generate clean LocalBusiness & Service structured data — copy-paste ready.",
-    c: "var(--c6)",
-  },
-  {
-    t: "Content Scorer",
-    d: "Paste a draft or URL; get a citability score for answer-first structure, stats, and quotes.",
-    c: "var(--c3)",
-  },
-  {
-    t: "Competitive Analyzer",
-    d: "See who AI recommends instead of you — and the gap you'd need to close.",
-    c: "var(--c1)",
-  },
-  {
-    t: "Prompt Simulator",
-    d: "See the exact words ChatGPT and Perplexity use about your business.",
-    c: "var(--c4)",
-  },
-  {
-    t: "Citation Tracker",
-    d: "Monitor your share-of-voice across all five engines over time.",
-    c: "var(--c2)",
-  },
+  { t: "Schema Generator", d: "Structured data you can copy and paste." },
+  { t: "Content Scorer", d: "Score a whole draft or web page." },
+  { t: "Competitive Analyzer", d: "See who AI recommends instead of you." },
+  { t: "Prompt Simulator", d: "See the words AI uses about your business." },
+  { t: "Citation Tracker", d: "Watch how often you’re named over time." },
   {
     t: "Crawler Access Checker",
-    d: "Is GPTBot, ClaudeBot, or PerplexityBot blocked from your site?",
-    c: "var(--accent)",
+    d: "Find out if AI crawlers are blocked from your site.",
   },
-  {
-    t: "Question Finder",
-    d: "Surface the real questions your customers ask AI in your niche.",
-    c: "var(--c6)",
-  },
+  { t: "Question Finder", d: "Find the questions customers ask AI." },
 ];
 
+interface ListLink {
+  href: string;
+  label: string;
+  note?: string;
+}
+
+function LinkList({ title, links }: { title: string; links: ListLink[] }) {
+  if (links.length === 0) return null;
+  return (
+    <div>
+      <h3 className="border-line border-b pb-3 text-[18px] font-medium">
+        {title}
+      </h3>
+      <ul>
+        {links.map((link) => (
+          <li key={link.href} className="border-line border-b">
+            <Link href={link.href} className="group block py-3.5">
+              <span className="text-ink group-hover:text-accent text-[15px] leading-snug font-medium">
+                {link.label}
+              </span>
+              {link.note ? (
+                <span className="text-ink-2 mt-1 block text-[13.5px] leading-relaxed">
+                  {link.note}
+                </span>
+              ) : null}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function ToolsPage() {
+  const curated = new Set(JOBS.flatMap((j) => j.items.map((i) => i.slug)));
+  for (const slug of curated) {
+    if (!getTool(slug))
+      throw new Error(`/tools links to missing tool: ${slug}`);
+  }
+
+  // Pulled from content, so new reviews and guides show up here on their own.
+  const byTitle = (type: "roundup" | "comparison" | "guide"): ListLink[] =>
+    getToolsByType(type)
+      .filter((t) => !curated.has(t.slug))
+      .map((t) => ({ href: t.url, label: t.title }));
+  const reviews: ListLink[] = getToolsByType("review")
+    .map((t) => ({
+      href: t.url,
+      label: t.toolName ?? t.title,
+      note: t.bestFor ? `Best for: ${t.bestFor}` : undefined,
+    }))
+    .sort((a, b) => a.label.localeCompare(b.label));
+
+  const jsonLd = graph([breadcrumbNode([{ name: "Tools", path: "/tools" }])]);
+
   return (
     <>
-      <header className="py-12">
+      <JsonLd graph={jsonLd} />
+      <header className="py-12 sm:py-14">
         <Container>
-          <span className="border-line-2 text-muted bg-panel mb-5 inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 font-mono text-[11px] tracking-[0.08em] uppercase">
-            <span
-              className="size-[7px] rounded-full"
-              style={{ background: "var(--warn)" }}
-            />
-            Coming soon
-          </span>
-          <Kicker>Free interactive tools</Kicker>
-          <h1 className="mt-4 text-[clamp(32px,4.8vw,54px)] leading-[1.02] font-medium tracking-[-0.025em]">
-            See what AI says about you —{" "}
+          <Kicker>Free tools</Kicker>
+          <h1 className="mt-4 max-w-[18ch] text-[clamp(34px,5vw,56px)] leading-[1.02] font-medium tracking-[-0.025em]">
+            Find out why AI skips you,{" "}
             <em className="text-accent [font-style:italic]">then fix it.</em>
           </h1>
-          <p className="text-ink-2 mt-4 max-w-[62ch] text-[19px] leading-relaxed">
-            We&rsquo;re building a free toolkit to diagnose, build, and track
-            your AI search visibility. It&rsquo;s launching soon. Want a read on
-            where the engines put you today — before the tools go live? Book a
-            free call and we&rsquo;ll walk through it with you.
+          <p className="text-ink-2 mt-5 max-w-[60ch] text-[19px] leading-relaxed">
+            Free tools, checklists and guides you can use right now. There’s
+            nothing to sign up for, and what you type into a tool isn’t saved or
+            sent to us.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <BookCallButton />
-            <Button href="/contact" variant="ghost">
-              Get early access
+            <Button href="/tools/aeo-audit-checklist" size="lg">
+              Start with the audit checklist →
+            </Button>
+            <Button href="#reviews" variant="ghost" size="lg">
+              Compare paid tools
             </Button>
           </div>
-          <p className="text-muted mt-4 text-[13.5px]">
-            Meanwhile, see{" "}
-            <Link
-              href="/learn/ai-tools-for-small-business"
-              className="text-accent hover:underline"
-            >
-              the AI tools small businesses actually use in 2026
-            </Link>{" "}
-            — and the visibility gap they all share.
-          </p>
         </Container>
       </header>
 
       <Container className="pb-20">
-        {/* flagship preview */}
-        <div className="border-line bg-panel grid overflow-hidden rounded-[20px] border md:grid-cols-[1.05fr_0.95fr]">
-          <div className="flex flex-col justify-center p-9">
-            <span className="text-muted mb-3.5 inline-flex items-center gap-2 font-mono text-[10.5px] tracking-[0.12em] uppercase">
-              <span
-                className="size-[7px] rounded-full"
-                style={{ background: "var(--warn)" }}
-              />
-              Flagship tool · Coming soon
-            </span>
-            <h2 className="text-[30px] leading-tight font-medium">
-              AEO Analyzer
+        {JOBS.map((job) => (
+          <section
+            key={job.id}
+            id={job.id}
+            aria-labelledby={`${job.id}-heading`}
+            className="border-line border-t py-11"
+          >
+            <h2
+              id={`${job.id}-heading`}
+              className="text-[28px] font-medium tracking-tight"
+            >
+              {job.title}
             </h2>
-            <p className="text-ink-2 mt-2.5 mb-5 max-w-[46ch] text-[15px] leading-relaxed">
-              Enter your site and get a 0–100 AI-visibility score — plus exactly
-              how ChatGPT, Perplexity, and Google AI describe and recommend you
-              right now, and the gaps quietly handing customers to competitors.
-              Launching soon.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <BookCallButton size="md" label="Get your score on a call →" />
-              <Button href="/contact" variant="ghost" size="md">
-                Notify me at launch
-              </Button>
-            </div>
-          </div>
-          <div className="bg-bg-2 border-line flex items-center justify-center border-t p-8 md:border-t-0 md:border-l">
-            <div className="border-line bg-panel w-full max-w-[300px] overflow-hidden rounded-xl border">
-              <div className="border-line text-muted flex items-center gap-2 border-b px-3.5 py-2.5 font-mono text-[10.5px]">
-                <span
-                  className="size-[7px] rounded-full"
-                  style={{ background: "var(--accent)" }}
-                />
-                live readout · sample
-              </div>
-              {READOUT.map((r) => (
-                <div
-                  key={r.eng}
-                  className="border-line flex items-center justify-between gap-2.5 border-b px-3.5 py-2.5 text-[13px] last:border-b-0"
-                >
-                  <span className="text-ink-2">{r.eng}</span>
-                  <span
-                    className={`rounded-[5px] px-2 py-0.5 font-mono text-[10.5px] ${r.cls}`}
+            <p className="text-ink-2 mt-1.5 text-[15.5px]">{job.d}</p>
+            <ul className="mt-6 grid gap-4.5 sm:grid-cols-2 lg:grid-cols-3">
+              {job.items.map((item) => (
+                <li key={item.slug}>
+                  <Link
+                    href={`/tools/${item.slug}`}
+                    className="group border-line bg-panel hover:border-accent focus-visible:outline-accent flex h-full flex-col rounded-2xl border p-6 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
+                    style={{ borderTop: `4px solid ${job.color}` }}
                   >
-                    {r.st}
-                  </span>
-                </div>
+                    <span className="text-muted font-mono text-[10.5px] tracking-[0.1em] uppercase">
+                      {item.kind}
+                    </span>
+                    <h3 className="text-ink mt-2 text-[20px] leading-tight font-medium">
+                      {item.t}
+                    </h3>
+                    <p className="text-ink-2 mt-2.5 text-[14.5px] leading-relaxed">
+                      {item.d}
+                    </p>
+                    <span className="text-accent mt-auto pt-5 text-[14.5px] underline-offset-4 group-hover:underline">
+                      {item.cta} →
+                    </span>
+                  </Link>
+                </li>
               ))}
-            </div>
-          </div>
-        </div>
+            </ul>
+          </section>
+        ))}
 
-        {/* toolkit grid */}
-        <section className="mt-14">
-          <div className="mb-6 flex items-baseline justify-between">
-            <h2 className="text-[28px] font-medium tracking-tight">
-              The toolkit
-            </h2>
-            <span className="text-muted font-mono text-[11px] tracking-[0.1em] uppercase">
-              All launching soon
-            </span>
-          </div>
-          <div className="grid gap-4.5 sm:grid-cols-2 lg:grid-cols-3">
-            {TOOLS.map((tool) => (
-              <div
-                key={tool.t}
-                className="border-line bg-panel flex flex-col gap-2.5 rounded-2xl border p-6 opacity-75"
-                style={{ borderTop: `4px solid ${tool.c}` }}
-              >
-                <h3 className="text-[19px] leading-tight font-medium">
-                  {tool.t}
-                </h3>
-                <p className="text-muted flex-1 text-[13.5px] leading-relaxed">
-                  {tool.d}
-                </p>
-                <div className="flex items-center justify-between pt-1">
-                  <span className="text-muted rounded-full bg-[color-mix(in_oklab,var(--muted)_14%,transparent)] px-2.5 py-1 font-mono text-[9.5px] tracking-[0.08em] uppercase">
-                    Coming soon
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="border-line-2 bg-accent-soft mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border px-7 py-5">
-            <div>
-              <span className="text-muted font-mono text-[10.5px] tracking-[0.1em] uppercase">
-                Rather not wait — or not DIY?
-              </span>
-              <h3 className="text-[20px] font-medium">
-                We&rsquo;ll work through it with you.
-              </h3>
-              <p className="text-ink-2 max-w-[60ch] text-[14px]">
-                Our AI consulting starts with your business, then picks the
-                tools and fixes that fit it.
-              </p>
+        <section
+          id="reviews"
+          aria-labelledby="reviews-heading"
+          className="border-line scroll-mt-20 border-t py-11"
+        >
+          <h2
+            id="reviews-heading"
+            className="text-[28px] font-medium tracking-tight"
+          >
+            Thinking about a paid tool?
+          </h2>
+          <p className="text-ink-2 mt-1.5 max-w-[66ch] text-[15.5px] leading-relaxed">
+            Paid trackers check AI answers for you on a schedule. Read these
+            before you buy, and see{" "}
+            <Link
+              href="/learn/ai-tools-for-small-business"
+              className="text-accent underline-offset-4 hover:underline"
+            >
+              which AI tools small businesses use
+            </Link>
+            .
+          </p>
+          <div className="mt-7 grid gap-x-9 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
+            <div className="flex flex-col gap-10">
+              <LinkList title="Where to start" links={byTitle("roundup")} />
+              <LinkList title="More guides" links={byTitle("guide")} />
             </div>
-            <div className="flex flex-wrap gap-3">
-              <BookCallButton size="md" label="Book a call →" />
-              <Button href="/ai-consulting" variant="ghost" size="md">
-                See AI consulting
-              </Button>
-            </div>
+            <LinkList title="Side by side" links={byTitle("comparison")} />
+            <LinkList title="Reviews" links={reviews} />
           </div>
         </section>
+
+        <section
+          id="in-the-works"
+          aria-labelledby="works-heading"
+          className="border-line border-t py-11"
+        >
+          <div className="flex flex-wrap items-end justify-between gap-5">
+            <div>
+              <h2
+                id="works-heading"
+                className="text-[28px] font-medium tracking-tight"
+              >
+                In the works
+              </h2>
+              <p className="text-ink-2 mt-1.5 max-w-[60ch] text-[15.5px] leading-relaxed">
+                These aren’t ready yet. Tell us which one you want and we’ll let
+                you know when it launches.
+              </p>
+            </div>
+            <Button href="/contact" variant="ghost" size="md">
+              Get notified
+            </Button>
+          </div>
+          <ul className="mt-6 grid gap-x-9 sm:grid-cols-2 lg:grid-cols-3">
+            {IN_THE_WORKS.map((tool) => (
+              <li key={tool.t} className="border-line border-t py-3.5">
+                <span className="text-ink text-[15px] font-medium">
+                  {tool.t}
+                </span>
+                <span className="text-ink-2 mt-0.5 block text-[13.5px] leading-relaxed">
+                  {tool.d}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <div className="border-line-2 bg-accent-soft flex flex-wrap items-center justify-between gap-5 rounded-2xl border px-7 py-6">
+          <div>
+            <h2 className="text-[21px] font-medium">
+              Rather have someone do this with you?
+            </h2>
+            <p className="text-ink-2 mt-1 max-w-[60ch] text-[14.5px] leading-relaxed">
+              Book a free call. We’ll look at how AI describes your business
+              today and tell you what we’d fix first.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <BookCallButton size="md" />
+            <Button href="/ai-consulting" variant="ghost" size="md">
+              See AI consulting
+            </Button>
+          </div>
+        </div>
       </Container>
     </>
   );
