@@ -6,12 +6,18 @@ category: research-data
 prediction: false
 author: burke-atkerson
 published: 2026-06-30
-updated: 2026-06-30
+updated: 2026-12-26
 sources:
   - label: "SparkToro — In 2026, less than one third of Google searches send a click"
     url: https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/
   - label: "Search Engine Land — Google zero-click searches reach 68% in early 2026"
     url: https://searchengineland.com/google-zero-click-searches-2026-study-479717
+  - label: "Siege Media — Google AI CTR by industry and page type, 143-site study (Dec 3, 2026)"
+    url: https://www.siegemedia.com/research/google-ai-ctr
+  - label: "Ahrefs — AI Overviews cut CTR in France, 3-month update (Nov 26, 2026)"
+    url: https://ahrefs.com/blog/ai-overviews-ctr-france/
+  - label: "Pew Research Center — Americans increasingly come across AI summaries in search results (Dec 7, 2026)"
+    url: https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/
 faqs:
   - q: What percentage of Google searches result in a click in 2026?
     a: Fewer than one in three. SparkToro (2026) reports that less than a third of Google searches still send a click, and Similarweb puts the zero-click rate near 69%. When an AI Overview appears, users click a result only about 8% of the time, versus roughly 15% when no AI summary shows.
@@ -80,4 +86,38 @@ under the real question, and make sure it is
 For the full picture on the traffic shift, see
 [why AEO is losing traffic to AI Overviews](/learn/aeo-losing-traffic-to-ai-overviews).
 
-The first studies of Google's new AI click data are in: AI features drove about 14% of a typical site's Google clicks in late 2026. See [what the first AI click data says](/news/google-ai-click-data-first-studies) and our sourced [local AI search statistics](/learn/local-ai-search-statistics).
+## What did Google's own AI click data show in December 2026?
+
+The figures above, from early and mid-2026, were estimates from clickstream
+panels. In December, Google started reporting clicks from AI Overviews and AI Mode
+directly in Search Console, and the first studies of that data agree on the
+direction: regular clicks keep falling, while AI features hold steady and send a
+real but smaller share.
+
+<ComparisonTable
+  rowHeaders
+  caption="What the first studies of Google's AI click data found (late 2026)"
+  columns={["Study", "Finding", "Sample"]}
+  rows={[
+    ["Siege Media (Dec 3)", "AI features earned 13.6% of the median site's Google clicks, Sep–Nov 2026; median CTR 1.07% for AI features vs 1.46% for other results", "143 client and partner sites, not local businesses"],
+    ["Siege Media (Dec 3)", "In Sep–Nov, regular web search clicks fell 14% against the three months before while AI clicks held steady (+1%); for Aug–Nov, the median site's Google clicks were down 28% year over year", "Same 143 sites"],
+    ["Ahrefs (Nov 26)", "Keywords that gained an AI Overview lost 22.4% of their CTR after AI Overviews launched in France on July 22, 2026", "Tracked French desktop keywords"],
+    ["Pew Research Center (Dec 7)", "59% of US adults see AI summaries in search often or extremely often, up from 45% in 2025", "Survey of US adults, August 2026"],
+  ]}
+/>
+
+Sources: [Siege Media](https://www.siegemedia.com/research/google-ai-ctr);
+[Ahrefs](https://ahrefs.com/blog/ai-overviews-ctr-france/);
+[Pew Research Center](https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/).
+Siege Media sells generative engine optimization services, and none of these
+samples is made up of local businesses, so treat them as direction, not a
+benchmark for your site.
+
+The takeaway is consistent with the rest of this page. Being cited in an AI
+feature is worth most of a regular click, while being absent costs more each month
+as regular clicks shrink. To see your own numbers, use
+[the new Search Console and GA4 AI reports](/learn/search-console-ai-overviews-ai-mode-report),
+and for the full set of December studies, read
+[what the first AI click data says](/news/google-ai-click-data-first-studies). Our
+sourced [local AI search statistics](/learn/local-ai-search-statistics) collect the
+figures most relevant to small businesses.

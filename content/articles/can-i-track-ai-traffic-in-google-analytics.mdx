@@ -7,9 +7,11 @@ topics:
   - answer-engines
 author: burke-atkerson
 published: 2026-06-10
-updated: 2026-06-10
+updated: 2026-12-26
 schemaType: Article
 faqs:
+  - q: Can Google Analytics show traffic from AI Overviews and AI Mode?
+    a: "Yes, since December 10, 2026. GA4's Generative AI pages report shows impressions, clicks and click-through rate for each page in Google's AI Overviews and AI Mode, by country and device. It needs a linked Search Console property, and it reports Search data rather than what visitors did on your site."
   - q: Can I track AI traffic in Google Analytics?
     a: Partially. You can see referral visits from AI engines by filtering for their referrer domains (like the ChatGPT, Perplexity, and Google AI sources), but analytics undercounts AI's impact — many answers cite you without sending a click, and some referrers are misattributed or hidden. It captures the visits, not the citations behind them.
   - q: How do I see AI referral traffic in GA4?
@@ -74,7 +76,33 @@ tracking for the [citation share](/learn/share-of-voice-ai-search) you don't. To
 they give the full picture the [Adaptability pillar](/pillars/adaptability) needs;
 analytics alone would tell you AEO is barely working when it may be working well.
 
-Google added AI Overview and AI Mode clicks to Search Console on December 1, 2026, and a Generative AI pages report to Google Analytics on December 10. See [how to see if Google's AI is sending you customers](/learn/search-console-ai-overviews-ai-mode-report).
+## What changed in Google Analytics in December 2026?
+
+Google's own AI features became visible. Until late 2026, clicks from AI Overviews
+and AI Mode were mixed into ordinary Google organic traffic. Two changes help:
+
+<Steps
+  items={[
+    { title: "Generative AI pages report (Dec 10, 2026)", body: "Link Search Console to GA4 and you get impressions, clicks and CTR for each page in AI Overviews and AI Mode, by country and device." },
+    { title: "googsrc=ai-uk parameter", body: "For UK users, Google adds googsrc=ai-uk to organic links clicked in its AI features. Filter landing pages on it, and make sure redirects don't strip it. It covers UK traffic only." },
+  ]}
+/>
+
+Sources: [Google Analytics Help](https://support.google.com/analytics/answer/9164320?hl=en);
+[Google Search Central](https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic).
+
+ChatGPT moved the other way. From October 9, 2026, ChatGPT was reported to open
+many links without a referrer and, until around October 15, without its
+`utm_source=chatgpt.com` tag, so some ChatGPT visits can show up as direct
+traffic. The full setup, including how to spot those visits, is in
+[how to track AI search traffic in GA4](/learn/track-ai-search-traffic-in-ga4), and
+the Search Console side is in
+[how to see if Google's AI is sending you customers](/learn/search-console-ai-overviews-ai-mode-report).
+
+## Where should I go next?
+
+Build the prompt set in [how to track AI citations](/learn/how-to-track-ai-citations),
+then decide what to report with [what AEO metrics to track](/learn/what-aeo-metrics-to-track).
 
 <RelatedQuestions
   items={[

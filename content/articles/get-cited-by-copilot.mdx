@@ -7,7 +7,7 @@ topics:
   - aeo-fundamentals
 author: burke-atkerson
 published: 2026-02-02
-updated: 2026-02-26
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: How do I get cited by Microsoft Copilot?
@@ -44,6 +44,8 @@ ChatGPT's search, so this is some of the highest-leverage work in AEO.
     "The same Bing work also feeds ChatGPT's search — leverage across two surfaces.",
     "Don't assume Google visibility carries over — Bing is a separate index.",
     "Foundations still apply: answer-first, evidenced, authoritative, fresh.",
+    "Bing Webmaster Tools' AI Performance report shows your Copilot and Bing AI citations, but not clicks.",
+    "From February 1, 2027, Bing honors separate AI Training and AI Grounding settings. Leave grounding on.",
   ]}
 />
 
@@ -68,6 +70,7 @@ afterthought. The steps are concrete:
     { title: "Confirm BingBot can read you", body: "Allow BingBot in robots.txt and make sure your content is in the server-rendered HTML (most crawlers don't run JavaScript)." },
     { title: "Earn Bing relevance and authority", body: "Bing weighs on-page relevance and authority signals; genuine off-site mentions and links help here as in any index." },
     { title: "Write answer-first passages", body: "Lead each section with a complete, ~120–180-word answer Copilot can lift cleanly." },
+    { title: "Ping IndexNow when pages change", body: "IndexNow tells Bing and other participating engines when you add, update or remove a page. Microsoft says it helps AI systems reference the current version of a page. Many CMS and CDN plugins support it." },
   ]}
 />
 
@@ -98,7 +101,26 @@ is a big reason why.
 
 ## How do you confirm you're cited by Copilot?
 
-Confirm it by checking both layers — your Bing index presence (the cause) and your
+Start with Microsoft's own data. Since February 10, 2026, Bing Webmaster Tools has
+an **AI Performance** report, in public preview, that "shows how publisher content
+appears across Microsoft Copilot, AI-generated summaries in Bing, and select
+partner integrations." It reports total citations, the average number of your
+pages cited per day, a sample of the "grounding queries" the AI used to find
+your content, and citations per URL over time
+([Bing Webmaster Blog](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)).
+In June 2026 Microsoft began adding intents, topics, citation share and a compare
+view ([Bing Blog](https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare)).
+
+<Callout variant="warning" title="Citations, not clicks">
+  <p>
+    The AI Performance report counts how often you are cited. It does not show
+    how many people clicked through or what they did next. Pair it with your
+    analytics, as described in{" "}
+    <a href="/learn/track-ai-search-traffic-in-ga4">tracking AI traffic in GA4</a>.
+  </p>
+</Callout>
+
+Then check both layers yourself: your Bing index presence (the cause) and your
 Copilot citations (the effect):
 
 <Steps
@@ -143,7 +165,37 @@ indexing in Bing — on top of the universal [extractability](/pillars/extractab
 shared Bing substrate with ChatGPT makes it a high-leverage target; measure it with
 [per-engine share of voice](/learn/per-engine-vs-blended-measurement).
 
-Microsoft is separating AI training from AI answers in Bing: from February 1, 2027 you can opt out of training while staying eligible for Copilot citations. See [Bing's new AI training and grounding controls](/news/bing-ai-grounding-preferences).
+## What changed in Bing's AI answers in late 2026?
+
+Three changes matter for a business owner:
+
+<ComparisonTable
+  rowHeaders
+  caption="Bing and Copilot changes, late 2026"
+  columns={["Change", "What it means for you"]}
+  rows={[
+    ["AI Training and AI Grounding controls (announced Oct 30, 2026; honored from Feb 1, 2027)", "You can opt out of model training while staying eligible for Copilot and Bing AI answers. Grounding is allowed by default; leave it on if you want citations."],
+    ["Ads next to Bing AI Overviews in all markets except China (Nov 19, 2026)", "Microsoft Advertising campaigns, including Performance Max and AI Max, can now show next to AI answers on Bing. No separate setup is needed."],
+    ["AI Performance report in Bing Webmaster Tools (public preview since Feb 2026)", "Your first official view of Copilot and Bing AI citations, by page and grounding query."],
+  ]}
+/>
+
+The grounding controls replace NoArchive and NoCache for AI use; sites relying on
+those old tags have until March 1, 2027 to switch. Details are in
+[Bing's new AI training and grounding controls](/news/bing-ai-grounding-preferences).
+The ads change means paid and earned now share the same Bing answer, as covered
+in [ads in AI answers](/learn/ads-in-ai-answers)
+([Microsoft Advertising](https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november)).
+For local businesses, Bing matters beyond Copilot: BrightLocal found ChatGPT leans
+on Bing and Yelp for local recommendations, covered in
+[how to get ChatGPT to recommend your local business](/learn/chatgpt-local-recommendations).
+
+## Where should I go next?
+
+Check your Bing crawler settings with
+[which AI crawlers to allow](/learn/which-ai-crawlers-to-allow), then measure
+Copilot alongside the other engines with
+[how to track AI citations](/learn/how-to-track-ai-citations).
 
 <RelatedQuestions
   items={[

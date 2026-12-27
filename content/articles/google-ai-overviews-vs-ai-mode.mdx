@@ -6,13 +6,13 @@ topics:
   - answer-engines
 author: burke-atkerson
 published: 2026-07-12
-updated: 2026-07-12
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: What is the difference between Google AI Overviews and AI Mode?
     a: AI Overviews is an AI-generated snippet that sits at the top of the normal Google results page, above the blue links. AI Mode is a separate, full conversational search product with its own interface. Overviews augments a search; AI Mode replaces it with a chat-style experience.
   - q: How many people use AI Overviews versus AI Mode?
-    a: At Google I/O 2026, Google reported AI Overviews reaching around 2.5 billion users and AI Mode around 1 billion users, with Gemini 3.5 Flash as the default model in AI Mode. Google has been steering more users toward AI Mode over time.
+    a: "At Google I/O 2026, Google reported AI Overviews reaching around 2.5 billion users and AI Mode around 1 billion. Usage has kept climbing: Similarweb data analyzed by Nectiv showed AI Mode usage up 478% in the year to October 2026, with about 56% of AI Mode sessions starting from the link inside an AI Overview. Pew found 59% of US adults see AI summaries in search often or extremely often."
   - q: How do I show up in AI Overviews and AI Mode?
     a: For AI Overviews, strong classic SEO plus answer-first structure works, because it draws from Google's ranking index. AI Mode is more conversational and follow-up driven, so it rewards content that directly answers specific, longer questions and supports multi-step research.
 ---
@@ -27,7 +27,7 @@ approach.
     <a href="/glossary/google-ai-overviews">AI Overviews</a> is an AI snippet at the
     top of the <strong>normal results page</strong> (~2.5B users).
     <a href="/glossary/google-ai-mode">AI Mode</a> is a <strong>separate
-    conversational search product</strong> (~1B users, Gemini 3.5 Flash default) that
+    conversational search product</strong> (~1B users and Gemini 3.5 Flash as default at Google I/O 2026) that
     Google is steering people into. Same index underneath, different surfaces to win.
   </p>
 </Callout>
@@ -35,7 +35,7 @@ approach.
 <KeyTakeaways
   items={[
     "AI Overviews = an AI snippet above the blue links on the normal results page (~2.5B users).",
-    "AI Mode = a separate, full conversational search product (~1B users, Gemini 3.5 Flash default).",
+    "AI Mode = a separate, full conversational search product (~1B users at Google I/O 2026).",
     "Overviews triggers on a normal query; AI Mode is a chat-style, follow-up-driven session.",
     "Both draw on Google's index — win Overviews with SEO + answer-first, win AI Mode with deep, conversational answers.",
   ]}
@@ -43,7 +43,7 @@ approach.
 
 <VersusSplit
   left={{ title: "AI Overviews", items: ["An AI snippet on the normal results page", "Triggers automatically on many queries", "Short synthesis above the blue links", "Cites a few linked sources beside it", "~2.5B users"] }}
-  right={{ title: "AI Mode", items: ["A separate conversational search product", "You enter it deliberately, then chat", "Multi-turn, follow-up-driven answers", "Cites sources within the conversation", "~1B users, Gemini 3.5 Flash default"] }}
+  right={{ title: "AI Mode", items: ["A separate conversational search product", "You enter it deliberately, then chat", "Multi-turn, follow-up-driven answers", "Cites sources within the conversation", "~1B users at I/O 2026"] }}
   caption="Two Google surfaces people confuse — Overviews augments a normal search, AI Mode replaces it with a conversational session. Figures from Google I/O 2026."
 />
 
@@ -73,14 +73,69 @@ depth — content that directly answers specific, longer questions and supports
 multi-step research, since users ask follow-ups. Both reward being the clearest,
 most extractable answer; AI Mode just asks you to answer more of the conversation.
 
+Google's own guidance is that neither needs special files or markup. Its AI
+optimization guide says you don't need llms.txt or other "AI text files" because
+Google Search doesn't use them, and that "structured data isn't required for
+generative AI search, and there's no special schema.org markup you need to add"
+([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)).
+
 ## Where is Google steering users?
 
-Toward AI Mode. Google has been expanding and defaulting more people into the
-conversational experience, which is why its user base has climbed so quickly. That
-makes AI Mode worth optimizing for now, even though Overviews still reaches more
-people. See [Google AI Mode reaching 1 billion users](/news/google-ai-mode-1-billion-users)
+Toward AI Mode, and increasingly *through* AI Overviews. Similarweb data analyzed
+by Nectiv showed AI Mode usage up **478%** in the year to October 2026, and up 116%
+between August and October alone. About **56%** of AI Mode usage now starts from
+the link inside an AI Overview, up from 25% in January 2026, and about 91% of AI
+Mode users did not go straight back to the regular results afterward
+([Nectiv](https://nectivdigital.com/blog/new-data-ai-mode-usage-up-478-ai-overviews-are-the-main-entry-point)).
+In other words, the Overview is becoming the doorway into the conversation.
+
+People notice. In an August 2026 survey, Pew found **59% of US adults** come across
+AI summaries in search often or extremely often, up from 45% in 2025, and 58% of
+those who see them have at least some trust in them
+([Pew Research Center](https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/)).
+See [Google AI Mode reaching 1 billion users](/news/google-ai-mode-1-billion-users)
 and [why AI gives different answers](/learn/why-ai-gives-different-answers) for the
 bigger picture.
+
+## What changed in AI Overviews and AI Mode in late 2026?
+
+The two surfaces are converging. Most of Google's recent changes apply to both:
+
+<ComparisonTable
+  rowHeaders
+  caption="Late-2026 changes to Google's AI surfaces"
+  columns={["Change", "AI Overviews", "AI Mode", "Why it matters"]}
+  rows={[
+    ["Clicks and CTR in Search Console (Dec 1) and a Generative AI pages report in GA4 (Dec 10)", "Yes", "Yes", "You can finally see AI clicks per page"],
+    ["Aggregator and supplier units (Dec 2026)", "Yes", "Yes", "Marketplaces and suppliers can appear inside AI answers"],
+    ["Ecosystem carousel (Dec 3)", "No", "Yes", "Another non-website unit competing for attention"],
+    ["Favorites badge for sites a user has favorited", "Yes", "Yes", "Your content is 'more likely to appear as a supporting link' for those users"],
+    ["Connected Apps such as Angi and Thumbtack (US)", "No", "Yes", "Home-service requests can route through marketplaces"],
+    ["Ads labeled Sponsored", "Yes", "Yes", "Paid placements inside the answer; Google says they don't influence it"],
+    ["Gemini Helium for AI Pro and Ultra subscribers (Dec 18)", "No", "Yes", "A newer model for paying users"],
+  ]}
+/>
+
+Sources: [Search Central updates](https://developers.google.com/search/updates);
+[Google Analytics](https://support.google.com/analytics/answer/9164320?hl=en);
+[Favorites docs](https://developers.google.com/search/docs/appearance/favorites);
+[Connected Apps](https://support.google.com/websearch/answer/17265703?hl=en);
+[Google Ads Help](https://support.google.com/google-ads/answer/18826097?hl=en);
+[Google on Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/).
+
+For a local business the practical takeaways are to check your numbers in the
+[new Search Console and GA4 reports](/learn/search-console-ai-overviews-ai-mode-report),
+add a [Google Favorites button](/learn/google-favorites-button) if you have
+returning visitors, and, in home services, read
+[how AI Mode routes jobs through Angi and Thumbtack](/news/google-ai-mode-angi-thumbtack).
+
+## Where should I go next?
+
+For tactics on each surface, read
+[how to show up in Google AI Mode](/learn/show-up-in-google-ai-mode) and
+[how to show up in Google AI Overviews](/learn/show-up-in-google-ai-overviews).
+For what the first click data says, see
+[Google finally showed AI clicks](/news/google-ai-click-data-first-studies).
 
 <RelatedQuestions
   items={[

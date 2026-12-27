@@ -1,13 +1,13 @@
 ---
 title: "How to Track AI Search Traffic and ChatGPT Referrals in GA4"
 slug: track-ai-search-traffic-in-ga4
-summary: GA4 does not separate AI traffic for you — you build it, by matching the referrer hostnames the engines send (chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com, claude.ai) in an exploration or a custom channel group. Here is the setup, and why the number will always be too low.
+summary: GA4 does not separate AI chatbot traffic for you; you build it by matching the sources the engines send (chatgpt.com, perplexity.ai, gemini.google.com and others). For Google's AI Overviews and AI Mode, GA4 added a Generative AI pages report in December 2026. Here is the setup, and why the number runs low.
 topics:
   - analytics-measurement
   - aeo-fundamentals
 author: burke-atkerson
 published: 2026-07-21
-updated: 2026-07-21
+updated: 2026-12-26
 schemaType: Article
 faqs:
   - q: How do I track ChatGPT referrals in GA4?
@@ -59,10 +59,12 @@ referral traffic.
   ]}
 />
 
-Two notes before you build anything. First, Google's AI Overviews sit inside
-Google Search itself, so clicks from them do not arrive as a distinct AI
-referrer — they blend into your ordinary Google organic traffic, which is one
-reason AI Overview impact is so hard to isolate. Second, these are the hostnames
+Two notes before you build anything. First, Google's AI Overviews and AI Mode
+sit inside Google Search itself, so clicks from them do not arrive as a distinct
+AI referrer; they blend into your ordinary Google organic traffic. Since
+December 2026 you can see them another way, through GA4's Generative AI pages
+report, covered [below](#how-do-i-see-google-ai-overviews-and-ai-mode-in-ga4).
+Second, these are the hostnames
 worth matching today; treat the list as something you revisit rather than set
 once, because engines add and rename surfaces regularly. The behavior of the
 visitors themselves — small in number, unusually high in intent — is covered in
@@ -143,12 +145,13 @@ will never receive anything.
     A single &quot;AI Search&quot; number will be dominated by one engine and will
     hide everything else.{" "}
     <a href="/learn/which-ai-engines-send-most-traffic">
-      SearchEngineLand&apos;s referral data
+      Statcounter&apos;s referral data
     </a>{" "}
-    puts ChatGPT at roughly <strong>87–92%</strong> of all AI referral sessions,
-    with Perplexity near <strong>2.8%</strong> — so a blended total is effectively
-    a ChatGPT chart. Keep Session source as a breakdown dimension so you can see
-    the smaller engines moving.
+    put ChatGPT at about <strong>80%</strong> of AI chatbot referrals through
+    September 2026, with Gemini near <strong>11%</strong> and Perplexity near{" "}
+    <strong>6%</strong>, so a blended total is mostly a ChatGPT chart. Keep
+    Session source as a breakdown dimension so you can see the smaller engines
+    moving.
   </p>
 </Callout>
 
@@ -165,6 +168,56 @@ report on it — the sooner it exists, the sooner you have a comparable baseline
 And keep the regex in a document somewhere with a date on it. When a new engine
 launches or an existing one changes its surface domain, the only thing standing
 between you and a silently broken report is remembering where the pattern lives.
+
+## How do I see Google AI Overviews and AI Mode in GA4?
+
+Use the **Generative AI pages report**, which Google added to Analytics on
+**December 10, 2026**. It shows impressions, clicks and click-through rate for
+each of your pages in AI Overviews and AI Mode, and you can break it down by
+country and device. The data comes from Search Console, so you must link your
+Search Console property to Google Analytics first
+([Google Analytics Help](https://support.google.com/analytics/answer/9164320?hl=en)).
+Google describes it as performance "in generative AI features in Google Search
+(AI Overviews and AI Mode)."
+
+Two other Google signals help:
+
+<ComparisonTable
+  rowHeaders
+  caption="Ways to see Google's AI features in your data (December 2026)"
+  columns={["Where", "What it shows", "Limits"]}
+  rows={[
+    ["GA4 Generative AI pages report (Dec 10, 2026)", "Impressions, clicks and CTR per page in AI Overviews and AI Mode, by country and device", "Needs a linked Search Console property; Search data, not on-site behavior"],
+    ["Search Console generative AI reports (Dec 1, 2026)", "AI clicks and CTR, plus AI query groups in the Insights report", "Search-side only; see our Search Console guide"],
+    ["googsrc=ai-uk URL parameter", "Landing pages reached from AI Overviews, AI Mode or Discover AI features by UK users", "UK users and organic links only; redirects can strip it"],
+  ]}
+/>
+
+For UK visitors, Google adds `googsrc=ai-uk` to organic links clicked in its
+generative AI features. Google suggests a filter, segment or custom dimension
+that checks the landing page URL for that parameter, and warns that it covers
+"only part" of your AI traffic because it applies only to UK users
+([Google Search Central](https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic)).
+The step-by-step Search Console walkthrough is in
+[how to see if Google's AI is sending you customers](/learn/search-console-ai-overviews-ai-mode-report).
+
+## What changed for ChatGPT tracking in October 2026?
+
+ChatGPT clicks became harder to see. Search Engine Roundtable reported that from
+October 9, 2026, ChatGPT opened many links without passing a referrer and
+without its `utm_source=chatgpt.com` tag, so analytics filed those visits as
+direct traffic. The tag reportedly returned around October 15
+([Search Engine Roundtable](https://www.seroundtable.com/utm-parameters-missing-chatgpt-42299.html)).
+
+In GA4 that means two things. Your Session source filter still catches visits
+that carry the tag, because GA4 records the tag as the source `chatgpt.com`. But
+visits with neither tag nor referrer land in Direct, and nothing in GA4 can move
+them back. If direct sessions to deep service or product pages jumped in October
+while ChatGPT sessions fell, the difference is probably ChatGPT. Referral-share
+datasets were hit too: ChatGPT's share in Statcounter's data fell from about 80%
+in September to about 5% in November, which is why we read recent per-engine
+figures with caution in
+[which AI engines send the most traffic](/learn/which-ai-engines-send-most-traffic).
 
 ## Why is the number structurally undercounted?
 
@@ -191,7 +244,8 @@ that users clicked a link just 8% of the time when an AI summary was present,
 versus 15% without — so the click itself is rarer than it used to be. Some
 surfaces pass no referrer at all, or pass one that gets misattributed, so a share
 of the clicks that *do* happen never reach your AI channel. And AI Overview
-clicks, as noted above, are indistinguishable from ordinary Google organic. The
+clicks, as noted above, are indistinguishable from ordinary Google organic in
+your channel reports. The
 underlying dynamic has its own entry:
 [zero-click search](/glossary/zero-click-search).
 
@@ -276,5 +330,3 @@ for the engine-by-engine map, or
 plain-English sequence that gets you cited in the first place. Measurement is
 worth building early — but it only ever tells you the truth about the work, and
 never does the work for you.
-
-Google added AI Overview and AI Mode clicks to Search Console on December 1, 2026, and a Generative AI pages report to Google Analytics on December 10. See [how to see if Google's AI is sending you customers](/learn/search-console-ai-overviews-ai-mode-report).
