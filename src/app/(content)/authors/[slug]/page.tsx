@@ -11,6 +11,9 @@ import { topicLabel } from "@/lib/taxonomy";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbNode, graph, personNode } from "@/lib/structured-data";
 
+// Unknown slugs get the prebuilt 404 (see app/not-found.tsx).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllAuthors().map((author) => ({ slug: author.slug }));
 }

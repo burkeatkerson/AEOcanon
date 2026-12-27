@@ -16,6 +16,9 @@ import {
   personNode,
 } from "@/lib/structured-data";
 
+// Unknown slugs get the prebuilt 404 (see app/not-found.tsx).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllNews().map((post) => ({ slug: post.slug }));
 }

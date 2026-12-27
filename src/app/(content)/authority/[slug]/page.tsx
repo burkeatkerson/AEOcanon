@@ -15,6 +15,9 @@ import {
   researchArticleNode,
 } from "@/lib/structured-data";
 
+// Unknown slugs get the prebuilt 404 (see app/not-found.tsx).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllPlaybooks().map((p) => ({ slug: p.slug }));
 }

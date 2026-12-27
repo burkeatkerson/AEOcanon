@@ -32,6 +32,9 @@ const CORE_GUIDES = [
   "how-to-measure-local-aeo",
 ];
 
+// Unknown slugs get the prebuilt 404 (see app/not-found.tsx).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllVerticals().map((vertical) => ({ slug: vertical.slug }));
 }

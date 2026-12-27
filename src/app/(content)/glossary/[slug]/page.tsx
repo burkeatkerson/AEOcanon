@@ -25,6 +25,9 @@ const PILLAR_TITLES = new Map(
   PILLARS.map((p) => [p.title.toLowerCase(), p.title]),
 );
 
+// Unknown slugs get the prebuilt 404 (see app/not-found.tsx).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllGlossary().map((t) => ({ slug: t.slug }));
 }

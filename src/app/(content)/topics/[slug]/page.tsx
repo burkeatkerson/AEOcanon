@@ -13,6 +13,9 @@ import { topicLabel, topicDescription } from "@/lib/taxonomy";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbNode, graph, topicPageNodes } from "@/lib/structured-data";
 
+// Unknown slugs get the prebuilt 404 (see app/not-found.tsx).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getUsedTopics().map((topic) => ({ slug: topic.slug }));
 }

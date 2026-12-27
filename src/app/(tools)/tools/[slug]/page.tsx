@@ -19,6 +19,9 @@ import {
   reviewNode,
 } from "@/lib/structured-data";
 
+// Unknown slugs get the prebuilt 404 (see app/not-found.tsx).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllTools().map((t) => ({ slug: t.slug }));
 }

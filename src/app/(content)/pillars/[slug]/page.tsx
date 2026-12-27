@@ -21,6 +21,9 @@ function canonFor(slug: string) {
   return PILLARS.find((p) => p.title.toLowerCase() === slug);
 }
 
+// Unknown slugs get the prebuilt 404 (see app/not-found.tsx).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllPillars().map((p) => ({ slug: p.slug }));
 }
