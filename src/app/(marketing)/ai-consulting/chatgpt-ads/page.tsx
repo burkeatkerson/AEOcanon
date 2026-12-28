@@ -17,6 +17,7 @@ import {
 
 const PATH = "/ai-consulting/chatgpt-ads";
 const GUIDE = "/learn/how-to-run-chatgpt-ads";
+const COMPARISON = "/learn/google-ads-vs-bing-ads-vs-chatgpt-ads";
 
 const DESCRIPTION =
   "ChatGPT ads, managed for your small business. We set up, write, run, and adjust your ads for $495 a month plus ad spend. Starts with a free consultation.";
@@ -323,6 +324,13 @@ export default function ChatGptAdsPage() {
             className="text-accent underline-offset-4 hover:underline"
           >
             See the numbers
+          </Link>{" "}
+          or{" "}
+          <Link
+            href={COMPARISON}
+            className="text-accent underline-offset-4 hover:underline"
+          >
+            compare ChatGPT with Google and Bing ads
           </Link>
           .
         </p>
