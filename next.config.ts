@@ -33,6 +33,16 @@ const nextConfig: NextConfig = {
   // The "Learning Paths" surface was renamed to "Courses" (public label).
   // Permanently redirect the old URLs so existing links and indexed pages
   // continue to resolve.
+  // Course slide decks and downloadable templates are used from other pages.
+  // They have little text of their own, so keep them out of search results.
+  async headers() {
+    const noindex = [{ key: "X-Robots-Tag", value: "noindex" }];
+    return [
+      { source: "/:file(.*-preview\\.html)", headers: noindex },
+      { source: "/:file(aeo-.*\\.(?:md|csv))", headers: noindex },
+    ];
+  },
+
   async redirects() {
     return [
       ...consolidatedArticles,

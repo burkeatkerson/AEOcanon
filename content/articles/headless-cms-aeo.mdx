@@ -5,7 +5,7 @@ summary: Yes, headless and API-first sites can get cited, but only if they rende
 topics:
   - technical-seo
 author: burke-atkerson
-published: 2026-06-25
+published: 2026-06-30
 updated: 2026-12-27
 schemaType: Article
 faqs:
@@ -20,8 +20,6 @@ faqs:
 ---
 
 **Modern decoupled architectures can absolutely get cited, but only when they deliver the answer in server-rendered HTML.** Headless CMS, JAMstack, and API-first stacks are neutral. The risk is a purely client-rendered single-page app that looks flawless in a browser yet returns an empty shell to crawlers that do not run JavaScript. Google can render JavaScript, though it does so in [a separate step after crawling](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics); Vercel's analysis of AI crawler traffic found that [ChatGPT's and Claude's crawlers fetch JavaScript files but don't execute them](https://vercel.com/blog/the-rise-of-the-ai-crawler).
-
-<Callout variant="key" title="Quick answer"><p>AI crawlers want complete HTML in the initial server response. Most do not reliably execute JavaScript, so a client-rendered SPA can be invisible even when it renders perfectly in a browser. Headless and API-first sites are fine as long as they render answer text server-side via SSR, SSG, or prerendering.</p></Callout>
 
 <KeyTakeaways items={[
   "Headless CMS choice is neutral; the rendering strategy of your front end is what decides AI visibility.",

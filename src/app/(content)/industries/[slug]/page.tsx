@@ -48,7 +48,8 @@ export async function generateMetadata({
   const vertical = getVertical(slug);
   if (!vertical) return {};
   return buildMetadata({
-    title: vertical.title,
+    // The H1 stays as written; the search title adds the words owners use.
+    title: `${vertical.title}: Get Found on Google and AI`,
     description: vertical.description ?? vertical.summary,
     path: vertical.url,
   });
@@ -224,6 +225,17 @@ export default async function IndustryPage({
           </h1>
           <p className="text-ink-2 mt-4 font-serif text-[20px] leading-normal">
             {vertical.summary}
+          </p>
+          <p className="text-muted mt-3 text-[15px] leading-relaxed">
+            Most of this work helps you on Google too, because its AI answers
+            draw on the same search results. Here&apos;s{" "}
+            <Link
+              href="/learn/how-aeo-and-seo-work-together"
+              className="text-accent underline underline-offset-4"
+            >
+              how SEO and AEO work together
+            </Link>
+            .
           </p>
         </div>
         <div className="border-line flex gap-6 rounded-2xl border px-6 py-4">

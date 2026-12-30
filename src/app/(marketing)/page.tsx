@@ -15,11 +15,13 @@ import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   ...buildMetadata({
-    title: `${siteConfig.name} — Get found by the AI your customers ask`,
+    title: `Get Found on Google and Recommended by AI — ${siteConfig.name}`,
     description: siteConfig.description,
     path: "/",
   }),
-  title: { absolute: `${siteConfig.name} — Become the Answer AI Recommends` },
+  title: {
+    absolute: `Get Found on Google and Recommended by AI — ${siteConfig.name}`,
+  },
 };
 
 const ENGINES = [

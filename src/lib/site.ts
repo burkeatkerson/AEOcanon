@@ -16,7 +16,7 @@ export const siteConfig = {
   url: SITE_URL,
   /** Answer-first one-liner used as the default meta description. */
   description:
-    "Practical, answer-first guidance on Answer Engine Optimization (AEO) and SEO — a continuously expanding library for marketers and operators.",
+    "AEO Canon helps small businesses get found on Google and recommended by ChatGPT, Gemini and other AI assistants. Free guides, tools and AI consulting.",
   locale: "en_US",
   twitter: "@aeocanon",
   /**

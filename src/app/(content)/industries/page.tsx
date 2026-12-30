@@ -7,9 +7,9 @@ import { getAllVerticals, getArticlesByVertical } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Industries — AEO content libraries by trade",
+  title: "Industry Guides: Get Found on Google and AI",
   description:
-    "The Canon, spoken in your trade's language. A self-contained AEO library for each industry — guides, teardowns, query maps, and templates tuned to how your customers actually ask.",
+    "Pick your trade for a practical guide to getting found on Google and recommended by AI, from roofers and plumbers to restaurants, salons and gyms.",
   path: "/industries",
 });
 

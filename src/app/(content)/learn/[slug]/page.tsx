@@ -147,9 +147,11 @@ export default async function ArticlePage({
             <h1 className="mt-4 max-w-[20ch] text-[clamp(30px,4.4vw,46px)] leading-[1.06] font-medium tracking-[-0.02em]">
               {article.title}
             </h1>
-            <p className="text-ink-2 mt-4 max-w-[58ch] font-serif text-[20px] leading-normal">
-              {article.summary}
-            </p>
+            {article.introRepeatsSummary ? null : (
+              <p className="text-ink-2 mt-4 max-w-[58ch] font-serif text-[20px] leading-normal">
+                {article.summary}
+              </p>
+            )}
             <div className="border-line text-muted mt-6 flex flex-wrap items-center gap-4 border-t pt-5 font-mono text-[11.5px]">
               {author ? (
                 <span className="flex items-center gap-2.5">

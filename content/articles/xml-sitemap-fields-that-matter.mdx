@@ -5,7 +5,7 @@ summary: In an XML sitemap only a few fields carry weight — loc is essential, 
 topics:
   - technical-seo
 author: burke-atkerson
-published: 2026-07-06
+published: 2026-07-16
 updated: 2026-12-27
 schemaType: Article
 faqs:
@@ -18,16 +18,6 @@ faqs:
 ---
 
 **Most sitemap tags do almost nothing — the two that matter are `<loc>` and an honest `<lastmod>`.** Crawlers largely ignore `<changefreq>` and `<priority>`, so a lean sitemap of canonical 200 URLs beats a cluttered one every time. Google says so directly: it [ignores `<priority>` and `<changefreq>`](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) and uses `<lastmod>` only when it is consistently and verifiably accurate.
-
-<Callout variant="key" title="Quick answer">
-  <p>
-    <strong>&lt;loc&gt;</strong> is essential — it is the URL.{" "}
-    <strong>&lt;lastmod&gt;</strong> is trusted as a freshness signal <em>only if you
-    keep it honest.</em> <strong>&lt;changefreq&gt;</strong> and{" "}
-    <strong>&lt;priority&gt;</strong> are largely ignored. List only canonical,
-    indexable 200 URLs, and split anything over 50,000 URLs with a sitemap index.
-  </p>
-</Callout>
 
 <KeyTakeaways
   items={[

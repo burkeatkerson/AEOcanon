@@ -6,7 +6,7 @@ topics:
   - ai-fundamentals
   - content-strategy
 author: burke-atkerson
-published: 2026-07-04
+published: 2026-07-16
 updated: 2026-12-27
 schemaType: Article
 faqs:
@@ -19,16 +19,6 @@ faqs:
 ---
 
 **Before any AI "reads" your page, a retrieval system chops it into chunks — and it retrieves single chunks, not whole pages.** That means a self-contained answer under a clear heading gets cited, while a brilliant answer split across chunk boundaries never surfaces. This is the retrieval step of retrieval-augmented generation, the approach introduced in [a 2020 research paper](https://arxiv.org/abs/2005.11401) that paired a language model with a searchable index of documents.
-
-<Callout variant="key" title="Quick answer">
-  <p>
-    Retrieval systems <strong>split your page into chunks</strong> — by heading/section
-    or by fixed token windows — then <strong>embed each chunk</strong> and retrieve the
-    ones that best match a query. So an <em>answer-first, self-contained passage under a
-    clear heading survives chunking and gets cited</em>. A buried answer split across
-    chunks does not.
-  </p>
-</Callout>
 
 <KeyTakeaways
   items={[

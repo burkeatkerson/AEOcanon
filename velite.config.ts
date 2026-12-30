@@ -75,6 +75,26 @@ const rehypePlugins: PluggableList = [
   ],
 ];
 
+/**
+ * True when an article's first paragraph already says what its summary says, so
+ * the page can show that answer once. The summary still feeds the meta
+ * description, listings and llms.txt.
+ */
+function introRepeatsSummary(summary: string, content = ""): boolean {
+  const longWords = (text: string) =>
+    new Set(
+      text
+        .toLowerCase()
+        .replace(/\]\([^)]*\)/g, " ")
+        .split(/[^a-z0-9]+/)
+        .filter((word) => word.length > 3),
+    );
+  const wanted = longWords(summary);
+  const intro = longWords(content.trim().split(/\r?\n\r?\n/)[0] ?? "");
+  const shared = [...wanted].filter((word) => intro.has(word)).length;
+  return wanted.size > 0 && shared / wanted.size >= 0.7;
+}
+
 const articles = defineCollection({
   name: "Article",
   pattern: "articles/**/*.mdx",
@@ -100,8 +120,9 @@ const articles = defineCollection({
       metadata: s.metadata(), // { readingTime, wordCount }
       toc: s.toc(),
     })
-    .transform((data) => ({
+    .transform((data, { meta }) => ({
       ...data,
+      introRepeatsSummary: introRepeatsSummary(data.summary, meta.content),
       url: `/learn/${data.slug}`,
       canonicalUrl: `${SITE_URL}/learn/${data.slug}`,
     })),
@@ -329,7 +350,15 @@ export default defineConfig({
   // Cross-collection referential integrity. Throwing here aborts `velite build`,
   // which (via the `build` npm script) aborts `next build` — bad references fail
   // the build instead of 404-ing in production.
-  prepare: ({ articles, authors, playbooks, tools, pillars, glossary, news }) => {
+  prepare: ({
+    articles,
+    authors,
+    playbooks,
+    tools,
+    pillars,
+    glossary,
+    news,
+  }) => {
     const authorSlugs = new Set(authors.map((a) => a.slug));
     const errors: string[] = [];
 

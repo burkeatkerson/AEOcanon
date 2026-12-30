@@ -10,7 +10,7 @@ import { getAllArticles, getAllCourses, getUsedTopics } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "AEO school — courses, articles & tools",
+  title: "AEO School: Learn to Get Found on Google and AI",
   description:
     "Learn to get found, cited, and recommended by AI search. Structured learning paths, a growing article archive, hands-on tools, and certifications.",
   path: "/learn",
