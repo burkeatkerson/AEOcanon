@@ -72,6 +72,24 @@ export default async function ToolDocPage({
 
   const author = getAuthor(doc.author);
   const isReview = doc.type === "review";
+  // General AI tools (assistants, meeting notes, design) vs AEO trackers.
+  const isWorkTool =
+    !!doc.category && !doc.category.startsWith("AI visibility");
+  const keepExploring = isWorkTool
+    ? [
+        { href: "/tools/top-ai-tools-2027", label: "Top AI tools for 2027 →" },
+        {
+          href: "/learn/ai-tools-for-small-business",
+          label: "AI tools for small business, by task →",
+        },
+      ]
+    : [
+        {
+          href: "/tools/best-ai-visibility-tools",
+          label: "The best AI visibility tools →",
+        },
+        { href: "/measure-aeo", label: "How to measure your AI visibility →" },
+      ];
   const updatedDiffers = doc.updated !== doc.published;
 
   const jsonLd = graph([
@@ -82,7 +100,13 @@ export default async function ToolDocPage({
       datePublished: doc.published,
       dateModified: doc.updated,
       authorUrl: author?.url,
-      keywords: ["AEO tools", "AI visibility", doc.toolName ?? "AI search"],
+      keywords: isWorkTool
+        ? [
+            "AI tools",
+            doc.category ?? "AI assistants",
+            doc.toolName ?? "AI assistants",
+          ]
+        : ["AEO tools", "AI visibility", doc.toolName ?? "AI search"],
     }),
     ...(isReview && doc.toolName
       ? [
@@ -202,13 +226,13 @@ export default async function ToolDocPage({
           {/* How we review — methodology + independence */}
           <Callout variant="tip" title="How we review">
             <p>
-              This {doc.type} is compiled from each vendor’s own
-              documentation and current independent testing, and was last verified
-              in {doc.verified ?? "2026"}; we re-check quarterly. Pricing and
-              features in this space change fast — confirm current details on the
-              vendor&rsquo;s site before buying. We don&rsquo;t earn affiliate
-              commissions on the tools we cover, and we don&rsquo;t accept payment
-              for placement.
+              This {doc.type} is compiled from each vendor’s own documentation
+              and current independent testing, and was last verified in{" "}
+              {doc.verified ?? "2026"}; we re-check quarterly. Pricing and
+              features in this space change fast — confirm current details on
+              the vendor&rsquo;s site before buying. We don&rsquo;t earn
+              affiliate commissions on the tools we cover, and we don&rsquo;t
+              accept payment for placement.
             </p>
           </Callout>
 
@@ -228,16 +252,13 @@ export default async function ToolDocPage({
               Keep exploring
             </h2>
             <ul className="mt-3 flex flex-col gap-2 text-[15px]">
-              <li>
-                <Link href="/tools/best-ai-visibility-tools" className="text-accent">
-                  The best AI visibility tools →
-                </Link>
-              </li>
-              <li>
-                <Link href="/measure-aeo" className="text-accent">
-                  How to measure your AI visibility →
-                </Link>
-              </li>
+              {keepExploring.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="text-accent">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </section>
         </article>

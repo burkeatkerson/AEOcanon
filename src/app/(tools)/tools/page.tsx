@@ -186,17 +186,28 @@ export default function ToolsPage() {
   }
 
   // Pulled from content, so new reviews and guides show up here on their own.
-  const byTitle = (type: "roundup" | "comparison" | "guide"): ListLink[] =>
+  // Docs with a category outside "AI visibility" (assistants, meeting notes,
+  // design) are general AI tools and get their own section below.
+  const isWorkTool = (t: { category?: string }): boolean =>
+    !!t.category && !t.category.startsWith("AI visibility");
+  const byTitle = (
+    type: "roundup" | "comparison" | "guide",
+    work = false,
+  ): ListLink[] =>
     getToolsByType(type)
-      .filter((t) => !curated.has(t.slug))
+      .filter((t) => !curated.has(t.slug) && isWorkTool(t) === work)
       .map((t) => ({ href: t.url, label: t.title }));
-  const reviews: ListLink[] = getToolsByType("review")
-    .map((t) => ({
-      href: t.url,
-      label: t.toolName ?? t.title,
-      note: t.bestFor ? `Best for: ${t.bestFor}` : undefined,
-    }))
-    .sort((a, b) => a.label.localeCompare(b.label));
+  const reviewLinks = (work: boolean): ListLink[] =>
+    getToolsByType("review")
+      .filter((t) => isWorkTool(t) === work)
+      .map((t) => ({
+        href: t.url,
+        label: t.toolName ?? t.title,
+        note: t.bestFor ? `Best for: ${t.bestFor}` : undefined,
+      }))
+      .sort((a, b) => a.label.localeCompare(b.label));
+  const reviews = reviewLinks(false);
+  const workReviews = reviewLinks(true);
 
   const jsonLd = graph([breadcrumbNode([{ name: "Tools", path: "/tools" }])]);
 
@@ -299,6 +310,45 @@ export default function ToolsPage() {
             <LinkList title="Reviews" links={reviews} />
           </div>
         </section>
+
+        {workReviews.length > 0 ? (
+          <section
+            id="ai-assistants"
+            aria-labelledby="ai-assistants-heading"
+            className="border-line scroll-mt-20 border-t py-11"
+          >
+            <h2
+              id="ai-assistants-heading"
+              className="text-[28px] font-medium tracking-tight"
+            >
+              Choosing an AI assistant?
+            </h2>
+            <p className="text-ink-2 mt-1.5 max-w-[66ch] text-[15.5px] leading-relaxed">
+              Plain-English reviews of the AI tools small businesses use every
+              day, from ChatGPT and Claude to meeting note-takers, with current
+              prices and honest comparisons. Want help choosing and setting one
+              up?{" "}
+              <Link
+                href="/ai-consulting"
+                className="text-accent underline-offset-4 hover:underline"
+              >
+                See our AI consulting
+              </Link>
+              .
+            </p>
+            <div className="mt-7 grid gap-x-9 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
+              <LinkList
+                title="Where to start"
+                links={byTitle("roundup", true)}
+              />
+              <LinkList
+                title="Side by side"
+                links={byTitle("comparison", true)}
+              />
+              <LinkList title="Reviews" links={workReviews} />
+            </div>
+          </section>
+        ) : null}
 
         <section
           id="in-the-works"
