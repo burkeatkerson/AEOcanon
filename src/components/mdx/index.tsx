@@ -52,6 +52,8 @@ import { Timeline } from "./timeline";
 import { ThreeLayers } from "./three-layers";
 import { SovBars, Heatmap, Gauge, Funnel, VersusSplit, ProcessFlow } from "./data-viz";
 import { EngineTabs } from "./engine-tabs";
+import { AdAnatomy, AdAccountMap, DiagnosisFlow } from "./ad-visuals";
+import { AdMathCalculator } from "./ad-math-calculator";
 
 /**
  * Single registry of components available to every MDX article. Add a component
@@ -111,6 +113,10 @@ export const mdxComponents: MDXComponents = {
   VersusSplit,
   ProcessFlow,
   EngineTabs,
+  AdAnatomy,
+  AdAccountMap,
+  DiagnosisFlow,
+  AdMathCalculator,
 };
 
 // Evaluate Velite's compiled MDX (outputFormat: 'function-body') into a React

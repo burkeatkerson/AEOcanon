@@ -13,9 +13,15 @@ import { cn } from "@/lib/utils";
 export function Checklist({
   title = "Score yourself",
   items,
+  todoNote = "Each unchecked box is a place a competitor can beat you to the AI answer.",
+  doneNote = "Every box checked — you're set up to be the answer. Nice work.",
 }: {
   title?: string;
   items: string[];
+  /** Line under the list while boxes are still open. */
+  todoNote?: string;
+  /** Line under the list once every box is checked. */
+  doneNote?: string;
 }) {
   const [checked, setChecked] = useState<boolean[]>(() =>
     items.map(() => false),
@@ -39,7 +45,7 @@ export function Checklist({
           style={{ width: `${pct}%` }}
         />
       </div>
-      <ul className="mt-4 flex flex-col">
+      <ul className="mt-4 flex list-none flex-col pl-0">
         {items.map((item, i) => (
           <li key={item}>
             <button
@@ -73,9 +79,7 @@ export function Checklist({
         ))}
       </ul>
       <p className="text-muted mt-3 text-[13px]">
-        {pct === 100
-          ? "Every box checked — you're set up to be the answer. Nice work."
-          : `Each unchecked box is a place a competitor can beat you to the AI answer.`}
+        {pct === 100 ? doneNote : todoNote}
       </p>
     </section>
   );
